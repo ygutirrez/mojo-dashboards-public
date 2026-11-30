@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T16:00:20.607Z",
+  "updated_at": "2026-11-30T16:30:18.819Z",
   "csv_date": "2026-11-30",
   "period": "Jan 1 - Nov 30, 2026 (YTD)",
   "summary": {
     "total_sales": 625,
-    "total_cancels": 463,
-    "net": 162,
+    "total_cancels": 464,
+    "net": 161,
     "paused_wp": 111,
     "paused_pct": 24,
     "days_tracked": 334
@@ -16,8 +16,8 @@
     "label": "Nov 30 – Dec 6",
     "summary": {
       "total_sales": 1,
-      "total_cancels": 0,
-      "net": 1
+      "total_cancels": 1,
+      "net": 0
     },
     "csrs": [
       {
@@ -35,8 +35,8 @@
       {
         "name": "Norma",
         "sales": 0,
-        "cancels": 0,
-        "net": 0
+        "cancels": 1,
+        "net": -1
       }
     ]
   },
@@ -49,7 +49,7 @@
     {
       "name": "Norma",
       "sales": 189,
-      "cancels": 154
+      "cancels": 155
     },
     {
       "name": "Bev",
@@ -65,7 +65,7 @@
     },
     {
       "name": "Moved",
-      "count": 94,
+      "count": 95,
       "pct": 20
     },
     {
@@ -221,6 +221,13 @@
     {
       "date": "2026-11-30",
       "dateFmt": "Nov 30",
+      "type": "Cancel",
+      "category": "Moved",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-11-30",
+      "dateFmt": "Nov 30",
       "type": "Sale",
       "category": "Restart",
       "csr": "Bev"
@@ -280,13 +287,6 @@
       "type": "Cancel",
       "category": "Moved",
       "csr": "Lucy"
-    },
-    {
-      "date": "2026-11-23",
-      "dateFmt": "Nov 23",
-      "type": "Sale",
-      "category": "Perimeter Pest",
-      "csr": "Norma"
     }
   ],
   "top_reason": {
