@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T19:30:23.954Z",
+  "updated_at": "2026-11-30T20:00:19.953Z",
   "csv_date": "2026-11-30",
   "period": "Jan 1 - Nov 30, 2026 (YTD)",
   "summary": {
-    "total_sales": 625,
+    "total_sales": 626,
     "total_cancels": 467,
-    "net": 158,
+    "net": 159,
     "paused_wp": 112,
     "paused_pct": 24,
     "days_tracked": 334
@@ -15,16 +15,16 @@
     "end": "2026-12-06",
     "label": "Nov 30 – Dec 6",
     "summary": {
-      "total_sales": 1,
+      "total_sales": 2,
       "total_cancels": 4,
-      "net": -3
+      "net": -2
     },
     "csrs": [
       {
         "name": "Bev",
-        "sales": 1,
+        "sales": 2,
         "cancels": 3,
-        "net": -2
+        "net": -1
       },
       {
         "name": "Lucy",
@@ -53,7 +53,7 @@
     },
     {
       "name": "Bev",
-      "sales": 74,
+      "sales": 75,
       "cancels": 162
     }
   ],
@@ -146,7 +146,7 @@
     },
     {
       "name": "Restart",
-      "count": 149
+      "count": 150
     },
     {
       "name": "Event Spray",
@@ -221,6 +221,13 @@
     {
       "date": "2026-11-30",
       "dateFmt": "Nov 30",
+      "type": "Sale",
+      "category": "Restart",
+      "csr": "Bev"
+    },
+    {
+      "date": "2026-11-30",
+      "dateFmt": "Nov 30",
       "type": "Cancel",
       "category": "Not Interested",
       "csr": "Bev"
@@ -279,13 +286,6 @@
       "dateFmt": "Nov 23",
       "type": "Sale",
       "category": "Barrier Spray",
-      "csr": "Lucy"
-    },
-    {
-      "date": "2026-11-23",
-      "dateFmt": "Nov 23",
-      "type": "Cancel",
-      "category": "Unhappy",
       "csr": "Lucy"
     }
   ],
