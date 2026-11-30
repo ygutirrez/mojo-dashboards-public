@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T10:16:11.368Z",
+    "generated_at": "2026-11-30T13:05:57.086Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-11-30T10:15:58.160Z",
+      "generated_at": "2026-11-30T13:05:50.400Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 52585,
-      "contacts": 14330,
-      "invoices": 49991,
+      "appointments": 52590,
+      "contacts": 14331,
+      "invoices": 49993,
       "proposals": 1665
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -118,14 +118,14 @@
         "updated_at": "2026-08-28T16:25:00Z"
       }
     },
-    "write_existing_applied": false
+    "write_existing_applied": true
   },
   "owners": {
     "revenue": {
-      "ytd_invoiced": 2330739,
+      "ytd_invoiced": 2331145,
       "avg_per_visit": 77,
-      "mtd": 178598,
-      "mtd_jobs": 1947
+      "mtd": 179003,
+      "mtd_jobs": 1949
     },
     "operations": {
       "total_jobs": 18651,
@@ -139,12 +139,12 @@
     },
     "sales": {
       "total_sales": 1556,
-      "total_cancels": 520,
-      "net": 1036,
+      "total_cancels": 523,
+      "net": 1033,
       "cancel_reasons": {
         "Scheduling Conflict": 110,
-        "Workpool": 97,
-        "No Longer Needed": 96,
+        "Workpool": 99,
+        "No Longer Needed": 97,
         "Error": 93,
         "Moving": 45,
         "Financial": 35,
@@ -189,14 +189,14 @@
   "ops": {
     "summary": {
       "total_wo_completed": 18651,
-      "total_wo_revenue": 2330739
+      "total_wo_revenue": 2331145
     },
     "employees": [
       {
         "name": "Damian Machin",
         "jobs": 1368,
-        "revenue": 198126,
-        "avgRevenue": 89.37,
+        "revenue": 198297.98,
+        "avgRevenue": 89.36,
         "route_label": "Route 11",
         "technician": "Damian Machin",
         "technician_status": "active",
@@ -262,13 +262,13 @@
     "appointment_statuses": {
       "Queued": 12501,
       "Scheduled": 10649,
-      "Completed": 6313,
+      "Completed": 6315,
       "Canceled": 363,
       "Started": 253
     },
     "service_mix": {
       "Mojo Essential": 12797,
-      "Synthetic Barrier Spray - 2 week": 10433,
+      "Synthetic Barrier Spray - 2 week": 10435,
       "Misting System Recurring Service Bi-Monthly": 1543,
       "Gnat/Midge/No-seeums Service - 2 weeks": 1102,
       "HPD - 42 Days": 837,
@@ -329,7 +329,7 @@
       "total_techs": 6,
       "resprays": 133,
       "first_time_success": "99.3%",
-      "total_revenue": 2330739
+      "total_revenue": 2331145
     },
     "employees": [
       {
@@ -339,7 +339,7 @@
         "initials": "DM",
         "jobs": 1368,
         "rank": 1,
-        "revenue": 198126,
+        "revenue": 198298,
         "upsells": 0,
         "resprays": 0
       },
@@ -401,15 +401,15 @@
     ]
   },
   "salesKpi": {
-    "revenue": 2330739,
+    "revenue": 2331145,
     "proposals": 1665,
     "invoiced_proposals": 1228,
     "complete_proposals": 328,
     "sources": {
-      "Online": 16571,
-      "Referral": 14219,
+      "Online": 16572,
+      "Referral": 14220,
       "MoJo Customer": 7337,
-      "Yard Sign": 4939,
+      "Yard Sign": 4941,
       "Direct Mail Postcard": 4656,
       "Mosquito Joe Vehicle": 3578,
       "Other": 1714,
@@ -513,9 +513,9 @@
       },
       {
         "month": "2026-11",
-        "invoiceRevenue": 178597.54,
-        "invoices": 1947,
-        "appointments": 3996,
+        "invoiceRevenue": 179003.48,
+        "invoices": 1949,
+        "appointments": 3995,
         "proposals": 3,
         "cancels": 188
       },
@@ -523,9 +523,9 @@
         "month": "2026-12",
         "invoiceRevenue": 0,
         "invoices": 0,
-        "appointments": 4519,
+        "appointments": 4522,
         "proposals": 0,
-        "cancels": 86
+        "cancels": 89
       }
     ]
   },
