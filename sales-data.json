@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T16:30:18.819Z",
+  "updated_at": "2026-11-30T17:00:17.104Z",
   "csv_date": "2026-11-30",
   "period": "Jan 1 - Nov 30, 2026 (YTD)",
   "summary": {
     "total_sales": 625,
-    "total_cancels": 464,
-    "net": 161,
+    "total_cancels": 465,
+    "net": 160,
     "paused_wp": 111,
     "paused_pct": 24,
     "days_tracked": 334
@@ -16,15 +16,15 @@
     "label": "Nov 30 – Dec 6",
     "summary": {
       "total_sales": 1,
-      "total_cancels": 1,
-      "net": 0
+      "total_cancels": 2,
+      "net": -1
     },
     "csrs": [
       {
         "name": "Bev",
         "sales": 1,
-        "cancels": 0,
-        "net": 1
+        "cancels": 1,
+        "net": 0
       },
       {
         "name": "Lucy",
@@ -54,7 +54,7 @@
     {
       "name": "Bev",
       "sales": 74,
-      "cancels": 159
+      "cancels": 160
     }
   ],
   "cancel_reasons": [
@@ -70,7 +70,7 @@
     },
     {
       "name": "Not Interested",
-      "count": 85,
+      "count": 86,
       "pct": 18
     },
     {
@@ -222,6 +222,13 @@
       "date": "2026-11-30",
       "dateFmt": "Nov 30",
       "type": "Cancel",
+      "category": "Not Interested",
+      "csr": "Bev"
+    },
+    {
+      "date": "2026-11-30",
+      "dateFmt": "Nov 30",
+      "type": "Cancel",
       "category": "Moved",
       "csr": "Norma"
     },
@@ -280,13 +287,6 @@
       "type": "Cancel",
       "category": "Not Interested",
       "csr": "Bev"
-    },
-    {
-      "date": "2026-11-23",
-      "dateFmt": "Nov 23",
-      "type": "Cancel",
-      "category": "Moved",
-      "csr": "Lucy"
     }
   ],
   "top_reason": {
