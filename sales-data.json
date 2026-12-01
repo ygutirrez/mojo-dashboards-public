@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T18:00:20.010Z",
+  "updated_at": "2026-12-01T18:30:19.460Z",
   "csv_date": "2026-12-01",
   "period": "Jan 1 - Dec 1, 2026 (YTD)",
   "summary": {
-    "total_sales": 626,
+    "total_sales": 629,
     "total_cancels": 467,
-    "net": 159,
+    "net": 162,
     "paused_wp": 112,
     "paused_pct": 24,
     "days_tracked": 335
@@ -15,11 +15,17 @@
     "end": "2026-12-06",
     "label": "Nov 30 – Dec 6",
     "summary": {
-      "total_sales": 2,
+      "total_sales": 5,
       "total_cancels": 4,
-      "net": -2
+      "net": 1
     },
     "csrs": [
+      {
+        "name": "Norma",
+        "sales": 3,
+        "cancels": 1,
+        "net": 2
+      },
       {
         "name": "Bev",
         "sales": 2,
@@ -31,12 +37,6 @@
         "sales": 0,
         "cancels": 0,
         "net": 0
-      },
-      {
-        "name": "Norma",
-        "sales": 0,
-        "cancels": 1,
-        "net": -1
       }
     ]
   },
@@ -48,7 +48,7 @@
     },
     {
       "name": "Norma",
-      "sales": 189,
+      "sales": 192,
       "cancels": 155
     },
     {
@@ -142,7 +142,7 @@
   "sale_categories": [
     {
       "name": "Barrier Spray",
-      "count": 221
+      "count": 222
     },
     {
       "name": "Restart",
@@ -170,11 +170,11 @@
     },
     {
       "name": "Noseeum/Mosquito",
-      "count": 14
+      "count": 15
     },
     {
       "name": "One Time",
-      "count": 12
+      "count": 13
     },
     {
       "name": "MS Takeover",
@@ -218,6 +218,27 @@
     }
   ],
   "recent_activity": [
+    {
+      "date": "2026-12-01",
+      "dateFmt": "Dec 1",
+      "type": "Sale",
+      "category": "Noseeum/Mosquito",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-12-01",
+      "dateFmt": "Dec 1",
+      "type": "Sale",
+      "category": "Barrier Spray",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-12-01",
+      "dateFmt": "Dec 1",
+      "type": "Sale",
+      "category": "One Time",
+      "csr": "Norma"
+    },
     {
       "date": "2026-11-30",
       "dateFmt": "Nov 30",
@@ -266,27 +287,6 @@
       "type": "Cancel",
       "category": "Financial",
       "csr": "Bev"
-    },
-    {
-      "date": "2026-11-24",
-      "dateFmt": "Nov 24",
-      "type": "Cancel",
-      "category": "Paused/WP",
-      "csr": "Norma"
-    },
-    {
-      "date": "2026-11-24",
-      "dateFmt": "Nov 24",
-      "type": "Cancel",
-      "category": "Paused/WP",
-      "csr": "Bev"
-    },
-    {
-      "date": "2026-11-23",
-      "dateFmt": "Nov 23",
-      "type": "Sale",
-      "category": "Barrier Spray",
-      "csr": "Lucy"
     }
   ],
   "top_reason": {
