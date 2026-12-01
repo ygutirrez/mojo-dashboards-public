@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-27T10:17:54.103Z",
-  "period": "Jan 1 - Nov 27, 2026",
+  "generated_at": "2026-12-01T10:17:41.739Z",
+  "period": "Jan 1 - Dec 1, 2026",
   "headline": {
-    "ytd_revenue": 2330739,
+    "ytd_revenue": 2340693,
     "target": 5000000,
-    "pct_complete": 46.6,
-    "pct_year_elapsed": 90.7,
+    "pct_complete": 46.8,
+    "pct_year_elapsed": 91.8,
     "on_pace": false,
-    "annual_projection": 2570150,
-    "projection_gap": 2429850,
-    "remaining": 2669261,
-    "days_remaining": 34
+    "annual_projection": 2550307,
+    "projection_gap": 2449693,
+    "remaining": 2659307,
+    "days_remaining": 30
   },
   "pace": {
-    "daily_actual": 7042,
-    "daily_required": 78508,
-    "pace_ratio": 0.09,
+    "daily_actual": 6987,
+    "daily_required": 88644,
+    "pace_ratio": 0.08,
     "status": "behind",
-    "stops_per_day": 47.6,
-    "required_stops_per_day": 838.2,
+    "stops_per_day": 47.2,
+    "required_stops_per_day": 945,
     "fy25_daily_pace": 8294,
-    "pace_vs_fy25_pct": -15
+    "pace_vs_fy25_pct": -16
   },
   "milestones": [
     {
@@ -47,17 +47,17 @@
       "icon": "🥇",
       "reached": false,
       "pctToMilestone": 78,
-      "daysToReach": 96,
-      "estimatedDate": "Mar 3"
+      "daysToReach": 95,
+      "estimatedDate": "Mar 6"
     },
     {
       "amount": 4000000,
       "label": "$4M",
       "icon": "🏆",
       "reached": false,
-      "pctToMilestone": 58,
+      "pctToMilestone": 59,
       "daysToReach": 238,
-      "estimatedDate": "Jul 23"
+      "estimatedDate": "Jul 27"
     },
     {
       "amount": 5000000,
@@ -65,8 +65,8 @@
       "icon": "🎯",
       "reached": false,
       "pctToMilestone": 47,
-      "daysToReach": 380,
-      "estimatedDate": "Dec 12"
+      "daysToReach": 381,
+      "estimatedDate": "Dec 17"
     }
   ],
   "monthly_revenue": [
@@ -163,49 +163,49 @@
     {
       "month": "Nov",
       "monthNum": 11,
-      "actual": 178598,
-      "projected": 198442,
+      "actual": 188552,
+      "projected": null,
       "target": 250000,
-      "isPast": false,
-      "isCurrent": true
+      "isPast": true,
+      "isCurrent": false
     },
     {
       "month": "Dec",
       "monthNum": 12,
-      "actual": null,
-      "projected": 102806,
+      "actual": 3291,
+      "projected": 102012,
       "target": 200000,
       "isPast": false,
-      "isCurrent": false
+      "isCurrent": true
     }
   ],
   "scenarios": [
     {
       "label": "Current Pace",
       "description": "If nothing changes",
-      "projected": 2570150,
-      "gap": 2429850,
+      "projected": 2550307,
+      "gap": 2449693,
       "achievable": false
     },
     {
       "label": "+2 Techs (Q2)",
       "description": "Hire 2 by April, ramp by May",
-      "projected": 2907326,
-      "gap": 2092674,
+      "projected": 2887987,
+      "gap": 2112013,
       "achievable": false
     },
     {
       "label": "+5 Techs (Q2-Q3)",
       "description": "Aggressive hiring wave",
-      "projected": 3272600,
-      "gap": 1727400,
+      "projected": 3253807,
+      "gap": 1746193,
       "achievable": false
     },
     {
       "label": "Price Increase +10%",
       "description": "Raise avg ticket $9.40",
-      "projected": 2827165,
-      "gap": 2172835,
+      "projected": 2805338,
+      "gap": 2194662,
       "achievable": false
     }
   ],
@@ -213,12 +213,12 @@
   "comparisons": {
     "fy2025_revenue": 3027365.83,
     "fy2025_daily": 8294,
-    "yoy_growth_pct": -15,
+    "yoy_growth_pct": -16,
     "target_vs_fy25_pct": 65
   },
   "data_sources": {
     "revenue": "ServiceMinder Org Download API invoices",
-    "service_minder_generated_at": "2026-11-27T10:17:53.760Z",
+    "service_minder_generated_at": "2026-12-01T10:17:41.464Z",
     "servsuite_processed_invoices_revenue": 946368.04999993
   }
 }

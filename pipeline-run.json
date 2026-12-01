@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-26T10:19:25.049Z",
-  "total_duration_sec": 246,
-  "steps_total": 25,
-  "steps_passed": 25,
-  "steps_failed": 0,
+  "generated_at": "2026-11-30T10:16:58.868Z",
+  "total_duration_sec": 106,
+  "steps_total": 11,
+  "steps_passed": 10,
+  "steps_failed": 1,
   "steps_timed_out": 0,
-  "all_green": true,
+  "all_green": false,
   "steps": [
     {
       "name": "sales-import",
       "success": true,
       "exit_code": 1,
-      "duration_sec": 1,
+      "duration_sec": 2,
       "retries": 1,
       "timed_out": false,
       "critical": false
@@ -28,8 +28,8 @@
     {
       "name": "sharepoint-fallback",
       "success": true,
-      "exit_code": 1,
-      "duration_sec": 0,
+      "exit_code": 0,
+      "duration_sec": 2,
       "retries": 0,
       "timed_out": false,
       "critical": false
@@ -38,7 +38,7 @@
       "name": "serviceminder-sync",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 138,
+      "duration_sec": 55,
       "retries": 0,
       "timed_out": false,
       "critical": false
@@ -47,7 +47,7 @@
       "name": "build-cancel-analysis",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 9,
+      "duration_sec": 8,
       "retries": 0,
       "timed_out": false,
       "critical": true
@@ -92,143 +92,17 @@
       "name": "build-tech",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 37,
+      "duration_sec": 35,
       "retries": 0,
       "timed_out": false,
       "critical": true
     },
     {
       "name": "build-sm-kpi",
-      "success": true,
-      "exit_code": 0,
+      "success": false,
+      "exit_code": 1,
       "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": true
-    },
-    {
-      "name": "build-clv",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-marketing",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-fleet",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-profitability",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-reconciliation",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-capacity",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-goal-tracker",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "build-alerts",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "weekly-snapshot",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 6,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "anomaly-detection",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "sync-report",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "freshness",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 0,
-      "retries": 0,
-      "timed_out": false,
-      "critical": false
-    },
-    {
-      "name": "deploy",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 19,
-      "retries": 0,
-      "timed_out": false,
-      "critical": true
-    },
-    {
-      "name": "live-verify",
-      "success": true,
-      "exit_code": 0,
-      "duration_sec": 31,
-      "retries": 0,
+      "retries": 1,
       "timed_out": false,
       "critical": true
     }
