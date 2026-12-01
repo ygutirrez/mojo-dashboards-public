@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T20:00:22.317Z",
+  "updated_at": "2026-12-01T20:30:18.850Z",
   "csv_date": "2026-12-01",
   "period": "Jan 1 - Dec 1, 2026 (YTD)",
   "summary": {
     "total_sales": 629,
-    "total_cancels": 468,
-    "net": 161,
+    "total_cancels": 469,
+    "net": 160,
     "paused_wp": 112,
     "paused_pct": 24,
     "days_tracked": 335
@@ -16,15 +16,15 @@
     "label": "Nov 30 – Dec 6",
     "summary": {
       "total_sales": 5,
-      "total_cancels": 5,
-      "net": 0
+      "total_cancels": 6,
+      "net": -1
     },
     "csrs": [
       {
         "name": "Norma",
         "sales": 3,
-        "cancels": 2,
-        "net": 1
+        "cancels": 3,
+        "net": 0
       },
       {
         "name": "Bev",
@@ -49,7 +49,7 @@
     {
       "name": "Norma",
       "sales": 192,
-      "cancels": 156
+      "cancels": 157
     },
     {
       "name": "Bev",
@@ -85,7 +85,7 @@
     },
     {
       "name": "Barrier Spray",
-      "count": 19,
+      "count": 20,
       "pct": 4
     },
     {
@@ -228,6 +228,13 @@
     {
       "date": "2026-12-01",
       "dateFmt": "Dec 1",
+      "type": "Cancel",
+      "category": "Barrier Spray",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-12-01",
+      "dateFmt": "Dec 1",
       "type": "Sale",
       "category": "Noseeum/Mosquito",
       "csr": "Norma"
@@ -280,13 +287,6 @@
       "type": "Cancel",
       "category": "Moved",
       "csr": "Norma"
-    },
-    {
-      "date": "2026-11-30",
-      "dateFmt": "Nov 30",
-      "type": "Sale",
-      "category": "Restart",
-      "csr": "Bev"
     }
   ],
   "top_reason": {
