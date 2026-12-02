@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T10:17:41.464Z",
+    "generated_at": "2026-12-02T10:18:06.034Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-01T10:16:27.832Z",
+      "generated_at": "2026-12-02T10:16:56.448Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 52782,
-      "contacts": 14334,
-      "invoices": 50072,
-      "proposals": 1665
+      "appointments": 52853,
+      "contacts": 14336,
+      "invoices": 50213,
+      "proposals": 1666
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
     "route_tech_mapping": {
@@ -122,39 +122,39 @@
   },
   "owners": {
     "revenue": {
-      "ytd_invoiced": 2340693,
+      "ytd_invoiced": 2354592,
       "avg_per_visit": 78,
-      "mtd": 0,
-      "mtd_jobs": 0
+      "mtd": 13899,
+      "mtd_jobs": 141
     },
     "operations": {
       "total_jobs": 18651,
       "jobs_per_tech_day": 13,
-      "revenue_per_tech_day": 643,
+      "revenue_per_tech_day": 640,
       "first_time_success": 99.3,
       "callback_rate": 0.7,
       "resprays": 133,
       "active_techs": 6,
-      "working_days_ytd": 239
+      "working_days_ytd": 240
     },
     "sales": {
       "total_sales": 1556,
-      "total_cancels": 545,
-      "net": 1011,
+      "total_cancels": 556,
+      "net": 1000,
       "cancel_reasons": {
-        "Scheduling Conflict": 124,
+        "Scheduling Conflict": 126,
         "Workpool": 102,
-        "No Longer Needed": 99,
+        "No Longer Needed": 101,
         "Error": 93,
         "Moving": 48,
         "Financial": 35,
+        "Not Working": 22,
         "Found Different Company": 20,
-        "Not Working": 15,
         "Weather": 9
       },
       "sale_categories": {
         "Mojo Essential": 759,
-        "Synthetic Barrier Spray - 2 week": 467,
+        "Synthetic Barrier Spray - 2 week": 468,
         "Misting System Recurring Service Bi-Monthly": 130,
         "HPD - 42 Days": 77,
         "Synthetic Barrier Spray - 4 week": 45,
@@ -189,14 +189,14 @@
   "ops": {
     "summary": {
       "total_wo_completed": 18651,
-      "total_wo_revenue": 2340693
+      "total_wo_revenue": 2354592
     },
     "employees": [
       {
         "name": "Damian Machin",
         "jobs": 1368,
-        "revenue": 199491.55,
-        "avgRevenue": 89.26,
+        "revenue": 199714.73,
+        "avgRevenue": 89.28,
         "route_label": "Route 11",
         "technician": "Damian Machin",
         "technician_status": "active",
@@ -206,8 +206,8 @@
       {
         "name": "Marcus Rubi",
         "jobs": 1195,
-        "revenue": 120962.96,
-        "avgRevenue": 76.9,
+        "revenue": 122871.87,
+        "avgRevenue": 76.89,
         "route_label": "Route 6",
         "technician": "Marcus Rubi",
         "technician_status": "active",
@@ -217,8 +217,8 @@
       {
         "name": "David Carbajal",
         "jobs": 1165,
-        "revenue": 147406.26,
-        "avgRevenue": 82.17,
+        "revenue": 148010.83,
+        "avgRevenue": 82.05,
         "route_label": "Route 12",
         "technician": "David Carbajal",
         "technician_status": "active",
@@ -228,8 +228,8 @@
       {
         "name": "Joe Pagan",
         "jobs": 738,
-        "revenue": 239283.92,
-        "avgRevenue": 171.53,
+        "revenue": 240315.18,
+        "avgRevenue": 170.56,
         "route_label": "Misting Route",
         "technician": "Joe Pagan",
         "technician_status": "active",
@@ -239,8 +239,8 @@
       {
         "name": "Travis Johnson",
         "jobs": 265,
-        "revenue": 67779.07,
-        "avgRevenue": 82.06,
+        "revenue": 69155.34,
+        "avgRevenue": 82.13,
         "route_label": "Route 1",
         "technician": "Travis Johnson",
         "technician_status": "active",
@@ -260,19 +260,19 @@
       }
     ],
     "appointment_statuses": {
-      "Queued": 12295,
-      "Scheduled": 10774,
-      "Completed": 6398,
-      "Canceled": 384,
+      "Queued": 12270,
+      "Scheduled": 10680,
+      "Completed": 6532,
+      "Canceled": 388,
       "Started": 254
     },
     "service_mix": {
-      "Mojo Essential": 12806,
-      "Synthetic Barrier Spray - 2 week": 10445,
-      "Misting System Recurring Service Bi-Monthly": 1543,
-      "Gnat/Midge/No-seeums Service - 2 weeks": 1102,
+      "Mojo Essential": 12815,
+      "Synthetic Barrier Spray - 2 week": 10449,
+      "Misting System Recurring Service Bi-Monthly": 1541,
+      "Gnat/Midge/No-seeums Service - 2 weeks": 1104,
       "HPD - 42 Days": 837,
-      "Accelerated - Synthetic Signature Service": 483,
+      "Accelerated - Synthetic Signature Service": 486,
       "Synthetic Barrier Spray - 4 week": 482,
       "All-Natural Barrier Spray": 449,
       "Misting system - 4 Weeks": 281,
@@ -281,7 +281,7 @@
       "In2Care Service - 4 Weeks Service": 139,
       "Special Event Service": 116,
       "Inzecto Trap Replacement": 112,
-      "Misting System Repair Service": 110,
+      "Misting System Repair Service": 111,
       "Property Assessment": 99,
       "Synthetic Signature Service": 92,
       "Re-Spray": 69,
@@ -291,9 +291,9 @@
       "In2Care Service": 51,
       "Synthetic + In2Care": 51,
       "Signature Service": 45,
-      "Gnats/Midges/No-see-ums": 34,
+      "Gnats/Midges/No-see-ums": 35,
       "Synthetic Signature Single Svc 3": 32,
-      "One-time Service": 28,
+      "One-time Service": 29,
       "Synthetic Signature Single Svc 2": 24,
       "Gnats/Midges/No-seeums - 3 week": 24,
       "Misting System Installation": 23,
@@ -329,7 +329,7 @@
       "total_techs": 6,
       "resprays": 133,
       "first_time_success": "99.3%",
-      "total_revenue": 2340693
+      "total_revenue": 2354592
     },
     "employees": [
       {
@@ -339,7 +339,7 @@
         "initials": "DM",
         "jobs": 1368,
         "rank": 1,
-        "revenue": 199492,
+        "revenue": 199715,
         "upsells": 0,
         "resprays": 0
       },
@@ -350,7 +350,7 @@
         "initials": "MR",
         "jobs": 1195,
         "rank": 2,
-        "revenue": 120963,
+        "revenue": 122872,
         "upsells": 0,
         "resprays": 0
       },
@@ -361,7 +361,7 @@
         "initials": "DC",
         "jobs": 1165,
         "rank": 3,
-        "revenue": 147406,
+        "revenue": 148011,
         "upsells": 0,
         "resprays": 0
       },
@@ -372,7 +372,7 @@
         "initials": "JP",
         "jobs": 738,
         "rank": 4,
-        "revenue": 239284,
+        "revenue": 240315,
         "upsells": 0,
         "resprays": 0
       },
@@ -383,7 +383,7 @@
         "initials": "TJ",
         "jobs": 265,
         "rank": 5,
-        "revenue": 67779,
+        "revenue": 69155,
         "upsells": 0,
         "resprays": 0
       },
@@ -401,22 +401,22 @@
     ]
   },
   "salesKpi": {
-    "revenue": 2340693,
-    "proposals": 1665,
-    "invoiced_proposals": 1222,
-    "complete_proposals": 334,
+    "revenue": 2354592,
+    "proposals": 1666,
+    "invoiced_proposals": 1220,
+    "complete_proposals": 336,
     "sources": {
-      "Online": 16599,
-      "Referral": 14249,
-      "MoJo Customer": 7353,
-      "Yard Sign": 4950,
-      "Direct Mail Postcard": 4659,
-      "Mosquito Joe Vehicle": 3585,
-      "Other": 1717,
-      "Advertising": 1271,
-      "Printed Material": 644,
+      "Online": 16643,
+      "Referral": 14310,
+      "MoJo Customer": 7375,
+      "Yard Sign": 4963,
+      "Direct Mail Postcard": 4668,
+      "Mosquito Joe Vehicle": 3589,
+      "Other": 1720,
+      "Advertising": 1272,
+      "Printed Material": 645,
       "Mail Advertising": 536,
-      "Existing Customer": 466,
+      "Existing Customer": 468,
       "Online Search": 339,
       "DMP": 222,
       "Local Branding": 103,
@@ -427,7 +427,7 @@
       "Email": 59,
       "Competitor": 53,
       "Social": 37,
-      "Mass Media": 24,
+      "Mass Media": 25,
       "Unknown": 4
     },
     "monthly": [
@@ -468,7 +468,7 @@
         "invoiceRevenue": 208482.75,
         "invoices": 2276,
         "appointments": 493,
-        "proposals": 1661,
+        "proposals": 1662,
         "cancels": 0
       },
       {
@@ -493,39 +493,39 @@
         "invoices": 2433,
         "appointments": 4677,
         "proposals": 0,
-        "cancels": 11
+        "cancels": 12
       },
       {
         "month": "2026-09",
         "invoiceRevenue": 223521.65,
         "invoices": 2402,
-        "appointments": 4006,
+        "appointments": 4007,
         "proposals": 0,
-        "cancels": 73
+        "cancels": 74
       },
       {
         "month": "2026-10",
         "invoiceRevenue": 221469.48,
         "invoices": 2384,
-        "appointments": 3900,
+        "appointments": 3902,
         "proposals": 1,
-        "cancels": 148
+        "cancels": 150
       },
       {
         "month": "2026-11",
         "invoiceRevenue": 188551.59,
         "invoices": 2028,
-        "appointments": 3882,
+        "appointments": 3883,
         "proposals": 3,
-        "cancels": 197
+        "cancels": 198
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 0,
-        "invoices": 0,
-        "appointments": 4659,
+        "invoiceRevenue": 13899.05,
+        "invoices": 141,
+        "appointments": 4674,
         "proposals": 0,
-        "cancels": 102
+        "cancels": 108
       }
     ]
   },

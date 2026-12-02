@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:16:48.435272+00:00",
+  "generated_at": "2026-12-02T10:17:16.674369+00:00",
   "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-11-24",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
@@ -7,12 +7,12 @@
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-11-30.csv",
+    "office_tally_file": "sales-data-2026-12-01.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-01T10:16:05.354Z",
-      "appointments": "2026-12-01T10:15:54.221Z",
-      "invoices": "2026-12-01T10:16:19.814Z"
+      "contacts": "2026-12-02T10:16:27.563Z",
+      "appointments": "2026-12-02T10:16:18.162Z",
+      "invoices": "2026-12-02T10:16:41.920Z"
     }
   },
   "summary": {
@@ -30,31 +30,31 @@
     "unknown_events": 27,
     "controllable_value_lost": 71664.88,
     "uncontrollable_value_lost": 31299.51,
-    "total_sales_ytd": 145,
-    "net_new_customers": -19,
-    "cancel_to_sales_ratio": 1.13,
-    "active_customer_base": 1477,
+    "total_sales_ytd": 148,
+    "net_new_customers": -16,
+    "cancel_to_sales_ratio": 1.11,
+    "active_customer_base": 1479,
     "recorded_attrition_pct": 10.0,
-    "recent_30d_accounts": 18,
-    "recent_30d_revenue": 17666.66,
-    "recent_90d_accounts": 65,
+    "recent_30d_accounts": 17,
+    "recent_30d_revenue": 16931.45,
+    "recent_90d_accounts": 64,
     "reason_known_accounts": 137,
     "reason_capture_pct": 83.5
   },
   "sales_context": {
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services",
-    "sales_logged_ytd": 614,
-    "sales_logged_since_first_loss": 332,
-    "sales_logged_30d": 27,
-    "sales_logged_90d": 78,
+    "sales_logged_ytd": 617,
+    "sales_logged_since_first_loss": 335,
+    "sales_logged_30d": 28,
+    "sales_logged_90d": 81,
     "restarts_ytd": 147,
     "restarts_30d": 6,
-    "gross_activity_gap_30d": 9,
-    "sales_per_confirmed_loss_30d": 1.5,
+    "gross_activity_gap_30d": 11,
+    "sales_per_confirmed_loss_30d": 1.65,
     "by_category": [
       {
         "category": "Barrier Spray",
-        "sales": 220
+        "sales": 221
       },
       {
         "category": "Restart",
@@ -82,15 +82,15 @@
       },
       {
         "category": "Noseeum/Mosquito",
-        "sales": 14
+        "sales": 15
+      },
+      {
+        "category": "One Time",
+        "sales": 12
       },
       {
         "category": "MS Takeover",
         "sales": 12
-      },
-      {
-        "category": "One Time",
-        "sales": 11
       },
       {
         "category": "HPD  (Indoor)",
@@ -173,6 +173,10 @@
       {
         "month": "2026-11",
         "sales": 27
+      },
+      {
+        "month": "2026-12",
+        "sales": 3
       }
     ]
   },

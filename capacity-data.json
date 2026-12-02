@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T10:17:26.072Z",
-  "period": "Jan 1 - Dec 1, 2026 (YTD)",
+  "generated_at": "2026-12-02T10:17:52.192Z",
+  "period": "Jan 1 - Dec 2, 2026 (YTD)",
   "workforce": {
     "active_techs": 9,
     "total_employees": 9,
-    "avg_daily_stops": 66.2,
+    "avg_daily_stops": 66.6,
     "avg_stops_per_tech": 7.4,
-    "team_utilization": 61,
-    "overloaded_count": 0,
+    "team_utilization": 62,
+    "overloaded_count": 1,
     "high_util_count": 3,
     "optimal_stops_per_day": 10,
     "max_capacity_per_day": 12
@@ -16,13 +16,13 @@
     {
       "name": "Damian Machin",
       "initials": "DM",
-      "jobs": 3335,
-      "revenue": 298450.08,
+      "jobs": 3350,
+      "revenue": 299569.89,
       "dailyAvg": 14,
       "utilization": 100,
-      "status": "high",
-      "annualizedJobs": 3628,
-      "annualizedRevenue": 324671,
+      "status": "overloaded",
+      "annualizedJobs": 3644,
+      "annualizedRevenue": 325861,
       "revenuePerJob": 89,
       "resprays": 18,
       "upsells": 0
@@ -44,13 +44,13 @@
     {
       "name": "Marcus Rubi",
       "initials": "MR",
-      "jobs": 2675,
-      "revenue": 208617.92,
-      "dailyAvg": 11.2,
-      "utilization": 93,
+      "jobs": 2689,
+      "revenue": 209635.49,
+      "dailyAvg": 11.3,
+      "utilization": 94,
       "status": "high",
-      "annualizedJobs": 2910,
-      "annualizedRevenue": 226945,
+      "annualizedJobs": 2925,
+      "annualizedRevenue": 228034,
       "revenuePerJob": 78,
       "resprays": 11,
       "upsells": 0
@@ -58,14 +58,14 @@
     {
       "name": "Joseph Pagan",
       "initials": "JP",
-      "jobs": 1867,
-      "revenue": 297763.03,
-      "dailyAvg": 7.8,
+      "jobs": 1877,
+      "revenue": 300498.03,
+      "dailyAvg": 7.9,
       "utilization": 65,
       "status": "normal",
-      "annualizedJobs": 2031,
-      "annualizedRevenue": 323919,
-      "revenuePerJob": 159,
+      "annualizedJobs": 2042,
+      "annualizedRevenue": 326914,
+      "revenuePerJob": 160,
       "resprays": 1,
       "upsells": 1
     },
@@ -86,13 +86,13 @@
     {
       "name": "Guillermo Rodriguez",
       "initials": "GR",
-      "jobs": 1179,
-      "revenue": 105827.38,
-      "dailyAvg": 4.9,
-      "utilization": 41,
-      "status": "underutilized",
-      "annualizedJobs": 1283,
-      "annualizedRevenue": 115162,
+      "jobs": 1200,
+      "revenue": 107650.78,
+      "dailyAvg": 5,
+      "utilization": 42,
+      "status": "normal",
+      "annualizedJobs": 1305,
+      "annualizedRevenue": 117070,
       "revenuePerJob": 90,
       "resprays": 3,
       "upsells": 0
@@ -100,13 +100,13 @@
     {
       "name": "Wilbeni Pierre",
       "initials": "WP",
-      "jobs": 1113,
-      "revenue": 99033.51,
+      "jobs": 1126,
+      "revenue": 100157.99,
       "dailyAvg": 4.7,
       "utilization": 39,
       "status": "underutilized",
-      "annualizedJobs": 1211,
-      "annualizedRevenue": 107753,
+      "annualizedJobs": 1225,
+      "annualizedRevenue": 108964,
       "revenuePerJob": 89,
       "resprays": 4,
       "upsells": 0
@@ -114,13 +114,13 @@
     {
       "name": "Travis Johnson",
       "initials": "TJ",
-      "jobs": 1020,
-      "revenue": 87998.83,
+      "jobs": 1031,
+      "revenue": 88881.82,
       "dailyAvg": 4.3,
       "utilization": 36,
       "status": "underutilized",
-      "annualizedJobs": 1110,
-      "annualizedRevenue": 95763,
+      "annualizedJobs": 1122,
+      "annualizedRevenue": 96727,
       "revenuePerJob": 86,
       "resprays": 7,
       "upsells": 0
@@ -141,15 +141,15 @@
     }
   ],
   "scaling": {
-    "current_annual_run_rate": 1617276,
+    "current_annual_run_rate": 1621918,
     "target": 5000000,
-    "gap": 3382724,
-    "avg_revenue_per_stop": 93.8,
-    "required_daily_stops": 206,
-    "current_daily_stops": 66.2,
+    "gap": 3378082,
+    "avg_revenue_per_stop": 93.86,
+    "required_daily_stops": 205,
+    "current_daily_stops": 66.6,
     "techs_needed_total": 21,
     "new_hires_needed": 12,
-    "capacity_increase_pct": 211
+    "capacity_increase_pct": 208
   },
   "hiring_costs": {
     "salary_annual": 46648,
@@ -159,7 +159,7 @@
     "training_onetime": 1500,
     "total_first_year": 60248,
     "total_ongoing_annual": 56248,
-    "revenue_per_tech_annual": 243889,
+    "revenue_per_tech_annual": 244024,
     "break_even_months": 1
   },
   "hiring_roadmap": [
@@ -169,10 +169,10 @@
       "hires": 4,
       "totalTechs": 13,
       "dailyCapacity": 130,
-      "annualCapacity": 3170563,
+      "annualCapacity": 3172315,
       "investmentCost": 240992,
-      "revenueTarget": 3170563,
-      "gapToTarget": 1829437
+      "revenueTarget": 3172315,
+      "gapToTarget": 1827685
     },
     {
       "phase": 2,
@@ -180,10 +180,10 @@
       "hires": 4,
       "totalTechs": 17,
       "dailyCapacity": 170,
-      "annualCapacity": 4146121,
+      "annualCapacity": 4148412,
       "investmentCost": 240992,
-      "revenueTarget": 4146121,
-      "gapToTarget": 853879
+      "revenueTarget": 4148412,
+      "gapToTarget": 851588
     },
     {
       "phase": 3,
@@ -191,7 +191,7 @@
       "hires": 4,
       "totalTechs": 21,
       "dailyCapacity": 210,
-      "annualCapacity": 5121679,
+      "annualCapacity": 5124509,
       "investmentCost": 240992,
       "revenueTarget": 5000000,
       "gapToTarget": 0
@@ -212,7 +212,7 @@
       "month": "Feb",
       "factor": 0.7,
       "label": "Ramp",
-      "adjustedDailyStops": 46,
+      "adjustedDailyStops": 47,
       "techsNeeded": 5,
       "currentTechs": 9,
       "surplus": 4,
@@ -232,7 +232,7 @@
       "month": "Apr",
       "factor": 1,
       "label": "Peak",
-      "adjustedDailyStops": 66,
+      "adjustedDailyStops": 67,
       "techsNeeded": 7,
       "currentTechs": 9,
       "surplus": 2,
@@ -252,7 +252,7 @@
       "month": "Jun",
       "factor": 1.15,
       "label": "Peak",
-      "adjustedDailyStops": 76,
+      "adjustedDailyStops": 77,
       "techsNeeded": 8,
       "currentTechs": 9,
       "surplus": 1,
@@ -262,7 +262,7 @@
       "month": "Jul",
       "factor": 1.15,
       "label": "Peak",
-      "adjustedDailyStops": 76,
+      "adjustedDailyStops": 77,
       "techsNeeded": 8,
       "currentTechs": 9,
       "surplus": 1,
@@ -282,7 +282,7 @@
       "month": "Sep",
       "factor": 1,
       "label": "Peak",
-      "adjustedDailyStops": 66,
+      "adjustedDailyStops": 67,
       "techsNeeded": 7,
       "currentTechs": 9,
       "surplus": 2,
@@ -302,7 +302,7 @@
       "month": "Nov",
       "factor": 0.7,
       "label": "Low",
-      "adjustedDailyStops": 46,
+      "adjustedDailyStops": 47,
       "techsNeeded": 5,
       "currentTechs": 9,
       "surplus": 4,
@@ -321,27 +321,33 @@
   ],
   "customer_growth": {
     "active_customers": 2060,
-    "ytd_net_growth": 159,
+    "ytd_net_growth": 160,
     "monthly_net_growth": 14,
     "annualized_growth": 168,
     "avg_visits_per_customer": 8.4,
-    "avg_revenue_per_customer": 785,
-    "customers_for_5m": 6369,
-    "customer_gap": 4309,
-    "years_to_close_gap": 25.6
+    "avg_revenue_per_customer": 787,
+    "customers_for_5m": 6351,
+    "customer_gap": 4291,
+    "years_to_close_gap": 25.5
   },
   "insights": [
     {
       "type": "info",
       "icon": "🟢",
       "title": "Healthy capacity",
-      "detail": "Team is at 61% utilization with room for growth before hiring."
+      "detail": "Team is at 62% utilization with room for growth before hiring."
+    },
+    {
+      "type": "warning",
+      "icon": "⚠️",
+      "title": "1 tech(s) overloaded",
+      "detail": "Running 14+ stops/day. Risk of burnout, callbacks, and quality issues."
     },
     {
       "type": "positive",
       "icon": "⭐",
       "title": "Top performer: Damian Machin",
-      "detail": "14 stops/day, $298,450.08 revenue. Model for new hires."
+      "detail": "14 stops/day, $299,569.89 revenue. Model for new hires."
     },
     {
       "type": "opportunity",

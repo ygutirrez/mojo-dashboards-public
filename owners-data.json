@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T23:30:20.742Z",
-  "generated_date": "December 1, 2026",
+  "generated_at": "2026-12-02T10:18:06.034Z",
+  "generated_date": "December 2, 2026",
   "sales": {
     "csv_date": "2026-12-01",
     "total_sales": 629,
@@ -95,35 +95,35 @@
     "blowers_active": 13
   },
   "revenue": {
-    "ytd_invoiced": 2340693,
+    "ytd_invoiced": 2354592,
     "avg_per_visit": 78,
-    "mtd": 0,
-    "mtd_jobs": 0
+    "mtd": 13899,
+    "mtd_jobs": 141
   },
   "operations": {
     "total_jobs": 18651,
     "jobs_per_tech_day": 13,
-    "revenue_per_tech_day": 643,
+    "revenue_per_tech_day": 640,
     "first_time_success": 99.3,
     "callback_rate": 0.7,
     "resprays": 133,
     "active_techs": 6,
-    "working_days_ytd": 239
+    "working_days_ytd": 240
   },
   "serviceminder": {
-    "generated_at": "2026-12-01T10:17:41.464Z",
+    "generated_at": "2026-12-02T10:18:06.034Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-01T10:16:27.832Z",
+      "generated_at": "2026-12-02T10:16:56.448Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 52782,
-      "contacts": 14334,
-      "invoices": 50072,
-      "proposals": 1665
+      "appointments": 52853,
+      "contacts": 14336,
+      "invoices": 50213,
+      "proposals": 1666
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
     "route_tech_mapping": {
@@ -233,22 +233,22 @@
   },
   "serviceminder_sales_preview": {
     "total_sales": 1556,
-    "total_cancels": 545,
-    "net": 1011,
+    "total_cancels": 556,
+    "net": 1000,
     "cancel_reasons": {
-      "Scheduling Conflict": 124,
+      "Scheduling Conflict": 126,
       "Workpool": 102,
-      "No Longer Needed": 99,
+      "No Longer Needed": 101,
       "Error": 93,
       "Moving": 48,
       "Financial": 35,
+      "Not Working": 22,
       "Found Different Company": 20,
-      "Not Working": 15,
       "Weather": 9
     },
     "sale_categories": {
       "Mojo Essential": 759,
-      "Synthetic Barrier Spray - 2 week": 467,
+      "Synthetic Barrier Spray - 2 week": 468,
       "Misting System Recurring Service Bi-Monthly": 130,
       "HPD - 42 Days": 77,
       "Synthetic Barrier Spray - 4 week": 45,
