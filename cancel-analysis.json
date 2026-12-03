@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:17:16.674369+00:00",
+  "generated_at": "2026-12-03T10:17:50.727409+00:00",
   "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-11-24",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
@@ -7,12 +7,12 @@
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-01.csv",
+    "office_tally_file": "sales-data-2026-12-02.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-02T10:16:27.563Z",
-      "appointments": "2026-12-02T10:16:18.162Z",
-      "invoices": "2026-12-02T10:16:41.920Z"
+      "contacts": "2026-12-03T10:16:49.070Z",
+      "appointments": "2026-12-03T10:16:35.993Z",
+      "invoices": "2026-12-03T10:17:06.643Z"
     }
   },
   "summary": {
@@ -30,14 +30,14 @@
     "unknown_events": 27,
     "controllable_value_lost": 71664.88,
     "uncontrollable_value_lost": 31299.51,
-    "total_sales_ytd": 148,
-    "net_new_customers": -16,
-    "cancel_to_sales_ratio": 1.11,
-    "active_customer_base": 1479,
+    "total_sales_ytd": 145,
+    "net_new_customers": -19,
+    "cancel_to_sales_ratio": 1.13,
+    "active_customer_base": 1471,
     "recorded_attrition_pct": 10.0,
     "recent_30d_accounts": 17,
     "recent_30d_revenue": 16931.45,
-    "recent_90d_accounts": 64,
+    "recent_90d_accounts": 62,
     "reason_known_accounts": 137,
     "reason_capture_pct": 83.5
   },
@@ -45,12 +45,12 @@
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services",
     "sales_logged_ytd": 617,
     "sales_logged_since_first_loss": 335,
-    "sales_logged_30d": 28,
+    "sales_logged_30d": 26,
     "sales_logged_90d": 81,
     "restarts_ytd": 147,
-    "restarts_30d": 6,
-    "gross_activity_gap_30d": 11,
-    "sales_per_confirmed_loss_30d": 1.65,
+    "restarts_30d": 5,
+    "gross_activity_gap_30d": 9,
+    "sales_per_confirmed_loss_30d": 1.53,
     "by_category": [
       {
         "category": "Barrier Spray",
