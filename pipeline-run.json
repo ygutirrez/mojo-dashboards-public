@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T10:18:49.402Z",
-  "total_duration_sec": 216,
+  "generated_at": "2026-12-03T10:19:36.067Z",
+  "total_duration_sec": 264,
   "steps_total": 25,
   "steps_passed": 25,
   "steps_failed": 0,
@@ -11,7 +11,7 @@
       "name": "sales-import",
       "success": true,
       "exit_code": 1,
-      "duration_sec": 2,
+      "duration_sec": 1,
       "retries": 1,
       "timed_out": false,
       "critical": false
@@ -38,7 +38,7 @@
       "name": "serviceminder-sync",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 115,
+      "duration_sec": 150,
       "retries": 0,
       "timed_out": false,
       "critical": false
@@ -47,7 +47,7 @@
       "name": "build-cancel-analysis",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 8,
+      "duration_sec": 9,
       "retries": 0,
       "timed_out": false,
       "critical": true
@@ -92,7 +92,7 @@
       "name": "build-tech",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 30,
+      "duration_sec": 27,
       "retries": 0,
       "timed_out": false,
       "critical": true
@@ -227,7 +227,7 @@
       "name": "live-verify",
       "success": true,
       "exit_code": 0,
-      "duration_sec": 31,
+      "duration_sec": 46,
       "retries": 0,
       "timed_out": false,
       "critical": true

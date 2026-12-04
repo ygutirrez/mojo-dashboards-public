@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:18:37.417Z",
-  "generated_date": "December 3, 2026",
+  "generated_at": "2026-12-04T10:18:54.586Z",
+  "generated_date": "December 4, 2026",
   "sales": {
     "csv_date": "2026-12-02",
     "total_sales": 629,
@@ -95,34 +95,34 @@
     "blowers_active": 13
   },
   "revenue": {
-    "ytd_invoiced": 2370500,
+    "ytd_invoiced": 2382931,
     "avg_per_visit": 79,
-    "mtd": 29807,
-    "mtd_jobs": 310
+    "mtd": 42238,
+    "mtd_jobs": 460
   },
   "operations": {
     "total_jobs": 18651,
-    "jobs_per_tech_day": 12.9,
-    "revenue_per_tech_day": 638,
+    "jobs_per_tech_day": 12.8,
+    "revenue_per_tech_day": 635,
     "first_time_success": 99.3,
     "callback_rate": 0.7,
     "resprays": 133,
     "active_techs": 6,
-    "working_days_ytd": 241
+    "working_days_ytd": 242
   },
   "serviceminder": {
-    "generated_at": "2026-12-03T10:18:37.417Z",
+    "generated_at": "2026-12-04T10:18:54.586Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-03T10:17:30.454Z",
+      "generated_at": "2026-12-04T10:17:34.953Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 52986,
-      "contacts": 14340,
-      "invoices": 50382,
+      "appointments": 53085,
+      "contacts": 14342,
+      "invoices": 50532,
       "proposals": 1666
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -233,15 +233,15 @@
   },
   "serviceminder_sales_preview": {
     "total_sales": 1556,
-    "total_cancels": 569,
-    "net": 987,
+    "total_cancels": 576,
+    "net": 980,
     "cancel_reasons": {
       "Scheduling Conflict": 129,
-      "Workpool": 111,
+      "Workpool": 112,
       "No Longer Needed": 102,
-      "Error": 93,
+      "Error": 94,
       "Moving": 49,
-      "Financial": 35,
+      "Financial": 40,
       "Not Working": 21,
       "Found Different Company": 20,
       "Weather": 9
