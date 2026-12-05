@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:17:59.248232+00:00",
+  "generated_at": "2026-12-05T10:18:39.936415+00:00",
   "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-11-24",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
@@ -7,62 +7,62 @@
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-02.csv",
+    "office_tally_file": "sales-data-2026-12-05.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-04T10:16:59.418Z",
-      "appointments": "2026-12-04T10:16:48.072Z",
-      "invoices": "2026-12-04T10:17:13.997Z"
+      "contacts": "2026-12-05T10:17:35.623Z",
+      "appointments": "2026-12-05T10:17:17.067Z",
+      "invoices": "2026-12-05T10:17:47.405Z"
     }
   },
   "summary": {
-    "total_cancel_events": 164,
-    "unique_accounts_cancelled": 164,
-    "total_annual_value_lost": 120540.82,
-    "avg_annual_value_per_account": 735.0,
-    "avg_customer_lifetime_days": 981,
-    "median_customer_lifetime_days": 750,
-    "recoverable_accounts": 97,
-    "recoverable_annual_value": 71664.88,
-    "controllable_events": 97,
+    "total_cancel_events": 163,
+    "unique_accounts_cancelled": 163,
+    "total_annual_value_lost": 119790.88,
+    "avg_annual_value_per_account": 734.91,
+    "avg_customer_lifetime_days": 986,
+    "median_customer_lifetime_days": 788,
+    "recoverable_accounts": 96,
+    "recoverable_annual_value": 70914.94,
+    "controllable_events": 96,
     "uncontrollable_events": 33,
     "structural_events": 1,
     "unknown_events": 27,
-    "controllable_value_lost": 71664.88,
+    "controllable_value_lost": 70914.94,
     "uncontrollable_value_lost": 31299.51,
-    "total_sales_ytd": 146,
-    "net_new_customers": -18,
-    "cancel_to_sales_ratio": 1.12,
+    "total_sales_ytd": 148,
+    "net_new_customers": -15,
+    "cancel_to_sales_ratio": 1.1,
     "active_customer_base": 1471,
     "recorded_attrition_pct": 10.0,
     "recent_30d_accounts": 16,
     "recent_30d_revenue": 16083.53,
-    "recent_90d_accounts": 62,
-    "reason_known_accounts": 137,
-    "reason_capture_pct": 83.5
+    "recent_90d_accounts": 61,
+    "reason_known_accounts": 136,
+    "reason_capture_pct": 83.4
   },
   "sales_context": {
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services",
-    "sales_logged_ytd": 617,
-    "sales_logged_since_first_loss": 335,
-    "sales_logged_30d": 25,
-    "sales_logged_90d": 81,
-    "restarts_ytd": 147,
-    "restarts_30d": 5,
-    "gross_activity_gap_30d": 9,
-    "sales_per_confirmed_loss_30d": 1.56,
+    "sales_logged_ytd": 622,
+    "sales_logged_since_first_loss": 340,
+    "sales_logged_30d": 28,
+    "sales_logged_90d": 86,
+    "restarts_ytd": 148,
+    "restarts_30d": 6,
+    "gross_activity_gap_30d": 12,
+    "sales_per_confirmed_loss_30d": 1.75,
     "by_category": [
       {
         "category": "Barrier Spray",
-        "sales": 221
+        "sales": 223
       },
       {
         "category": "Restart",
-        "sales": 147
+        "sales": 148
       },
       {
         "category": "Event Spray",
-        "sales": 96
+        "sales": 97
       },
       {
         "category": "Noseeum",
@@ -101,12 +101,12 @@
         "sales": 6
       },
       {
-        "category": "Inzecto",
+        "category": "Thermacell",
         "sales": 5
       },
       {
-        "category": "Thermacell",
-        "sales": 4
+        "category": "Inzecto",
+        "sales": 5
       },
       {
         "category": "Barrier Spray + Flea",
@@ -176,7 +176,7 @@
       },
       {
         "month": "2026-12",
-        "sales": 3
+        "sales": 8
       }
     ]
   },
@@ -215,10 +215,10 @@
     },
     {
       "reason": "Unhappy",
-      "events": 22,
-      "unique_accounts": 22,
-      "annual_value_lost": 16087.61,
-      "avg_value_per_account": 731.26,
+      "events": 21,
+      "unique_accounts": 21,
+      "annual_value_lost": 15337.67,
+      "avg_value_per_account": 730.37,
       "recoverable": true
     },
     {
@@ -289,8 +289,8 @@
   "by_csr": [
     {
       "csr": "Lucy",
-      "accounts": 80,
-      "annual_value_lost": 60652.39
+      "accounts": 79,
+      "annual_value_lost": 59902.45
     },
     {
       "csr": "Not recorded",
@@ -323,9 +323,9 @@
     },
     {
       "program": "Gnat/Midge/No-seeums Service - 2 weeks",
-      "events": 9,
-      "unique_accounts": 9,
-      "annual_value_lost": 11536.86
+      "events": 8,
+      "unique_accounts": 8,
+      "annual_value_lost": 10786.92
     },
     {
       "program": "HPD - 42 Days",
@@ -433,9 +433,9 @@
     },
     {
       "month": "2026-09",
-      "events": 28,
-      "unique_accounts": 28,
-      "annual_value_lost": 27643.55
+      "events": 27,
+      "unique_accounts": 27,
+      "annual_value_lost": 26893.61
     },
     {
       "month": "2026-10",
@@ -457,7 +457,7 @@
     },
     {
       "bucket": "31-90 days",
-      "count": 21
+      "count": 20
     },
     {
       "bucket": "91-180 days",
