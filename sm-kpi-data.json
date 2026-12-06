@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-05T10:19:15.935Z",
+    "generated": "2026-12-06T10:18:03.420Z",
     "version": 3,
     "source": "ServiceMinder Org API + Office Sales Tally",
-    "dataThrough": "2026-12-04",
-    "serviceMinderSyncAt": "2026-12-05T10:18:08.440Z",
+    "dataThrough": "2026-12-05",
+    "serviceMinderSyncAt": "2026-12-06T10:17:12.167Z",
     "sources": [
       "ServiceMinder completed appointments",
       "ServiceMinder org downloads",
@@ -14,17 +14,17 @@
   },
   "summary": {
     "ytd": {
-      "production": 2390803.57,
-      "stops": 26281,
-      "avgRevPerStop": 90.97,
+      "production": 2392303.69,
+      "stops": 26293,
+      "avgRevPerStop": 90.99,
       "sales": 622,
       "cancels": 163,
       "netCustomerChange": 459,
       "estimates": 187,
       "estimateConversion": 0,
-      "dailyProductionRate": 7052.52,
-      "annualPace": 2574169,
-      "daysElapsed": 339
+      "dailyProductionRate": 7036.19,
+      "annualPace": 2568208,
+      "daysElapsed": 340
     },
     "techCount": 9,
     "topTech": {
@@ -183,8 +183,8 @@
     },
     {
       "period": "December 2026",
-      "production": 52567.75,
-      "stops": 568,
+      "production": 54067.87,
+      "stops": 580,
       "skips": 0,
       "estimatesReceived": 0,
       "estimatesCompleted": 0,
@@ -192,18 +192,18 @@
       "salesAccounts": 8,
       "cancelsDollars": 0,
       "cancelsAccounts": 0,
-      "revenuePerStop": 92.55
+      "revenuePerStop": 93.22
     }
   ],
   "monthlyComparison": {
     "current": {
       "period": "December 2026",
-      "production": 52567.75,
-      "stops": 568,
+      "production": 54067.87,
+      "stops": 580,
       "sales": 8,
       "cancels": 0,
-      "daysElapsed": 5,
-      "dailyPace": 10513.55
+      "daysElapsed": 6,
+      "dailyPace": 9011.31
     },
     "previous": {
       "period": "November 2026",
@@ -215,9 +215,9 @@
       "dailyPace": 6250.83
     },
     "changes": {
-      "productionPace": 68,
-      "stopsPerDay": 45.6,
-      "revPerStop": 0.58
+      "productionPace": 44,
+      "stopsPerDay": 28.7,
+      "revPerStop": 1.25
     }
   },
   "technicians": [
@@ -295,8 +295,8 @@
     }
   ],
   "techEfficiency": {
-    "avgVisitsPerTech": 2920,
-    "avgRevPerVisit": 90.97,
+    "avgVisitsPerTech": 2921,
+    "avgRevPerVisit": 90.99,
     "topPerformer": {
       "name": "Joseph Pagan",
       "visits": 1923,
@@ -319,13 +319,13 @@
     "byProgram": [
       {
         "name": "Mojo Essential",
-        "count": 11461,
-        "revenue": 978029.89
+        "count": 11471,
+        "revenue": 979378.03
       },
       {
         "name": "Synthetic Barrier Spray - 2 week",
-        "count": 8991,
-        "revenue": 748997.77
+        "count": 8993,
+        "revenue": 749149.75
       },
       {
         "name": "Gnat/Midge/No-seeums Service - 2 weeks",
@@ -836,20 +836,13 @@
       },
       {
         "week": "2026-11-29",
-        "stops": 654,
-        "revenue": 62587.79
+        "stops": 666,
+        "revenue": 64087.91
       }
     ],
-    "totalWOs": 26281
+    "totalWOs": 26293
   },
   "dailyProduction": [
-    {
-      "date": "2026-10-27",
-      "stops": 124,
-      "revenue": 11767.69,
-      "techCount": 9,
-      "avgStopsPerTech": 13.8
-    },
     {
       "date": "2026-10-28",
       "stops": 101,
@@ -1048,10 +1041,17 @@
     },
     {
       "date": "2026-12-04",
-      "stops": 116,
-      "revenue": 12093.92,
+      "stops": 117,
+      "revenue": 12159.91,
       "techCount": 8,
-      "avgStopsPerTech": 14.5
+      "avgStopsPerTech": 14.6
+    },
+    {
+      "date": "2026-12-05",
+      "stops": 11,
+      "revenue": 1434.13,
+      "techCount": 1,
+      "avgStopsPerTech": 11
     }
   ],
   "seasonScore": {
