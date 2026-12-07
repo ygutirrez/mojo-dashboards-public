@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T13:06:30.151Z",
+  "updated_at": "2026-12-07T13:30:23.774Z",
   "csv_date": "2026-12-07",
   "period": "Jan 1 - Dec 7, 2026 (YTD)",
   "summary": {
     "total_sales": 634,
-    "total_cancels": 482,
-    "net": 152,
+    "total_cancels": 484,
+    "net": 150,
     "paused_wp": 123,
-    "paused_pct": 26,
+    "paused_pct": 25,
     "days_tracked": 341
   },
   "week": {
@@ -16,16 +16,10 @@
     "label": "Dec 7 – Dec 13",
     "summary": {
       "total_sales": 0,
-      "total_cancels": 0,
-      "net": 0
+      "total_cancels": 2,
+      "net": -2
     },
     "csrs": [
-      {
-        "name": "Bev",
-        "sales": 0,
-        "cancels": 0,
-        "net": 0
-      },
       {
         "name": "Lucy",
         "sales": 0,
@@ -37,6 +31,12 @@
         "sales": 0,
         "cancels": 0,
         "net": 0
+      },
+      {
+        "name": "Bev",
+        "sales": 0,
+        "cancels": 2,
+        "net": -2
       }
     ]
   },
@@ -54,14 +54,14 @@
     {
       "name": "Bev",
       "sales": 76,
-      "cancels": 169
+      "cancels": 171
     }
   ],
   "cancel_reasons": [
     {
       "name": "Paused/WP",
       "count": 123,
-      "pct": 26
+      "pct": 25
     },
     {
       "name": "Moved",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Not Interested",
-      "count": 87,
+      "count": 89,
       "pct": 18
     },
     {
@@ -219,6 +219,13 @@
   ],
   "recent_activity": [
     {
+      "date": "2026-12-07",
+      "dateFmt": "Dec 7",
+      "type": "Cancel",
+      "category": "Not Interested",
+      "csr": "Bev"
+    },
+    {
       "date": "2026-12-04",
       "dateFmt": "Dec 4",
       "type": "Cancel",
@@ -279,13 +286,6 @@
       "dateFmt": "Dec 3",
       "type": "Sale",
       "category": "Barrier Spray",
-      "csr": "Norma"
-    },
-    {
-      "date": "2026-12-02",
-      "dateFmt": "Dec 2",
-      "type": "Cancel",
-      "category": "Paused/WP",
       "csr": "Norma"
     }
   ],
