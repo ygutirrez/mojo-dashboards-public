@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07T18:00:21.152Z",
+  "updated_at": "2026-12-07T18:30:20.334Z",
   "csv_date": "2026-12-07",
   "period": "Jan 1 - Dec 7, 2026 (YTD)",
   "summary": {
     "total_sales": 636,
-    "total_cancels": 484,
-    "net": 152,
+    "total_cancels": 485,
+    "net": 151,
     "paused_wp": 123,
     "paused_pct": 25,
     "days_tracked": 341
@@ -16,15 +16,15 @@
     "label": "Dec 7 – Dec 13",
     "summary": {
       "total_sales": 2,
-      "total_cancels": 2,
-      "net": 0
+      "total_cancels": 3,
+      "net": -1
     },
     "csrs": [
       {
         "name": "Norma",
         "sales": 2,
-        "cancels": 0,
-        "net": 2
+        "cancels": 1,
+        "net": 1
       },
       {
         "name": "Lucy",
@@ -49,7 +49,7 @@
     {
       "name": "Norma",
       "sales": 198,
-      "cancels": 163
+      "cancels": 164
     },
     {
       "name": "Bev",
@@ -105,8 +105,8 @@
     },
     {
       "name": "Perimeter Pest",
-      "count": 2,
-      "pct": 0
+      "count": 3,
+      "pct": 1
     },
     {
       "name": "Noseeum",
@@ -221,6 +221,13 @@
     {
       "date": "2026-12-07",
       "dateFmt": "Dec 7",
+      "type": "Cancel",
+      "category": "Perimeter Pest",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-12-07",
+      "dateFmt": "Dec 7",
       "type": "Sale",
       "category": "Event Spray",
       "csr": "Norma"
@@ -279,13 +286,6 @@
       "dateFmt": "Dec 3",
       "type": "Cancel",
       "category": "Barrier Spray",
-      "csr": "Norma"
-    },
-    {
-      "date": "2026-12-03",
-      "dateFmt": "Dec 3",
-      "type": "Sale",
-      "category": "Event Spray",
       "csr": "Norma"
     }
   ],
