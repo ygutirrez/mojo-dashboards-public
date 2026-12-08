@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T15:00:24.102Z",
+  "updated_at": "2026-12-08T15:39:29.427Z",
   "csv_date": "2026-12-08",
   "period": "Jan 1 - Dec 8, 2026 (YTD)",
   "summary": {
     "total_sales": 636,
-    "total_cancels": 486,
-    "net": 150,
+    "total_cancels": 488,
+    "net": 148,
     "paused_wp": 123,
     "paused_pct": 25,
     "days_tracked": 342
@@ -16,15 +16,15 @@
     "label": "Dec 7 – Dec 13",
     "summary": {
       "total_sales": 2,
-      "total_cancels": 4,
-      "net": -2
+      "total_cancels": 6,
+      "net": -4
     },
     "csrs": [
       {
         "name": "Norma",
         "sales": 2,
-        "cancels": 1,
-        "net": 1
+        "cancels": 2,
+        "net": 0
       },
       {
         "name": "Lucy",
@@ -35,8 +35,8 @@
       {
         "name": "Bev",
         "sales": 0,
-        "cancels": 3,
-        "net": -3
+        "cancels": 4,
+        "net": -4
       }
     ]
   },
@@ -49,12 +49,12 @@
     {
       "name": "Norma",
       "sales": 198,
-      "cancels": 164
+      "cancels": 165
     },
     {
       "name": "Bev",
       "sales": 76,
-      "cancels": 172
+      "cancels": 173
     }
   ],
   "cancel_reasons": [
@@ -70,7 +70,7 @@
     },
     {
       "name": "Not Interested",
-      "count": 90,
+      "count": 92,
       "pct": 19
     },
     {
@@ -223,6 +223,20 @@
       "dateFmt": "Dec 8",
       "type": "Cancel",
       "category": "Not Interested",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-12-08",
+      "dateFmt": "Dec 8",
+      "type": "Cancel",
+      "category": "Not Interested",
+      "csr": "Bev"
+    },
+    {
+      "date": "2026-12-08",
+      "dateFmt": "Dec 8",
+      "type": "Cancel",
+      "category": "Not Interested",
       "csr": "Bev"
     },
     {
@@ -272,20 +286,6 @@
       "dateFmt": "Dec 4",
       "type": "Cancel",
       "category": "Paused/WP",
-      "csr": "Bev"
-    },
-    {
-      "date": "2026-12-04",
-      "dateFmt": "Dec 4",
-      "type": "Sale",
-      "category": "Barrier Spray",
-      "csr": "Norma"
-    },
-    {
-      "date": "2026-12-04",
-      "dateFmt": "Dec 4",
-      "type": "Sale",
-      "category": "Thermacell",
       "csr": "Bev"
     }
   ],
