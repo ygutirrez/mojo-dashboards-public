@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T10:19:46.701Z",
+    "generated_at": "2026-12-08T13:08:30.529Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-08T10:18:08.538Z",
+      "generated_at": "2026-12-08T13:08:17.383Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 58782,
+      "appointments": 58800,
       "contacts": 14347,
-      "invoices": 50758,
+      "invoices": 50759,
       "proposals": 1666
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -122,10 +122,10 @@
   },
   "owners": {
     "revenue": {
-      "ytd_invoiced": 2406847,
+      "ytd_invoiced": 2407077,
       "avg_per_visit": 80,
-      "mtd": 66154,
-      "mtd_jobs": 686
+      "mtd": 66384,
+      "mtd_jobs": 687
     },
     "operations": {
       "total_jobs": 18651,
@@ -139,13 +139,13 @@
     },
     "sales": {
       "total_sales": 1556,
-      "total_cancels": 587,
-      "net": 969,
+      "total_cancels": 595,
+      "net": 961,
       "cancel_reasons": {
         "Scheduling Conflict": 131,
         "Workpool": 114,
-        "No Longer Needed": 106,
-        "Error": 94,
+        "No Longer Needed": 109,
+        "Error": 99,
         "Moving": 50,
         "Financial": 41,
         "Not Working": 22,
@@ -189,14 +189,14 @@
   "ops": {
     "summary": {
       "total_wo_completed": 18651,
-      "total_wo_revenue": 2406847
+      "total_wo_revenue": 2407077
     },
     "employees": [
       {
         "name": "Damian Machin",
         "jobs": 1368,
-        "revenue": 201524.47,
-        "avgRevenue": 89.25,
+        "revenue": 201630.46,
+        "avgRevenue": 89.26,
         "route_label": "Route 11",
         "technician": "Damian Machin",
         "technician_status": "active",
@@ -217,8 +217,8 @@
       {
         "name": "David Carbajal",
         "jobs": 1165,
-        "revenue": 148745.16,
-        "avgRevenue": 82.13,
+        "revenue": 148805.15,
+        "avgRevenue": 82.12,
         "route_label": "Route 12",
         "technician": "David Carbajal",
         "technician_status": "active",
@@ -260,15 +260,15 @@
       }
     ],
     "appointment_statuses": {
-      "Queued": 12184,
-      "Scheduled": 10295,
+      "Queued": 12183,
+      "Scheduled": 10289,
       "Completed": 7080,
-      "Canceled": 415,
-      "Started": 254
+      "Canceled": 422,
+      "Started": 256
     },
     "service_mix": {
-      "Mojo Essential": 12859,
-      "Synthetic Barrier Spray - 2 week": 10474,
+      "Mojo Essential": 12860,
+      "Synthetic Barrier Spray - 2 week": 10475,
       "Misting System Recurring Service Bi-Monthly": 1544,
       "Gnat/Midge/No-seeums Service - 2 weeks": 1108,
       "HPD - 42 Days": 837,
@@ -330,7 +330,7 @@
       "total_techs": 6,
       "resprays": 133,
       "first_time_success": "99.3%",
-      "total_revenue": 2406847
+      "total_revenue": 2407077
     },
     "employees": [
       {
@@ -340,7 +340,7 @@
         "initials": "DM",
         "jobs": 1368,
         "rank": 1,
-        "revenue": 201524,
+        "revenue": 201630,
         "upsells": 0,
         "resprays": 0
       },
@@ -362,7 +362,7 @@
         "initials": "DC",
         "jobs": 1165,
         "rank": 3,
-        "revenue": 148745,
+        "revenue": 148805,
         "upsells": 0,
         "resprays": 0
       },
@@ -402,12 +402,12 @@
     ]
   },
   "salesKpi": {
-    "revenue": 2406847,
+    "revenue": 2407077,
     "proposals": 1666,
     "invoiced_proposals": 1202,
     "complete_proposals": 354,
     "sources": {
-      "Online": 16819,
+      "Online": 16822,
       "Referral": 14484,
       "MoJo Customer": 7459,
       "Yard Sign": 5010,
@@ -518,15 +518,15 @@
         "invoices": 2028,
         "appointments": 3890,
         "proposals": 3,
-        "cancels": 200
+        "cancels": 202
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 66153.84,
-        "invoices": 686,
-        "appointments": 4770,
+        "invoiceRevenue": 66383.84,
+        "invoices": 687,
+        "appointments": 4772,
         "proposals": 0,
-        "cancels": 136
+        "cancels": 142
       }
     ]
   },
