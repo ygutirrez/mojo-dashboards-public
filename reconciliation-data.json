@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T10:19:20.851Z",
+  "generated_at": "2026-12-09T15:26:44.497Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
-    "file": "sales-data-2026-12-07.csv",
-    "date": "2026-12-07",
-    "totalSales": 626,
-    "totalCancels": 484,
-    "net": 142,
+    "file": "sales-data-2026-12-09.csv",
+    "date": "2026-12-09",
+    "totalSales": 627,
+    "totalCancels": 487,
+    "net": 140,
     "upsells": 9,
     "csrs": [
       {
@@ -17,13 +17,13 @@
       },
       {
         "name": "Norma",
-        "sales": 198,
-        "cancels": 164
+        "sales": 199,
+        "cancels": 165
       },
       {
         "name": "Bev",
         "sales": 75,
-        "cancels": 170
+        "cancels": 172
       }
     ],
     "weekly": [
@@ -274,8 +274,8 @@
       },
       {
         "week": "2026-12-07",
-        "sales": 2,
-        "cancels": 2
+        "sales": 3,
+        "cancels": 5
       },
       {
         "week": "2926-07-22",
@@ -285,7 +285,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-08T10:18:46.190Z",
+    "date": "2026-12-09T15:26:14.477Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
@@ -298,21 +298,21 @@
     "discrepancies": [
       {
         "metric": "Sales Count",
-        "csv": 626,
+        "csv": 627,
         "servSuite": 307,
-        "gap": -319,
+        "gap": -320,
         "gapPct": -104,
         "severity": "high",
-        "explanation": "CSRs logged 319 more sales than ServSuite. Could include pending activations or data entry timing differences."
+        "explanation": "CSRs logged 320 more sales than ServSuite. Could include pending activations or data entry timing differences."
       },
       {
         "metric": "Cancel Events",
-        "csv": 484,
+        "csv": 487,
         "servSuite": 509,
         "servSuiteUnique": 155,
-        "gap": 25,
+        "gap": 22,
         "severity": "info",
-        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (484). These are fundamentally different counts."
+        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (487). These are fundamentally different counts."
       },
       {
         "metric": "Revenue (YTD)",
@@ -335,7 +335,7 @@
         },
         {
           "name": "Not Interested",
-          "count": 88
+          "count": 91
         },
         {
           "name": "Financial",
@@ -414,7 +414,7 @@
         },
         {
           "name": "Event Spray",
-          "count": 99
+          "count": 100
         },
         {
           "name": "Noseeum",

@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-08T10:18:43.234990+00:00",
-  "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-11-24",
+  "generated_at": "2026-12-09T15:26:12.615956+00:00",
+  "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-12-08",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
     "definition": "Unique contacts currently categorized Inactive: Cancelled",
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-07.csv",
+    "office_tally_file": "sales-data-2026-12-09.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-08T10:17:38.469Z",
-      "appointments": "2026-12-08T10:17:21.637Z",
-      "invoices": "2026-12-08T10:17:53.721Z"
+      "contacts": "2026-12-09T15:25:11.865Z",
+      "appointments": "2026-12-09T15:24:57.689Z",
+      "invoices": "2026-12-09T15:25:32.891Z"
     }
   },
   "summary": {
-    "total_cancel_events": 163,
-    "unique_accounts_cancelled": 163,
-    "total_annual_value_lost": 119790.88,
-    "avg_annual_value_per_account": 734.91,
-    "avg_customer_lifetime_days": 986,
-    "median_customer_lifetime_days": 788,
-    "recoverable_accounts": 96,
-    "recoverable_annual_value": 70914.94,
-    "controllable_events": 96,
+    "total_cancel_events": 164,
+    "unique_accounts_cancelled": 164,
+    "total_annual_value_lost": 120423.77,
+    "avg_annual_value_per_account": 734.29,
+    "avg_customer_lifetime_days": 981,
+    "median_customer_lifetime_days": 750,
+    "recoverable_accounts": 97,
+    "recoverable_annual_value": 71547.83,
+    "controllable_events": 97,
     "uncontrollable_events": 33,
-    "structural_events": 1,
-    "unknown_events": 27,
-    "controllable_value_lost": 70914.94,
+    "structural_events": 2,
+    "unknown_events": 26,
+    "controllable_value_lost": 71547.83,
     "uncontrollable_value_lost": 31299.51,
-    "total_sales_ytd": 150,
-    "net_new_customers": -13,
-    "cancel_to_sales_ratio": 1.09,
-    "active_customer_base": 1467,
-    "recorded_attrition_pct": 10.0,
-    "recent_30d_accounts": 15,
-    "recent_30d_revenue": 16083.53,
-    "recent_90d_accounts": 57,
-    "reason_known_accounts": 136,
-    "reason_capture_pct": 83.4
+    "total_sales_ytd": 147,
+    "net_new_customers": -17,
+    "cancel_to_sales_ratio": 1.12,
+    "active_customer_base": 1463,
+    "recorded_attrition_pct": 10.1,
+    "recent_30d_accounts": 14,
+    "recent_30d_revenue": 14360.73,
+    "recent_90d_accounts": 58,
+    "reason_known_accounts": 138,
+    "reason_capture_pct": 84.1
   },
   "sales_context": {
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services",
-    "sales_logged_ytd": 624,
-    "sales_logged_since_first_loss": 342,
-    "sales_logged_30d": 30,
-    "sales_logged_90d": 84,
+    "sales_logged_ytd": 625,
+    "sales_logged_since_first_loss": 343,
+    "sales_logged_30d": 29,
+    "sales_logged_90d": 82,
     "restarts_ytd": 148,
-    "restarts_30d": 6,
+    "restarts_30d": 5,
     "gross_activity_gap_30d": 15,
-    "sales_per_confirmed_loss_30d": 2.0,
+    "sales_per_confirmed_loss_30d": 2.07,
     "by_category": [
       {
         "category": "Barrier Spray",
@@ -62,7 +62,7 @@
       },
       {
         "category": "Event Spray",
-        "sales": 99
+        "sales": 100
       },
       {
         "category": "Noseeum",
@@ -176,7 +176,7 @@
       },
       {
         "month": "2026-12",
-        "sales": 10
+        "sales": 11
       }
     ]
   },
@@ -199,18 +199,18 @@
     },
     {
       "reason": "Not recorded",
-      "events": 27,
-      "unique_accounts": 27,
+      "events": 26,
+      "unique_accounts": 26,
       "annual_value_lost": 11121.15,
-      "avg_value_per_account": 411.89,
+      "avg_value_per_account": 427.74,
       "recoverable": false
     },
     {
       "reason": "Financial",
-      "events": 24,
-      "unique_accounts": 24,
-      "annual_value_lost": 15184.63,
-      "avg_value_per_account": 632.69,
+      "events": 25,
+      "unique_accounts": 25,
+      "annual_value_lost": 15817.52,
+      "avg_value_per_account": 632.7,
       "recoverable": true
     },
     {
@@ -262,19 +262,19 @@
       "recoverable": true
     },
     {
+      "reason": "Error",
+      "events": 2,
+      "unique_accounts": 2,
+      "annual_value_lost": 0.0,
+      "avg_value_per_account": 0.0,
+      "recoverable": false
+    },
+    {
       "reason": "Not Working",
       "events": 1,
       "unique_accounts": 1,
       "annual_value_lost": 1291.83,
       "avg_value_per_account": 1291.83,
-      "recoverable": false
-    },
-    {
-      "reason": "Error",
-      "events": 1,
-      "unique_accounts": 1,
-      "annual_value_lost": 0.0,
-      "avg_value_per_account": 0.0,
       "recoverable": false
     },
     {
@@ -294,8 +294,8 @@
     },
     {
       "csr": "Not recorded",
-      "accounts": 40,
-      "annual_value_lost": 22044.61
+      "accounts": 41,
+      "annual_value_lost": 22677.5
     },
     {
       "csr": "Norma",
@@ -317,9 +317,9 @@
     },
     {
       "program": "Mojo Essential",
-      "events": 57,
-      "unique_accounts": 57,
-      "annual_value_lost": 42825.13
+      "events": 58,
+      "unique_accounts": 58,
+      "annual_value_lost": 43458.02
     },
     {
       "program": "Gnat/Midge/No-seeums Service - 2 weeks",
@@ -448,6 +448,12 @@
       "events": 18,
       "unique_accounts": 18,
       "annual_value_lost": 17666.66
+    },
+    {
+      "month": "2026-12",
+      "events": 1,
+      "unique_accounts": 1,
+      "annual_value_lost": 632.89
     }
   ],
   "lifetime_distribution": [
@@ -461,7 +467,7 @@
     },
     {
       "bucket": "91-180 days",
-      "count": 15
+      "count": 16
     },
     {
       "bucket": "181-365 days",
@@ -505,6 +511,11 @@
       "unique_accounts": 13
     },
     {
+      "zip": "33146",
+      "events": 12,
+      "unique_accounts": 12
+    },
+    {
       "zip": "33134",
       "events": 12,
       "unique_accounts": 12
@@ -513,11 +524,6 @@
       "zip": "33133",
       "events": 12,
       "unique_accounts": 12
-    },
-    {
-      "zip": "33146",
-      "events": 11,
-      "unique_accounts": 11
     },
     {
       "zip": "33176",
@@ -566,6 +572,19 @@
     }
   ],
   "recent_losses": [
+    {
+      "date": "2026-12-08",
+      "reason": "Financial",
+      "reason_source": "ServiceMinder appointment",
+      "csr": "Not recorded",
+      "service": "Mojo Essential",
+      "zip": "33146",
+      "city": "Coral Gables",
+      "tenure_days": 180,
+      "days_since_last_service": 14,
+      "trailing_12m_revenue": 632.89,
+      "lifetime_value": 632.89
+    },
     {
       "date": "2026-11-24",
       "reason": "Moving",
@@ -812,19 +831,6 @@
       "days_since_last_service": 562,
       "trailing_12m_revenue": 0,
       "lifetime_value": 498.22
-    },
-    {
-      "date": "2026-10-22",
-      "reason": "Moved",
-      "reason_source": "Office Tally exact-name/date match",
-      "csr": "Lucy",
-      "service": "Mojo Essential",
-      "zip": "33146",
-      "city": "Coral Gables",
-      "tenure_days": 1855,
-      "days_since_last_service": 0,
-      "trailing_12m_revenue": 1063.86,
-      "lifetime_value": 6662.12
     }
   ]
 }
