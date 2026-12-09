@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T16:00:17.826Z",
+  "updated_at": "2026-12-09T16:30:17.382Z",
   "csv_date": "2026-12-09",
   "period": "Jan 1 - Dec 9, 2026 (YTD)",
   "summary": {
-    "total_sales": 637,
+    "total_sales": 638,
     "total_cancels": 488,
-    "net": 149,
+    "net": 150,
     "paused_wp": 123,
     "paused_pct": 25,
     "days_tracked": 343
@@ -15,9 +15,9 @@
     "end": "2026-12-13",
     "label": "Dec 7 – Dec 13",
     "summary": {
-      "total_sales": 3,
+      "total_sales": 4,
       "total_cancels": 6,
-      "net": -3
+      "net": -2
     },
     "csrs": [
       {
@@ -27,16 +27,16 @@
         "net": 1
       },
       {
+        "name": "Bev",
+        "sales": 1,
+        "cancels": 4,
+        "net": -3
+      },
+      {
         "name": "Lucy",
         "sales": 0,
         "cancels": 0,
         "net": 0
-      },
-      {
-        "name": "Bev",
-        "sales": 0,
-        "cancels": 4,
-        "net": -4
       }
     ]
   },
@@ -53,7 +53,7 @@
     },
     {
       "name": "Bev",
-      "sales": 76,
+      "sales": 77,
       "cancels": 173
     }
   ],
@@ -146,7 +146,7 @@
     },
     {
       "name": "Restart",
-      "count": 151
+      "count": 152
     },
     {
       "name": "Event Spray",
@@ -222,6 +222,13 @@
       "date": "2026-12-09",
       "dateFmt": "Dec 9",
       "type": "Sale",
+      "category": "Restart",
+      "csr": "Bev"
+    },
+    {
+      "date": "2026-12-09",
+      "dateFmt": "Dec 9",
+      "type": "Sale",
       "category": "Event Spray",
       "csr": "Norma"
     },
@@ -279,13 +286,6 @@
       "dateFmt": "Dec 4",
       "type": "Cancel",
       "category": "Paused/WP",
-      "csr": "Norma"
-    },
-    {
-      "date": "2026-12-04",
-      "dateFmt": "Dec 4",
-      "type": "Sale",
-      "category": "Restart",
       "csr": "Norma"
     }
   ],
