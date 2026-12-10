@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T13:00:33.580Z",
-  "updated_at": "2026-12-10T13:00:33.581Z",
+  "generated_at": "2026-12-10T15:00:33.150Z",
+  "updated_at": "2026-12-10T15:00:33.150Z",
   "period": "Jan 1 - Dec 10, 2026 (YTD)",
   "summary": {
-    "total_jobs": 16455,
+    "total_jobs": 16473,
     "total_techs": 9,
     "resprays": 157,
     "first_time_success": "99.0%",
     "total_upsells": 5,
-    "total_revenue": 1544965
+    "total_revenue": 1546728
   },
   "employees": [
     {
@@ -23,8 +23,8 @@
     {
       "name": "David Carbajal",
       "initials": "DC",
-      "jobs": 2986,
-      "revenue": 248744.96,
+      "jobs": 2991,
+      "revenue": 249098.91,
       "resprays": 17,
       "upsells": 4,
       "rank": 2
@@ -32,8 +32,8 @@
     {
       "name": "Marcus Rubi",
       "initials": "MR",
-      "jobs": 2762,
-      "revenue": 215429.4,
+      "jobs": 2766,
+      "revenue": 215706.37,
       "resprays": 11,
       "upsells": 0,
       "rank": 3
@@ -41,8 +41,8 @@
     {
       "name": "Joseph Pagan",
       "initials": "JP",
-      "jobs": 1948,
-      "revenue": 312148.38,
+      "jobs": 1950,
+      "revenue": 312628.38,
       "resprays": 1,
       "upsells": 1,
       "rank": 4
@@ -59,8 +59,8 @@
     {
       "name": "Guillermo Rodriguez",
       "initials": "GR",
-      "jobs": 1299,
-      "revenue": 116376.32,
+      "jobs": 1304,
+      "revenue": 116836.12,
       "resprays": 3,
       "upsells": 0,
       "rank": 6
@@ -68,8 +68,8 @@
     {
       "name": "Wilbeni Pierre",
       "initials": "WP",
-      "jobs": 1166,
-      "revenue": 103668.62,
+      "jobs": 1168,
+      "revenue": 103860.6,
       "resprays": 4,
       "upsells": 0,
       "rank": 7
@@ -183,13 +183,37 @@
   },
   "current_day": {
     "date": "2026-12-10",
-    "jobs": 3,
-    "revenue": 380.97,
+    "jobs": 21,
+    "revenue": 2143.67,
     "technicians": [
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 3,
-        "revenue": 380.97,
+        "jobs": 8,
+        "revenue": 840.77,
+        "resprays": 0
+      },
+      {
+        "name": "David Carbajal",
+        "jobs": 5,
+        "revenue": 353.95,
+        "resprays": 0
+      },
+      {
+        "name": "Marcus Rubi",
+        "jobs": 4,
+        "revenue": 276.97,
+        "resprays": 0
+      },
+      {
+        "name": "Joseph Pagan",
+        "jobs": 2,
+        "revenue": 480,
+        "resprays": 0
+      },
+      {
+        "name": "Wilbeni Pierre",
+        "jobs": 2,
+        "revenue": 191.98,
         "resprays": 0
       }
     ]
@@ -197,14 +221,26 @@
   "this_week": {
     "start": "2026-12-07",
     "end": "2026-12-13",
-    "jobs": 205,
-    "revenue": 20407.94,
+    "jobs": 223,
+    "revenue": 22170.64,
     "prior_week_jobs": 487,
     "technicians": [
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 46,
-        "revenue": 3871.71,
+        "jobs": 51,
+        "revenue": 4331.51,
+        "resprays": 0
+      },
+      {
+        "name": "David Carbajal",
+        "jobs": 36,
+        "revenue": 2354.15,
+        "resprays": 1
+      },
+      {
+        "name": "Marcus Rubi",
+        "jobs": 35,
+        "revenue": 3086.59,
         "resprays": 0
       },
       {
@@ -220,27 +256,15 @@
         "resprays": 1
       },
       {
-        "name": "Marcus Rubi",
-        "jobs": 31,
-        "revenue": 2809.62,
-        "resprays": 0
-      },
-      {
-        "name": "David Carbajal",
-        "jobs": 31,
-        "revenue": 2000.2,
-        "resprays": 1
-      },
-      {
         "name": "Joseph Pagan",
-        "jobs": 25,
-        "revenue": 5675.81,
+        "jobs": 27,
+        "revenue": 6155.81,
         "resprays": 0
       },
       {
         "name": "Wilbeni Pierre",
-        "jobs": 3,
-        "revenue": 332.97,
+        "jobs": 5,
+        "revenue": 524.95,
         "resprays": 0
       }
     ]
@@ -274,7 +298,7 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "label": "Dec 7–Dec 13",
-      "jobs": 205
+      "jobs": 223
     }
   ],
   "sources": {
@@ -286,7 +310,7 @@
         "max": "2026-12-10"
       },
       "status": "current",
-      "detail": "26,569 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "26,600 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
@@ -363,7 +387,7 @@
       "system": "ServiceMinder Org Download invoices",
       "coverage": {
         "min": "2020-01-01",
-        "max": "2026-12-09"
+        "max": "2026-12-10"
       },
       "status": "current",
       "detail": "Invoice Total summed by Invoice Date across all staff. Company invoices and completed-appointment production are different measures."
@@ -626,7 +650,7 @@
       "icon": "🎯",
       "title": "Runner Up",
       "name": "David Carbajal",
-      "stat": "2986 jobs — 443 behind!"
+      "stat": "2991 jobs — 438 behind!"
     },
     {
       "icon": "🛡️",
@@ -638,7 +662,7 @@
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 157 re-sprays out of 16455!"
+      "stat": "Only 157 re-sprays out of 16473!"
     }
   ]
 }
