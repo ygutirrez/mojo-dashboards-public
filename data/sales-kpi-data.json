@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-11T10:18:09.090Z",
-  "period": "Jan 1 - Dec 11, 2026 (YTD)",
+  "updated_at": "2026-12-12T10:18:05.122Z",
+  "period": "Jan 1 - Dec 12, 2026 (YTD)",
   "summary": {
     "total_sales": 640,
     "total_cancels": 489,
     "total_service_sales": 307,
     "total_sale_value": 306072,
     "total_annual_value": 101976,
-    "total_revenue": 2434426,
-    "total_invoices": 26426,
+    "total_revenue": 2440579,
+    "total_invoices": 26500,
     "total_discounts": 15611,
     "net": 151,
-    "days_tracked": 345,
-    "sales_per_day": 1.9,
-    "revenue_per_day": 7056
+    "days_tracked": 346,
+    "sales_per_day": 1.8,
+    "revenue_per_day": 7054
   },
   "office_tally": {
-    "csv_date": "2026-12-10",
+    "csv_date": "2026-12-11",
     "total_sales": 640,
     "total_cancels": 489,
     "net": 151,
@@ -451,20 +451,20 @@
       "week": "Dec 7",
       "sales": 0,
       "cancels": 0,
-      "revenue": 25872,
+      "revenue": 37761,
       "net": 0,
       "cumulative_sales": 0,
-      "cumulative_revenue": 2422537
+      "cumulative_revenue": 2434426
     }
   ],
   "active_customers": 2060,
   "customer_goal": 4000,
   "revenue_pace": {
     "target_annual": 5000000,
-    "ytd_revenue": 2434426,
-    "days_elapsed": 345,
+    "ytd_revenue": 2440579,
+    "days_elapsed": 346,
     "days_total": 365,
-    "projected_annual": 2575552,
+    "projected_annual": 2574599,
     "on_pace": false,
     "pct_of_target": 51.5
   },
@@ -479,27 +479,27 @@
     "service_mix": "ServiceMinder/ServSuite processed sales detail is used for service/source/program mix only",
     "revenue": "ServiceMinder Org Download API invoices",
     "sales_and_cancels": "Office tally / sales CSV remains source of truth for customer-level sales and cancels",
-    "serviceminder_cutover_at": "2026-12-11T10:18:09.090Z"
+    "serviceminder_cutover_at": "2026-12-12T10:18:05.122Z"
   },
   "data_freshness": {
-    "sales_csv_date": "2026-12-10",
-    "generated_at": "2026-12-11T10:17:27.346Z"
+    "sales_csv_date": "2026-12-11",
+    "generated_at": "2026-12-12T10:17:22.034Z"
   },
   "total_sales": 640,
   "total_cancels": 489,
   "serviceminder": {
-    "generated_at": "2026-12-11T10:18:09.090Z",
+    "generated_at": "2026-12-12T10:18:05.122Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-11T10:17:00.395Z",
+      "generated_at": "2026-12-12T10:16:54.635Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 59425,
+      "appointments": 59527,
       "contacts": 14355,
-      "invoices": 51044,
+      "invoices": 51118,
       "proposals": 1666
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -609,23 +609,23 @@
     "write_existing_applied": true
   },
   "serviceminder_sales_kpi": {
-    "revenue": 2434426,
+    "revenue": 2440579,
     "proposals": 1666,
-    "invoiced_proposals": 1199,
-    "complete_proposals": 357,
+    "invoiced_proposals": 1197,
+    "complete_proposals": 359,
     "sources": {
-      "Online": 16914,
-      "Referral": 14553,
-      "MoJo Customer": 7488,
-      "Yard Sign": 5034,
-      "Direct Mail Postcard": 4751,
-      "Mosquito Joe Vehicle": 3661,
-      "Other": 1759,
-      "Advertising": 1284,
-      "Printed Material": 654,
-      "Mail Advertising": 547,
+      "Online": 16953,
+      "Referral": 14575,
+      "MoJo Customer": 7499,
+      "Yard Sign": 5039,
+      "Direct Mail Postcard": 4758,
+      "Mosquito Joe Vehicle": 3667,
+      "Other": 1762,
+      "Advertising": 1286,
+      "Printed Material": 655,
+      "Mail Advertising": 549,
       "Existing Customer": 480,
-      "Online Search": 355,
+      "Online Search": 357,
       "DMP": 229,
       "Neighborly": 104,
       "Local Branding": 104,
@@ -729,11 +729,11 @@
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 93732.93,
-        "invoices": 972,
-        "appointments": 4810,
+        "invoiceRevenue": 99886.48,
+        "invoices": 1046,
+        "appointments": 4836,
         "proposals": 0,
-        "cancels": 159
+        "cancels": 160
       }
     ]
   }
