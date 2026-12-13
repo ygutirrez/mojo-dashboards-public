@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T10:17:49.108Z",
-  "period": "Jan 1 - Dec 12, 2026 (YTD)",
+  "generated_at": "2026-12-13T10:17:45.810Z",
+  "period": "Jan 1 - Dec 13, 2026 (YTD)",
   "executive_summary": {
-    "total_stops": 16597,
-    "total_revenue": 1558666,
-    "avg_revenue_per_stop": 93.91,
+    "total_stops": 16603,
+    "total_revenue": 1559520,
+    "avg_revenue_per_stop": 93.93,
     "chemical_cost_per_stop": 3.2,
     "estimated_total_cost_per_stop": 21.2,
-    "estimated_gross_profit_per_stop": 72.71,
+    "estimated_gross_profit_per_stop": 72.73,
     "estimated_gross_margin": 77.4,
     "active_techs": 9
   },
   "cost_breakdown_per_stop": {
-    "revenue": 93.91,
+    "revenue": 93.93,
     "chemical": 3.2,
     "labor_estimate": 12,
     "fuel_estimate": 4,
     "vehicle_estimate": 2,
     "total_direct": 21.2,
-    "gross_profit": 72.71,
+    "gross_profit": 72.73,
     "note": "Labor, fuel, and vehicle costs are estimates based on industry averages. Chemical cost is actual."
   },
   "financial_benchmarks": {
@@ -29,14 +29,14 @@
     "ytd_cogs": 69316.1
   },
   "scaling_analysis": {
-    "current_annual_run_rate": 1644257,
+    "current_annual_run_rate": 1640417,
     "target": 5000000,
-    "gap": 3355743,
-    "additional_stops_needed": 35733,
-    "additional_daily_stops_needed": 143,
-    "current_daily_avg": 48,
-    "required_daily_avg": 191,
-    "capacity_increase_pct": 298.1
+    "gap": 3359583,
+    "additional_stops_needed": 35767,
+    "additional_daily_stops_needed": 144,
+    "current_daily_avg": 47.8,
+    "required_daily_avg": 191.8,
+    "capacity_increase_pct": 301
   },
   "tech_profitability": [
     {
@@ -162,18 +162,18 @@
     {
       "name": "Wilbeni Pierre",
       "initials": "WP",
-      "jobs": 1186,
-      "revenue": 105559.04,
-      "avgRevenuePerStop": 89,
+      "jobs": 1192,
+      "revenue": 106413.51,
+      "avgRevenuePerStop": 89.27,
       "costs": {
-        "chemical": 3795.2,
-        "labor": 14232,
-        "fuel": 4744,
-        "vehicle": 2372,
-        "total": 25143.2
+        "chemical": 3814.4,
+        "labor": 14304,
+        "fuel": 4768,
+        "vehicle": 2384,
+        "total": 25270.4
       },
-      "grossProfit": 80415.84,
-      "margin": 76.2,
+      "grossProfit": 81143.11,
+      "margin": 76.3,
       "resprays": 4,
       "resprayRate": 0.34,
       "efficiencyRating": 97,
@@ -245,14 +245,14 @@
       "type": "capacity",
       "impact": "medium",
       "title": "High-volume tech distribution",
-      "description": "8 tech(s) with 700+ stops: Joseph Pagan (1965), Damian Machin (3441), David Carbajal (3014), Marcus Rubi (2782), Lenny Pierre (1458), Guillermo Rodriguez (1320), Wilbeni Pierre (1186), Travis Johnson (1063). Consider route optimization or adding techs to reduce burnout."
+      "description": "8 tech(s) with 700+ stops: Joseph Pagan (1965), Damian Machin (3441), David Carbajal (3014), Marcus Rubi (2782), Lenny Pierre (1458), Guillermo Rodriguez (1320), Wilbeni Pierre (1192), Travis Johnson (1063). Consider route optimization or adding techs to reduce burnout."
     },
     {
       "type": "upsell",
       "impact": "high",
       "title": "Upsell revenue potential",
-      "description": "At 16597 total stops, even a 5% upsell rate at $75 avg would add $62,239 in revenue.",
-      "potential_value": 62239
+      "description": "At 16603 total stops, even a 5% upsell rate at $75 avg would add $62,261 in revenue.",
+      "potential_value": 62261
     }
   ]
 }
