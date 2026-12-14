@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-14T17:00:41.002Z",
-  "updated_at": "2026-12-14T17:00:41.002Z",
+  "generated_at": "2026-12-14T19:00:42.181Z",
+  "updated_at": "2026-12-14T19:00:42.181Z",
   "period": "Jan 1 - Dec 14, 2026 (YTD)",
   "summary": {
-    "total_jobs": 16644,
+    "total_jobs": 16668,
     "total_techs": 9,
-    "resprays": 159,
+    "resprays": 160,
     "first_time_success": "99.0%",
     "total_upsells": 5,
-    "total_revenue": 1563161
+    "total_revenue": 1565291
   },
   "employees": [
     {
       "name": "Damian Machin",
       "initials": "DM",
-      "jobs": 3448,
-      "revenue": 308425.68,
-      "resprays": 20,
+      "jobs": 3460,
+      "revenue": 309536.69,
+      "resprays": 21,
       "upsells": 0,
       "rank": 1
     },
@@ -41,8 +41,8 @@
     {
       "name": "Joseph Pagan",
       "initials": "JP",
-      "jobs": 1973,
-      "revenue": 316128.46,
+      "jobs": 1974,
+      "revenue": 316204.45,
       "resprays": 1,
       "upsells": 1,
       "rank": 4
@@ -50,8 +50,8 @@
     {
       "name": "Lenny Pierre",
       "initials": "LP",
-      "jobs": 1471,
-      "revenue": 124843.25,
+      "jobs": 1475,
+      "revenue": 125127.21,
       "resprays": 14,
       "upsells": 0,
       "rank": 5
@@ -59,8 +59,8 @@
     {
       "name": "Guillermo Rodriguez",
       "initials": "GR",
-      "jobs": 1333,
-      "revenue": 119418.78,
+      "jobs": 1340,
+      "revenue": 120077.71,
       "resprays": 3,
       "upsells": 0,
       "rank": 6
@@ -183,31 +183,31 @@
   },
   "current_day": {
     "date": "2026-12-14",
-    "jobs": 41,
-    "revenue": 3641.15,
+    "jobs": 65,
+    "revenue": 5771.04,
     "technicians": [
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 13,
-        "revenue": 1210.22,
-        "resprays": 0
-      },
-      {
-        "name": "Lenny Pierre",
-        "jobs": 13,
-        "revenue": 925.87,
-        "resprays": 0
-      },
-      {
-        "name": "Joseph Pagan",
-        "jobs": 8,
-        "revenue": 775.13,
+        "jobs": 20,
+        "revenue": 1869.15,
         "resprays": 0
       },
       {
         "name": "Damian Machin",
-        "jobs": 7,
-        "revenue": 729.93,
+        "jobs": 19,
+        "revenue": 1840.94,
+        "resprays": 1
+      },
+      {
+        "name": "Lenny Pierre",
+        "jobs": 17,
+        "revenue": 1209.83,
+        "resprays": 0
+      },
+      {
+        "name": "Joseph Pagan",
+        "jobs": 9,
+        "revenue": 851.12,
         "resprays": 0
       }
     ]
@@ -215,32 +215,32 @@
   "this_week": {
     "start": "2026-12-14",
     "end": "2026-12-20",
-    "jobs": 41,
-    "revenue": 3641.15,
+    "jobs": 65,
+    "revenue": 5771.04,
     "prior_week_jobs": 353,
     "technicians": [
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 13,
-        "revenue": 1210.22,
-        "resprays": 0
-      },
-      {
-        "name": "Lenny Pierre",
-        "jobs": 13,
-        "revenue": 925.87,
-        "resprays": 0
-      },
-      {
-        "name": "Joseph Pagan",
-        "jobs": 8,
-        "revenue": 775.13,
+        "jobs": 20,
+        "revenue": 1869.15,
         "resprays": 0
       },
       {
         "name": "Damian Machin",
-        "jobs": 7,
-        "revenue": 729.93,
+        "jobs": 19,
+        "revenue": 1840.94,
+        "resprays": 1
+      },
+      {
+        "name": "Lenny Pierre",
+        "jobs": 17,
+        "revenue": 1209.83,
+        "resprays": 0
+      },
+      {
+        "name": "Joseph Pagan",
+        "jobs": 9,
+        "revenue": 851.12,
         "resprays": 0
       }
     ]
@@ -274,7 +274,7 @@
       "start": "2026-12-14",
       "end": "2026-12-20",
       "label": "Dec 14–Dec 20",
-      "jobs": 41
+      "jobs": 65
     }
   ],
   "sources": {
@@ -286,17 +286,17 @@
         "max": "2026-12-14"
       },
       "status": "current",
-      "detail": "26,827 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "26,865 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
       "system": "ServiceMinder appointments API",
       "coverage": {
         "min": "2026-05-20",
-        "max": "2026-12-11"
+        "max": "2026-12-14"
       },
       "status": "limited",
-      "detail": "Callbacks use the original appointment technician when linked (58), then the assigned route (19); 82 remain unattributed."
+      "detail": "Callbacks use the original appointment technician when linked (58), then the assigned route (20); 82 remain unattributed."
     },
     "upsells": {
       "label": "Technician upsells",
@@ -614,7 +614,7 @@
       "icon": "🔥",
       "title": "Iron Man",
       "name": "Damian Machin",
-      "stat": "Most jobs — 3448"
+      "stat": "Most jobs — 3460"
     },
     {
       "icon": "⚡",
@@ -626,7 +626,7 @@
       "icon": "🎯",
       "title": "Runner Up",
       "name": "David Carbajal",
-      "stat": "3014 jobs — 434 behind!"
+      "stat": "3014 jobs — 446 behind!"
     },
     {
       "icon": "🛡️",
@@ -638,7 +638,7 @@
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 159 re-sprays out of 16644!"
+      "stat": "Only 160 re-sprays out of 16668!"
     }
   ]
 }
