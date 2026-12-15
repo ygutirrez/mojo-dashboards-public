@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T18:00:20.871Z",
+  "updated_at": "2026-12-15T18:30:26.009Z",
   "csv_date": "2026-12-15",
   "period": "Jan 1 - Dec 15, 2026 (YTD)",
   "summary": {
-    "total_sales": 640,
+    "total_sales": 641,
     "total_cancels": 490,
-    "net": 150,
+    "net": 151,
     "paused_wp": 124,
     "paused_pct": 25,
     "days_tracked": 349
@@ -15,11 +15,17 @@
     "end": "2026-12-20",
     "label": "Dec 14 – Dec 20",
     "summary": {
-      "total_sales": 0,
+      "total_sales": 1,
       "total_cancels": 1,
-      "net": -1
+      "net": 0
     },
     "csrs": [
+      {
+        "name": "Norma",
+        "sales": 1,
+        "cancels": 1,
+        "net": 0
+      },
       {
         "name": "Bev",
         "sales": 0,
@@ -31,12 +37,6 @@
         "sales": 0,
         "cancels": 0,
         "net": 0
-      },
-      {
-        "name": "Norma",
-        "sales": 0,
-        "cancels": 1,
-        "net": -1
       }
     ]
   },
@@ -48,7 +48,7 @@
     },
     {
       "name": "Norma",
-      "sales": 201,
+      "sales": 202,
       "cancels": 166
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "name": "Restart",
-      "count": 152
+      "count": 153
     },
     {
       "name": "Event Spray",
@@ -219,6 +219,13 @@
   ],
   "recent_activity": [
     {
+      "date": "2026-12-15",
+      "dateFmt": "Dec 15",
+      "type": "Sale",
+      "category": "Restart",
+      "csr": "Norma"
+    },
+    {
       "date": "2026-12-14",
       "dateFmt": "Dec 14",
       "type": "Cancel",
@@ -280,13 +287,6 @@
       "type": "Cancel",
       "category": "Not Interested",
       "csr": "Bev"
-    },
-    {
-      "date": "2026-12-07",
-      "dateFmt": "Dec 7",
-      "type": "Cancel",
-      "category": "Perimeter Pest",
-      "csr": "Norma"
     }
   ],
   "top_reason": {
