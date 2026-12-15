@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T10:17:37.845Z",
+  "generated_at": "2026-12-15T10:17:50.514Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
     "file": "sales-data-2026-12-14.csv",
     "date": "2026-12-14",
     "totalSales": 630,
-    "totalCancels": 488,
-    "net": 142,
+    "totalCancels": 489,
+    "net": 141,
     "upsells": 9,
     "csrs": [
       {
@@ -18,7 +18,7 @@
       {
         "name": "Norma",
         "sales": 201,
-        "cancels": 165
+        "cancels": 166
       },
       {
         "name": "Bev",
@@ -27,11 +27,6 @@
       }
     ],
     "weekly": [
-      {
-        "week": "1026-04-03",
-        "sales": 0,
-        "cancels": 1
-      },
       {
         "week": "1900-01-08",
         "sales": 1,
@@ -283,6 +278,11 @@
         "cancels": 6
       },
       {
+        "week": "2026-12-14",
+        "sales": 0,
+        "cancels": 1
+      },
+      {
         "week": "2926-07-22",
         "sales": 0,
         "cancels": 1
@@ -290,7 +290,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-14T10:17:01.679Z",
+    "date": "2026-12-15T10:17:20.138Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
@@ -312,12 +312,12 @@
       },
       {
         "metric": "Cancel Events",
-        "csv": 488,
+        "csv": 489,
         "servSuite": 509,
         "servSuiteUnique": 155,
-        "gap": 21,
+        "gap": 20,
         "severity": "info",
-        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (488). These are fundamentally different counts."
+        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (489). These are fundamentally different counts."
       },
       {
         "metric": "Revenue (YTD)",
@@ -332,7 +332,7 @@
       "csv": [
         {
           "name": "Paused/WP",
-          "count": 123
+          "count": 124
         },
         {
           "name": "Moved",
