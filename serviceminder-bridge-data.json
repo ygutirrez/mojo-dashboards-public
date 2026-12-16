@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T13:07:04.246Z",
+    "generated_at": "2026-12-16T14:16:54.564Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-16T13:06:54.664Z",
+      "generated_at": "2026-12-16T14:16:47.490Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 59628,
+      "appointments": 59638,
       "contacts": 14359,
-      "invoices": 51308,
+      "invoices": 51321,
       "proposals": 1667
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -122,10 +122,10 @@
   },
   "owners": {
     "revenue": {
-      "ytd_invoiced": 2459365,
+      "ytd_invoiced": 2460602,
       "avg_per_visit": 81,
-      "mtd": 118672,
-      "mtd_jobs": 1236
+      "mtd": 119909,
+      "mtd_jobs": 1249
     },
     "operations": {
       "total_jobs": 18651,
@@ -139,14 +139,14 @@
     },
     "sales": {
       "total_sales": 1556,
-      "total_cancels": 616,
-      "net": 940,
+      "total_cancels": 618,
+      "net": 938,
       "cancel_reasons": {
         "Scheduling Conflict": 131,
         "No Longer Needed": 120,
         "Workpool": 117,
         "Error": 104,
-        "Moving": 51,
+        "Moving": 53,
         "Financial": 42,
         "Not Working": 22,
         "Found Different Company": 20,
@@ -189,14 +189,14 @@
   "ops": {
     "summary": {
       "total_wo_completed": 18651,
-      "total_wo_revenue": 2459365
+      "total_wo_revenue": 2460602
     },
     "employees": [
       {
         "name": "Damian Machin",
         "jobs": 1368,
-        "revenue": 207219.6,
-        "avgRevenue": 89.32,
+        "revenue": 206928.94,
+        "avgRevenue": 89.35,
         "route_label": "Route 11",
         "technician": "Damian Machin",
         "technician_status": "active",
@@ -206,7 +206,7 @@
       {
         "name": "Marcus Rubi",
         "jobs": 1195,
-        "revenue": 130396.51,
+        "revenue": 130785.46,
         "avgRevenue": 77.66,
         "route_label": "Route 6",
         "technician": "Marcus Rubi",
@@ -217,8 +217,8 @@
       {
         "name": "David Carbajal",
         "jobs": 1165,
-        "revenue": 155604.8,
-        "avgRevenue": 82.07,
+        "revenue": 156609.68,
+        "avgRevenue": 82.04,
         "route_label": "Route 12",
         "technician": "David Carbajal",
         "technician_status": "active",
@@ -260,11 +260,11 @@
       }
     ],
     "appointment_statuses": {
-      "Queued": 11677,
-      "Scheduled": 10290,
-      "Completed": 7641,
-      "Canceled": 440,
-      "Started": 255
+      "Queued": 11676,
+      "Scheduled": 10273,
+      "Completed": 7655,
+      "Canceled": 442,
+      "Started": 258
     },
     "service_mix": {
       "Mojo Essential": 12863,
@@ -311,10 +311,10 @@
       "LIV Installation": 4,
       "Signature Single Svc 1": 4,
       "Home Pest Defense": 4,
+      "Botanical Re-Spray": 4,
       "Quarterly Tick & Flea Treatment": 3,
       "Misting System Service": 3,
       "Accelerated - All Natural Barrier Spray": 3,
-      "Botanical Re-Spray": 3,
       "One-Time Spray": 2,
       "Special Event Spray": 2,
       "LIV System Service": 2,
@@ -331,7 +331,7 @@
       "total_techs": 6,
       "resprays": 133,
       "first_time_success": "99.3%",
-      "total_revenue": 2459365
+      "total_revenue": 2460602
     },
     "employees": [
       {
@@ -341,7 +341,7 @@
         "initials": "DM",
         "jobs": 1368,
         "rank": 1,
-        "revenue": 207220,
+        "revenue": 206929,
         "upsells": 0,
         "resprays": 0
       },
@@ -352,7 +352,7 @@
         "initials": "MR",
         "jobs": 1195,
         "rank": 2,
-        "revenue": 130397,
+        "revenue": 130785,
         "upsells": 0,
         "resprays": 0
       },
@@ -363,7 +363,7 @@
         "initials": "DC",
         "jobs": 1165,
         "rank": 3,
-        "revenue": 155605,
+        "revenue": 156610,
         "upsells": 0,
         "resprays": 0
       },
@@ -403,18 +403,18 @@
     ]
   },
   "salesKpi": {
-    "revenue": 2459365,
+    "revenue": 2460602,
     "proposals": 1667,
     "invoiced_proposals": 1197,
     "complete_proposals": 359,
     "sources": {
-      "Online": 17001,
-      "Referral": 14636,
-      "MoJo Customer": 7528,
-      "Yard Sign": 5054,
+      "Online": 17006,
+      "Referral": 14640,
+      "MoJo Customer": 7530,
+      "Yard Sign": 5055,
       "Direct Mail Postcard": 4775,
-      "Mosquito Joe Vehicle": 3678,
-      "Other": 1767,
+      "Mosquito Joe Vehicle": 3679,
+      "Other": 1768,
       "Advertising": 1294,
       "Printed Material": 656,
       "Mail Advertising": 552,
@@ -523,11 +523,11 @@
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 118672.04,
-        "invoices": 1236,
-        "appointments": 4848,
+        "invoiceRevenue": 119909.42,
+        "invoices": 1249,
+        "appointments": 4849,
         "proposals": 0,
-        "cancels": 163
+        "cancels": 165
       }
     ]
   },
