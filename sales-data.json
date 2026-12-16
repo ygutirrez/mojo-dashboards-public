@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T16:00:25.495Z",
+  "updated_at": "2026-12-16T16:30:17.233Z",
   "csv_date": "2026-12-16",
   "period": "Jan 1 - Dec 16, 2026 (YTD)",
   "summary": {
     "total_sales": 641,
-    "total_cancels": 492,
-    "net": 149,
-    "paused_wp": 125,
+    "total_cancels": 491,
+    "net": 150,
+    "paused_wp": 124,
     "paused_pct": 25,
     "days_tracked": 350
   },
@@ -16,15 +16,15 @@
     "label": "Dec 14 – Dec 20",
     "summary": {
       "total_sales": 1,
-      "total_cancels": 3,
-      "net": -2
+      "total_cancels": 2,
+      "net": -1
     },
     "csrs": [
       {
         "name": "Norma",
         "sales": 1,
-        "cancels": 2,
-        "net": -1
+        "cancels": 1,
+        "net": 0
       },
       {
         "name": "Bev",
@@ -49,7 +49,7 @@
     {
       "name": "Norma",
       "sales": 202,
-      "cancels": 167
+      "cancels": 166
     },
     {
       "name": "Bev",
@@ -60,7 +60,7 @@
   "cancel_reasons": [
     {
       "name": "Paused/WP",
-      "count": 125,
+      "count": 124,
       "pct": 25
     },
     {
@@ -222,13 +222,6 @@
       "date": "2026-12-16",
       "dateFmt": "Dec 16",
       "type": "Cancel",
-      "category": "Paused/WP",
-      "csr": "Norma"
-    },
-    {
-      "date": "2026-12-16",
-      "dateFmt": "Dec 16",
-      "type": "Cancel",
       "category": "Moved",
       "csr": "Lucy"
     },
@@ -287,11 +280,18 @@
       "type": "Cancel",
       "category": "Not Interested",
       "csr": "Norma"
+    },
+    {
+      "date": "2026-12-08",
+      "dateFmt": "Dec 8",
+      "type": "Cancel",
+      "category": "Not Interested",
+      "csr": "Bev"
     }
   ],
   "top_reason": {
     "name": "Paused/WP",
-    "count": 125
+    "count": 124
   },
   "tech_upsells": [
     {
