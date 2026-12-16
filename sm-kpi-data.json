@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-15T10:17:49.967Z",
+    "generated": "2026-12-16T10:17:56.555Z",
     "version": 3,
     "source": "ServiceMinder Org API + Office Sales Tally",
-    "dataThrough": "2026-12-14",
-    "serviceMinderSyncAt": "2026-12-15T10:16:53.662Z",
+    "dataThrough": "2026-12-15",
+    "serviceMinderSyncAt": "2026-12-16T10:17:04.159Z",
     "sources": [
       "ServiceMinder completed appointments",
       "ServiceMinder org downloads",
@@ -14,28 +14,28 @@
   },
   "summary": {
     "ytd": {
-      "production": 2446358.93,
-      "stops": 26866,
-      "avgRevPerStop": 91.06,
-      "sales": 628,
-      "cancels": 164,
-      "netCustomerChange": 464,
+      "production": 2455179.66,
+      "stops": 26955,
+      "avgRevPerStop": 91.08,
+      "sales": 629,
+      "cancels": 166,
+      "netCustomerChange": 463,
       "estimates": 187,
       "estimateConversion": 0,
-      "dailyProductionRate": 7009.62,
-      "annualPace": 2558513,
-      "daysElapsed": 349
+      "dailyProductionRate": 7014.8,
+      "annualPace": 2560402,
+      "daysElapsed": 350
     },
     "techCount": 9,
     "topTech": {
       "name": "Damian Machin",
-      "visits": 3460,
-      "revenue": 309536.69,
-      "avgRevPerVisit": 89.46,
+      "visits": 3472,
+      "revenue": 310626.37,
+      "avgRevPerVisit": 89.47,
       "resprays": 21,
       "upsells": 0
     },
-    "programCount": 56
+    "programCount": 57
   },
   "monthly": [
     {
@@ -183,27 +183,27 @@
     },
     {
       "period": "December 2026",
-      "production": 107865.14,
-      "stops": 1150,
+      "production": 116685.87,
+      "stops": 1239,
       "skips": 0,
       "estimatesReceived": 0,
       "estimatesCompleted": 0,
       "salesDollars": 0,
-      "salesAccounts": 14,
+      "salesAccounts": 15,
       "cancelsDollars": 0,
-      "cancelsAccounts": 1,
-      "revenuePerStop": 93.8
+      "cancelsAccounts": 3,
+      "revenuePerStop": 94.18
     }
   ],
   "monthlyComparison": {
     "current": {
       "period": "December 2026",
-      "production": 107865.14,
-      "stops": 1150,
-      "sales": 14,
-      "cancels": 1,
-      "daysElapsed": 15,
-      "dailyPace": 7191.01
+      "production": 116685.87,
+      "stops": 1239,
+      "sales": 15,
+      "cancels": 3,
+      "daysElapsed": 16,
+      "dailyPace": 7292.87
     },
     "previous": {
       "period": "November 2026",
@@ -215,65 +215,65 @@
       "dailyPace": 6259.43
     },
     "changes": {
-      "productionPace": 15,
-      "stopsPerDay": 8.6,
-      "revPerStop": 1.84
+      "productionPace": 17,
+      "stopsPerDay": 9.4,
+      "revPerStop": 2.22
     }
   },
   "technicians": [
     {
       "name": "Damian Machin",
-      "visits": 3460,
-      "revenue": 309536.69,
-      "avgRevPerVisit": 89.46,
+      "visits": 3472,
+      "revenue": 310626.37,
+      "avgRevPerVisit": 89.47,
       "resprays": 21,
       "upsells": 0
     },
     {
       "name": "David Carbajal",
-      "visits": 3014,
-      "revenue": 250977.69,
+      "visits": 3020,
+      "revenue": 251462.24,
       "avgRevPerVisit": 83.27,
       "resprays": 17,
       "upsells": 4
     },
     {
       "name": "Marcus Rubi",
-      "visits": 2782,
-      "revenue": 217024.22,
-      "avgRevPerVisit": 78.01,
+      "visits": 2790,
+      "revenue": 217728.15,
+      "avgRevPerVisit": 78.04,
       "resprays": 11,
       "upsells": 0
     },
     {
       "name": "Joseph Pagan",
-      "visits": 1974,
-      "revenue": 316204.45,
-      "avgRevPerVisit": 160.18,
+      "visits": 1983,
+      "revenue": 318701.95,
+      "avgRevPerVisit": 160.72,
       "resprays": 1,
       "upsells": 1
     },
     {
       "name": "Lenny Pierre",
-      "visits": 1475,
-      "revenue": 125127.21,
-      "avgRevPerVisit": 84.83,
+      "visits": 1480,
+      "revenue": 125522.16,
+      "avgRevPerVisit": 84.81,
       "resprays": 14,
       "upsells": 0
     },
     {
       "name": "Guillermo Rodriguez",
-      "visits": 1340,
-      "revenue": 120077.71,
-      "avgRevPerVisit": 89.61,
+      "visits": 1352,
+      "revenue": 121054.53,
+      "avgRevPerVisit": 89.54,
       "resprays": 3,
       "upsells": 0
     },
     {
       "name": "Wilbeni Pierre",
-      "visits": 1192,
-      "revenue": 106413.51,
-      "avgRevPerVisit": 89.27,
+      "visits": 1200,
+      "revenue": 106927.43,
+      "avgRevPerVisit": 89.11,
       "resprays": 4,
       "upsells": 0
     },
@@ -295,13 +295,13 @@
     }
   ],
   "techEfficiency": {
-    "avgVisitsPerTech": 2985,
-    "avgRevPerVisit": 91.06,
+    "avgVisitsPerTech": 2995,
+    "avgRevPerVisit": 91.08,
     "topPerformer": {
       "name": "Joseph Pagan",
-      "visits": 1974,
-      "revenue": 316204.45,
-      "avgRevPerVisit": 160.18,
+      "visits": 1983,
+      "revenue": 318701.95,
+      "avgRevPerVisit": 160.72,
       "resprays": 1,
       "upsells": 1
     },
@@ -319,43 +319,43 @@
     "byProgram": [
       {
         "name": "Mojo Essential",
-        "count": 11745,
-        "revenue": 1002608.78
+        "count": 11784,
+        "revenue": 1005670.66
       },
       {
         "name": "Synthetic Barrier Spray - 2 week",
-        "count": 9166,
-        "revenue": 763183.68
+        "count": 9190,
+        "revenue": 765203.54
       },
       {
         "name": "Gnat/Midge/No-seeums Service - 2 weeks",
-        "count": 885,
-        "revenue": 115300.7
+        "count": 887,
+        "revenue": 115565.68
       },
       {
         "name": "Misting System Recurring Service Bi-Monthly",
-        "count": 733,
-        "revenue": 181671.85
+        "count": 737,
+        "revenue": 183539.35
       },
       {
         "name": "HPD - 42 Days",
-        "count": 571,
-        "revenue": 44974.91
+        "count": 575,
+        "revenue": 45320.89
       },
       {
         "name": "Accelerated - Synthetic Signature Service",
-        "count": 553,
-        "revenue": 36845.26
+        "count": 554,
+        "revenue": 36909.85
       },
       {
         "name": "Synthetic Barrier Spray - 4 week",
-        "count": 482,
-        "revenue": 37715.6
+        "count": 483,
+        "revenue": 37801.59
       },
       {
         "name": "All-Natural Barrier Spray",
-        "count": 362,
-        "revenue": 37683.47
+        "count": 365,
+        "revenue": 37931.44
       },
       {
         "name": "Synthetic Signature Single Svc 2",
@@ -374,8 +374,8 @@
       },
       {
         "name": "Misting system - 4 Weeks",
-        "count": 161,
-        "revenue": 38676.32
+        "count": 164,
+        "revenue": 39306.32
       },
       {
         "name": "Re-Spray",
@@ -384,8 +384,8 @@
       },
       {
         "name": "Special Event Service",
-        "count": 146,
-        "revenue": 14683.43
+        "count": 147,
+        "revenue": 14764.42
       },
       {
         "name": "In2Care Service - 4 Weeks Service",
@@ -404,7 +404,7 @@
       },
       {
         "name": "Misting System Repair Service",
-        "count": 106,
+        "count": 108,
         "revenue": 12180.5
       },
       {
@@ -448,14 +448,14 @@
         "revenue": 5121.64
       },
       {
+        "name": "One-time Service",
+        "count": 44,
+        "revenue": 4059.54
+      },
+      {
         "name": "Flea & Tick Treatment",
         "count": 43,
         "revenue": 3816.59
-      },
-      {
-        "name": "One-time Service",
-        "count": 43,
-        "revenue": 3973.55
       },
       {
         "name": "Gnats/Midges/No-see-ums",
@@ -479,8 +479,8 @@
       },
       {
         "name": "HPD - One Time Treatment",
-        "count": 24,
-        "revenue": 2562.9
+        "count": 25,
+        "revenue": 2627.9
       },
       {
         "name": "Fly Management Service",
@@ -556,6 +556,11 @@
         "name": "Accelerated - All Natural Barrier Spray",
         "count": 3,
         "revenue": 317.97
+      },
+      {
+        "name": "Botanical Re-Spray",
+        "count": 3,
+        "revenue": 0
       },
       {
         "name": "In2Care Setup",
@@ -851,20 +856,13 @@
       },
       {
         "week": "2026-12-13",
-        "stops": 102,
-        "revenue": 9124.01
+        "stops": 191,
+        "revenue": 17944.74
       }
     ],
-    "totalWOs": 26866
+    "totalWOs": 26955
   },
   "dailyProduction": [
-    {
-      "date": "2026-11-05",
-      "stops": 119,
-      "revenue": 10006.67,
-      "techCount": 8,
-      "avgStopsPerTech": 14.9
-    },
     {
       "date": "2026-11-06",
       "stops": 102,
@@ -1067,6 +1065,13 @@
       "revenue": 9124.01,
       "techCount": 6,
       "avgStopsPerTech": 17
+    },
+    {
+      "date": "2026-12-15",
+      "stops": 89,
+      "revenue": 8820.73,
+      "techCount": 10,
+      "avgStopsPerTech": 8.9
     }
   ],
   "seasonScore": {
@@ -1079,11 +1084,11 @@
     ]
   },
   "salesBreakdown": {
-    "total": 628,
+    "total": 629,
     "value": null,
     "bySource": {
       "Barrier Spray": 223,
-      "Restart": 149,
+      "Restart": 150,
       "Event Spray": 102,
       "Noseeum": 28,
       "Misting System": 26,
@@ -1104,7 +1109,7 @@
     },
     "byProgram": {
       "Barrier Spray": 223,
-      "Restart": 149,
+      "Restart": 150,
       "Event Spray": 102,
       "Noseeum": 28,
       "Misting System": 26,
@@ -1126,24 +1131,24 @@
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services"
   },
   "cancelsBreakdown": {
-    "totalEvents": 164,
-    "uniqueAccounts": 164,
+    "totalEvents": 166,
+    "uniqueAccounts": 166,
     "byReason": {
       "Not Interested": 32,
-      "Moved": 29,
+      "Moved": 30,
       "Not recorded": 26,
       "Financial": 25,
       "Unhappy": 21,
       "Went w/Competitor": 9,
+      "No Longer Needed": 5,
       "Paused/WP": 5,
       "Barrier Spray": 5,
       "Moving": 4,
-      "No Longer Needed": 4,
       "Error": 2,
       "Not Working": 1,
       "Scheduling Conflict": 1
     },
-    "recoverable": 97,
+    "recoverable": 98,
     "definition": "Unique contacts currently categorized Inactive: Cancelled"
   }
 }

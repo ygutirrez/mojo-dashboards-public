@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T10:17:50.514Z",
+  "generated_at": "2026-12-16T10:17:57.103Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
-    "file": "sales-data-2026-12-14.csv",
-    "date": "2026-12-14",
-    "totalSales": 630,
+    "file": "sales-data-2026-12-15.csv",
+    "date": "2026-12-15",
+    "totalSales": 631,
     "totalCancels": 489,
-    "net": 141,
+    "net": 142,
     "upsells": 9,
     "csrs": [
       {
@@ -17,7 +17,7 @@
       },
       {
         "name": "Norma",
-        "sales": 201,
+        "sales": 202,
         "cancels": 166
       },
       {
@@ -279,7 +279,7 @@
       },
       {
         "week": "2026-12-14",
-        "sales": 0,
+        "sales": 1,
         "cancels": 1
       },
       {
@@ -290,7 +290,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-15T10:17:20.138Z",
+    "date": "2026-12-16T10:17:32.522Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
@@ -303,12 +303,12 @@
     "discrepancies": [
       {
         "metric": "Sales Count",
-        "csv": 630,
+        "csv": 631,
         "servSuite": 307,
-        "gap": -323,
-        "gapPct": -105,
+        "gap": -324,
+        "gapPct": -106,
         "severity": "high",
-        "explanation": "CSRs logged 323 more sales than ServSuite. Could include pending activations or data entry timing differences."
+        "explanation": "CSRs logged 324 more sales than ServSuite. Could include pending activations or data entry timing differences."
       },
       {
         "metric": "Cancel Events",
@@ -415,7 +415,7 @@
         },
         {
           "name": "Restart",
-          "count": 150
+          "count": 151
         },
         {
           "name": "Event Spray",

@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-15T10:17:18.215062+00:00",
-  "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-12-08",
+  "generated_at": "2026-12-16T10:17:30.670412+00:00",
+  "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-12-15",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
     "definition": "Unique contacts currently categorized Inactive: Cancelled",
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-14.csv",
+    "office_tally_file": "sales-data-2026-12-15.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-15T10:16:31.012Z",
-      "appointments": "2026-12-15T10:16:14.282Z",
-      "invoices": "2026-12-15T10:16:45.813Z"
+      "contacts": "2026-12-16T10:16:25.815Z",
+      "appointments": "2026-12-16T10:16:11.892Z",
+      "invoices": "2026-12-16T10:16:43.558Z"
     }
   },
   "summary": {
-    "total_cancel_events": 164,
-    "unique_accounts_cancelled": 164,
-    "total_annual_value_lost": 120423.77,
-    "avg_annual_value_per_account": 734.29,
-    "avg_customer_lifetime_days": 981,
+    "total_cancel_events": 166,
+    "unique_accounts_cancelled": 166,
+    "total_annual_value_lost": 122316.51,
+    "avg_annual_value_per_account": 736.85,
+    "avg_customer_lifetime_days": 978,
     "median_customer_lifetime_days": 750,
-    "recoverable_accounts": 97,
-    "recoverable_annual_value": 71547.83,
-    "controllable_events": 97,
-    "uncontrollable_events": 33,
+    "recoverable_accounts": 98,
+    "recoverable_annual_value": 71922.8,
+    "controllable_events": 98,
+    "uncontrollable_events": 34,
     "structural_events": 2,
     "unknown_events": 26,
-    "controllable_value_lost": 71547.83,
-    "uncontrollable_value_lost": 31299.51,
-    "total_sales_ytd": 145,
-    "net_new_customers": -19,
-    "cancel_to_sales_ratio": 1.13,
-    "active_customer_base": 1460,
-    "recorded_attrition_pct": 10.1,
-    "recent_30d_accounts": 12,
-    "recent_30d_revenue": 13264.22,
+    "controllable_value_lost": 71922.8,
+    "uncontrollable_value_lost": 32817.28,
+    "total_sales_ytd": 144,
+    "net_new_customers": -22,
+    "cancel_to_sales_ratio": 1.15,
+    "active_customer_base": 1458,
+    "recorded_attrition_pct": 10.2,
+    "recent_30d_accounts": 13,
+    "recent_30d_revenue": 12697.17,
     "recent_90d_accounts": 56,
-    "reason_known_accounts": 138,
-    "reason_capture_pct": 84.1
+    "reason_known_accounts": 140,
+    "reason_capture_pct": 84.3
   },
   "sales_context": {
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services",
-    "sales_logged_ytd": 628,
-    "sales_logged_since_first_loss": 346,
-    "sales_logged_30d": 25,
-    "sales_logged_90d": 78,
-    "restarts_ytd": 149,
-    "restarts_30d": 5,
-    "gross_activity_gap_30d": 13,
-    "sales_per_confirmed_loss_30d": 2.08,
+    "sales_logged_ytd": 629,
+    "sales_logged_since_first_loss": 347,
+    "sales_logged_30d": 24,
+    "sales_logged_90d": 77,
+    "restarts_ytd": 150,
+    "restarts_30d": 6,
+    "gross_activity_gap_30d": 11,
+    "sales_per_confirmed_loss_30d": 1.85,
     "by_category": [
       {
         "category": "Barrier Spray",
@@ -58,7 +58,7 @@
       },
       {
         "category": "Restart",
-        "sales": 149
+        "sales": 150
       },
       {
         "category": "Event Spray",
@@ -176,7 +176,7 @@
       },
       {
         "month": "2026-12",
-        "sales": 14
+        "sales": 15
       }
     ]
   },
@@ -191,10 +191,10 @@
     },
     {
       "reason": "Moved",
-      "events": 29,
-      "unique_accounts": 29,
-      "annual_value_lost": 26548.83,
-      "avg_value_per_account": 915.48,
+      "events": 30,
+      "unique_accounts": 30,
+      "annual_value_lost": 28066.6,
+      "avg_value_per_account": 935.55,
       "recoverable": false
     },
     {
@@ -230,6 +230,14 @@
       "recoverable": true
     },
     {
+      "reason": "No Longer Needed",
+      "events": 5,
+      "unique_accounts": 5,
+      "annual_value_lost": 3118.42,
+      "avg_value_per_account": 623.68,
+      "recoverable": true
+    },
+    {
       "reason": "Paused/WP",
       "events": 5,
       "unique_accounts": 5,
@@ -252,14 +260,6 @@
       "annual_value_lost": 4750.68,
       "avg_value_per_account": 1187.67,
       "recoverable": false
-    },
-    {
-      "reason": "No Longer Needed",
-      "events": 4,
-      "unique_accounts": 4,
-      "annual_value_lost": 2743.45,
-      "avg_value_per_account": 685.86,
-      "recoverable": true
     },
     {
       "reason": "Error",
@@ -294,8 +294,8 @@
     },
     {
       "csr": "Not recorded",
-      "accounts": 41,
-      "annual_value_lost": 22677.5
+      "accounts": 42,
+      "annual_value_lost": 23052.47
     },
     {
       "csr": "Norma",
@@ -304,16 +304,16 @@
     },
     {
       "csr": "Bev",
-      "accounts": 9,
-      "annual_value_lost": 8941.77
+      "accounts": 10,
+      "annual_value_lost": 10459.54
     }
   ],
   "by_program": [
     {
       "program": "Synthetic Barrier Spray - 2 week",
-      "events": 63,
-      "unique_accounts": 63,
-      "annual_value_lost": 53611.82
+      "events": 64,
+      "unique_accounts": 64,
+      "annual_value_lost": 55129.59
     },
     {
       "program": "Mojo Essential",
@@ -323,9 +323,9 @@
     },
     {
       "program": "Gnat/Midge/No-seeums Service - 2 weeks",
-      "events": 8,
-      "unique_accounts": 8,
-      "annual_value_lost": 10786.92
+      "events": 9,
+      "unique_accounts": 9,
+      "annual_value_lost": 11161.89
     },
     {
       "program": "HPD - 42 Days",
@@ -451,9 +451,9 @@
     },
     {
       "month": "2026-12",
-      "events": 1,
-      "unique_accounts": 1,
-      "annual_value_lost": 632.89
+      "events": 3,
+      "unique_accounts": 3,
+      "annual_value_lost": 2525.63
     }
   ],
   "lifetime_distribution": [
@@ -463,7 +463,7 @@
     },
     {
       "bucket": "31-90 days",
-      "count": 20
+      "count": 21
     },
     {
       "bucket": "91-180 days",
@@ -483,7 +483,7 @@
     },
     {
       "bucket": "3-5 years",
-      "count": 32
+      "count": 33
     },
     {
       "bucket": "5+ years",
@@ -499,6 +499,11 @@
       "zip": "33143",
       "events": 14,
       "unique_accounts": 14
+    },
+    {
+      "zip": "33133",
+      "events": 13,
+      "unique_accounts": 13
     },
     {
       "zip": "33156",
@@ -517,11 +522,6 @@
     },
     {
       "zip": "33134",
-      "events": 12,
-      "unique_accounts": 12
-    },
-    {
-      "zip": "33133",
       "events": 12,
       "unique_accounts": 12
     },
@@ -561,17 +561,30 @@
       "unique_accounts": 4
     },
     {
-      "zip": "33144",
+      "zip": "33189",
       "events": 3,
       "unique_accounts": 3
     },
     {
-      "zip": "33177",
+      "zip": "33144",
       "events": 3,
       "unique_accounts": 3
     }
   ],
   "recent_losses": [
+    {
+      "date": "2026-12-15",
+      "reason": "No Longer Needed",
+      "reason_source": "ServiceMinder appointment",
+      "csr": "Not recorded",
+      "service": "Gnat/Midge/No-seeums Service - 2 weeks",
+      "zip": "33189",
+      "city": "Cutler Bay",
+      "tenure_days": 63,
+      "days_since_last_service": 43,
+      "trailing_12m_revenue": 374.97,
+      "lifetime_value": 374.97
+    },
     {
       "date": "2026-12-08",
       "reason": "Financial",
@@ -584,6 +597,19 @@
       "days_since_last_service": 14,
       "trailing_12m_revenue": 632.89,
       "lifetime_value": 632.89
+    },
+    {
+      "date": "2026-12-02",
+      "reason": "Moved",
+      "reason_source": "Office Tally exact-name/date match",
+      "csr": "Bev",
+      "service": "Synthetic Barrier Spray - 2 week",
+      "zip": "33133",
+      "city": "Miami",
+      "tenure_days": 1426,
+      "days_since_last_service": 0,
+      "trailing_12m_revenue": 1517.77,
+      "lifetime_value": 6635.29
     },
     {
       "date": "2026-11-24",
@@ -805,32 +831,6 @@
       "days_since_last_service": 0,
       "trailing_12m_revenue": 847.92,
       "lifetime_value": 953.91
-    },
-    {
-      "date": "2026-11-02",
-      "reason": "Not Interested",
-      "reason_source": "Office Tally exact-name/date match",
-      "csr": "Lucy",
-      "service": "Synthetic Barrier Spray - 2 week",
-      "zip": "33157",
-      "city": "Palmetto Bay",
-      "tenure_days": 1575,
-      "days_since_last_service": 4,
-      "trailing_12m_revenue": 735.21,
-      "lifetime_value": 881.39
-    },
-    {
-      "date": "2026-10-30",
-      "reason": "Not recorded",
-      "reason_source": "missing",
-      "csr": "Not recorded",
-      "service": "Unknown",
-      "zip": "33133",
-      "city": "Miami",
-      "tenure_days": 646,
-      "days_since_last_service": 562,
-      "trailing_12m_revenue": 0,
-      "lifetime_value": 498.22
     }
   ]
 }
