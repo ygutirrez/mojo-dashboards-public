@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-16T10:17:57.103Z",
+  "generated_at": "2026-12-17T10:17:53.119Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
-    "file": "sales-data-2026-12-15.csv",
-    "date": "2026-12-15",
+    "file": "sales-data-2026-12-16.csv",
+    "date": "2026-12-16",
     "totalSales": 631,
-    "totalCancels": 489,
-    "net": 142,
+    "totalCancels": 491,
+    "net": 140,
     "upsells": 9,
     "csrs": [
       {
         "name": "Lucy",
         "sales": 353,
-        "cancels": 150
+        "cancels": 151
       },
       {
         "name": "Norma",
         "sales": 202,
-        "cancels": 166
+        "cancels": 167
       },
       {
         "name": "Bev",
@@ -280,7 +280,7 @@
       {
         "week": "2026-12-14",
         "sales": 1,
-        "cancels": 1
+        "cancels": 3
       },
       {
         "week": "2926-07-22",
@@ -290,7 +290,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-16T10:17:32.522Z",
+    "date": "2026-12-17T10:17:26.675Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
@@ -312,12 +312,12 @@
       },
       {
         "metric": "Cancel Events",
-        "csv": 489,
+        "csv": 491,
         "servSuite": 509,
         "servSuiteUnique": 155,
-        "gap": 20,
+        "gap": 18,
         "severity": "info",
-        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (489). These are fundamentally different counts."
+        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (491). These are fundamentally different counts."
       },
       {
         "metric": "Revenue (YTD)",
@@ -332,11 +332,11 @@
       "csv": [
         {
           "name": "Paused/WP",
-          "count": 124
+          "count": 125
         },
         {
           "name": "Moved",
-          "count": 96
+          "count": 97
         },
         {
           "name": "Not Interested",
