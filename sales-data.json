@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T15:30:20.091Z",
+  "updated_at": "2026-12-18T16:00:21.420Z",
   "csv_date": "2026-12-18",
   "period": "Jan 1 - Dec 18, 2026 (YTD)",
   "summary": {
-    "total_sales": 641,
+    "total_sales": 642,
     "total_cancels": 493,
-    "net": 148,
+    "net": 149,
     "paused_wp": 125,
     "paused_pct": 25,
     "days_tracked": 352
@@ -15,11 +15,17 @@
     "end": "2026-12-20",
     "label": "Dec 14 – Dec 20",
     "summary": {
-      "total_sales": 1,
+      "total_sales": 2,
       "total_cancels": 4,
-      "net": -3
+      "net": -2
     },
     "csrs": [
+      {
+        "name": "Lucy",
+        "sales": 1,
+        "cancels": 2,
+        "net": -1
+      },
       {
         "name": "Norma",
         "sales": 1,
@@ -31,19 +37,13 @@
         "sales": 0,
         "cancels": 0,
         "net": 0
-      },
-      {
-        "name": "Lucy",
-        "sales": 0,
-        "cancels": 2,
-        "net": -2
       }
     ]
   },
   "csrs": [
     {
       "name": "Lucy",
-      "sales": 362,
+      "sales": 363,
       "cancels": 152
     },
     {
@@ -165,11 +165,11 @@
       "count": 17
     },
     {
-      "name": "Perimeter Pest",
-      "count": 15
+      "name": "Noseeum/Mosquito",
+      "count": 16
     },
     {
-      "name": "Noseeum/Mosquito",
+      "name": "Perimeter Pest",
       "count": 15
     },
     {
@@ -218,6 +218,13 @@
     }
   ],
   "recent_activity": [
+    {
+      "date": "2026-12-18",
+      "dateFmt": "Dec 18",
+      "type": "Sale",
+      "category": "Noseeum/Mosquito",
+      "csr": "Lucy"
+    },
     {
       "date": "2026-12-17",
       "dateFmt": "Dec 17",
@@ -280,13 +287,6 @@
       "type": "Sale",
       "category": "Restart",
       "csr": "Bev"
-    },
-    {
-      "date": "2026-12-09",
-      "dateFmt": "Dec 9",
-      "type": "Sale",
-      "category": "Event Spray",
-      "csr": "Norma"
     }
   ],
   "top_reason": {
