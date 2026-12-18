@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17T10:18:08.872Z",
-  "period": "Jan 1 - Dec 17, 2026 (YTD)",
+  "updated_at": "2026-12-18T10:18:08.661Z",
+  "period": "Jan 1 - Dec 18, 2026 (YTD)",
   "summary": {
     "total_sales": 641,
-    "total_cancels": 492,
+    "total_cancels": 493,
     "total_service_sales": 307,
     "total_sale_value": 306072,
     "total_annual_value": 101976,
-    "total_revenue": 2468939,
-    "total_invoices": 26794,
+    "total_revenue": 2475459,
+    "total_invoices": 26849,
     "total_discounts": 15611,
-    "net": 149,
-    "days_tracked": 351,
+    "net": 148,
+    "days_tracked": 352,
     "sales_per_day": 1.8,
-    "revenue_per_day": 7034
+    "revenue_per_day": 7033
   },
   "office_tally": {
-    "csv_date": "2026-12-16",
+    "csv_date": "2026-12-17",
     "total_sales": 641,
-    "total_cancels": 492,
-    "net": 149,
+    "total_cancels": 493,
+    "net": 148,
     "paused_wp": 125,
     "paused_pct": 25,
     "sale_categories": [
@@ -113,7 +113,7 @@
       },
       {
         "name": "Not Interested",
-        "count": 93,
+        "count": 94,
         "pct": 19
       },
       {
@@ -334,7 +334,7 @@
     {
       "name": "Lucy",
       "sales": 362,
-      "cancels": 151
+      "cancels": 152
     },
     {
       "name": "Norma",
@@ -451,20 +451,20 @@
       "week": "Dec 14",
       "sales": 0,
       "cancels": 0,
-      "revenue": 17931,
+      "revenue": 27505,
       "net": 0,
       "cumulative_sales": 0,
-      "cumulative_revenue": 2459365
+      "cumulative_revenue": 2468939
     }
   ],
   "active_customers": 2060,
   "customer_goal": 4000,
   "revenue_pace": {
     "target_annual": 5000000,
-    "ytd_revenue": 2468939,
-    "days_elapsed": 351,
+    "ytd_revenue": 2475459,
+    "days_elapsed": 352,
     "days_total": 365,
-    "projected_annual": 2567415,
+    "projected_annual": 2566882,
     "on_pace": false,
     "pct_of_target": 51.3
   },
@@ -479,27 +479,27 @@
     "service_mix": "ServiceMinder/ServSuite processed sales detail is used for service/source/program mix only",
     "revenue": "ServiceMinder Org Download API invoices",
     "sales_and_cancels": "Office tally / sales CSV remains source of truth for customer-level sales and cancels",
-    "serviceminder_cutover_at": "2026-12-17T10:18:08.872Z"
+    "serviceminder_cutover_at": "2026-12-18T10:18:08.661Z"
   },
   "data_freshness": {
-    "sales_csv_date": "2026-12-16",
-    "generated_at": "2026-12-17T10:17:29.017Z"
+    "sales_csv_date": "2026-12-17",
+    "generated_at": "2026-12-18T10:17:24.762Z"
   },
   "total_sales": 641,
-  "total_cancels": 492,
+  "total_cancels": 493,
   "serviceminder": {
-    "generated_at": "2026-12-17T10:18:08.872Z",
+    "generated_at": "2026-12-18T10:18:08.661Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-17T10:17:02.078Z",
+      "generated_at": "2026-12-18T10:16:57.006Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 59697,
+      "appointments": 59772,
       "contacts": 14359,
-      "invoices": 51412,
+      "invoices": 51467,
       "proposals": 1668
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -609,24 +609,24 @@
     "write_existing_applied": true
   },
   "serviceminder_sales_kpi": {
-    "revenue": 2468939,
+    "revenue": 2475459,
     "proposals": 1668,
     "invoiced_proposals": 1192,
     "complete_proposals": 364,
     "sources": {
-      "Online": 17043,
-      "Referral": 14665,
-      "MoJo Customer": 7536,
-      "Yard Sign": 5066,
-      "Direct Mail Postcard": 4777,
-      "Mosquito Joe Vehicle": 3684,
-      "Other": 1771,
-      "Advertising": 1296,
-      "Printed Material": 656,
+      "Online": 17059,
+      "Referral": 14677,
+      "MoJo Customer": 7546,
+      "Yard Sign": 5067,
+      "Direct Mail Postcard": 4778,
+      "Mosquito Joe Vehicle": 3686,
+      "Other": 1776,
+      "Advertising": 1298,
+      "Printed Material": 657,
       "Mail Advertising": 552,
       "Existing Customer": 481,
       "Online Search": 360,
-      "DMP": 230,
+      "DMP": 232,
       "Local Branding": 105,
       "Neighborly": 104,
       "Accelerated": 101,
@@ -729,11 +729,11 @@
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 128245.78,
-        "invoices": 1340,
-        "appointments": 4849,
+        "invoiceRevenue": 134765.83,
+        "invoices": 1395,
+        "appointments": 4846,
         "proposals": 0,
-        "cancels": 166
+        "cancels": 168
       }
     ]
   }

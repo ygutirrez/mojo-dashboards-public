@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T10:17:53.119Z",
+  "generated_at": "2026-12-18T10:17:52.551Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
-    "file": "sales-data-2026-12-16.csv",
-    "date": "2026-12-16",
+    "file": "sales-data-2026-12-17.csv",
+    "date": "2026-12-17",
     "totalSales": 631,
-    "totalCancels": 491,
-    "net": 140,
+    "totalCancels": 492,
+    "net": 139,
     "upsells": 9,
     "csrs": [
       {
         "name": "Lucy",
         "sales": 353,
-        "cancels": 151
+        "cancels": 152
       },
       {
         "name": "Norma",
@@ -280,7 +280,7 @@
       {
         "week": "2026-12-14",
         "sales": 1,
-        "cancels": 3
+        "cancels": 4
       },
       {
         "week": "2926-07-22",
@@ -290,7 +290,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-17T10:17:26.675Z",
+    "date": "2026-12-18T10:17:22.371Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
@@ -312,12 +312,12 @@
       },
       {
         "metric": "Cancel Events",
-        "csv": 491,
+        "csv": 492,
         "servSuite": 509,
         "servSuiteUnique": 155,
-        "gap": 18,
+        "gap": 17,
         "severity": "info",
-        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (491). These are fundamentally different counts."
+        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (492). These are fundamentally different counts."
       },
       {
         "metric": "Revenue (YTD)",
@@ -340,7 +340,7 @@
         },
         {
           "name": "Not Interested",
-          "count": 92
+          "count": 93
         },
         {
           "name": "Financial",
