@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:00:21.854Z",
+  "generated_at": "2026-12-18T14:30:21.235Z",
   "generated_date": "December 18, 2026",
   "sales": {
     "csv_date": "2026-12-18",
@@ -95,10 +95,10 @@
     "blowers_active": 13
   },
   "revenue": {
-    "ytd_invoiced": 2475459,
+    "ytd_invoiced": 2475789,
     "avg_per_visit": 82,
-    "mtd": 134766,
-    "mtd_jobs": 1395
+    "mtd": 135096,
+    "mtd_jobs": 1399
   },
   "operations": {
     "total_jobs": 18651,
@@ -111,18 +111,18 @@
     "working_days_ytd": 252
   },
   "serviceminder": {
-    "generated_at": "2026-12-18T13:06:36.856Z",
+    "generated_at": "2026-12-18T14:16:41.664Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-18T13:06:29.220Z",
+      "generated_at": "2026-12-18T14:16:33.193Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 59772,
+      "appointments": 59789,
       "contacts": 14359,
-      "invoices": 51467,
+      "invoices": 51471,
       "proposals": 1668
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -233,12 +233,12 @@
   },
   "serviceminder_sales_preview": {
     "total_sales": 1556,
-    "total_cancels": 622,
-    "net": 934,
+    "total_cancels": 624,
+    "net": 932,
     "cancel_reasons": {
       "Scheduling Conflict": 131,
+      "Workpool": 121,
       "No Longer Needed": 120,
-      "Workpool": 119,
       "Error": 104,
       "Moving": 53,
       "Financial": 42,
