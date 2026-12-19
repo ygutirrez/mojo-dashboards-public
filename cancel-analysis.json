@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:17:20.421281+00:00",
+  "generated_at": "2026-12-19T10:17:19.265612+00:00",
   "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-12-17",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
@@ -7,12 +7,12 @@
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-17.csv",
+    "office_tally_file": "sales-data-2026-12-18.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-18T10:16:37.361Z",
-      "appointments": "2026-12-18T10:16:26.335Z",
-      "invoices": "2026-12-18T10:16:45.413Z"
+      "contacts": "2026-12-19T10:16:29.639Z",
+      "appointments": "2026-12-19T10:16:15.450Z",
+      "invoices": "2026-12-19T10:16:37.683Z"
     }
   },
   "summary": {
@@ -33,24 +33,24 @@
     "total_sales_ytd": 143,
     "net_new_customers": -26,
     "cancel_to_sales_ratio": 1.18,
-    "active_customer_base": 1455,
+    "active_customer_base": 1454,
     "recorded_attrition_pct": 10.4,
-    "recent_30d_accounts": 13,
-    "recent_30d_revenue": 13223.2,
+    "recent_30d_accounts": 11,
+    "recent_30d_revenue": 12189.56,
     "recent_90d_accounts": 59,
     "reason_known_accounts": 143,
     "reason_capture_pct": 84.6
   },
   "sales_context": {
     "definition": "Office Tally rows recorded as Sale; includes new programs, restarts, one-time work, and add-on services",
-    "sales_logged_ytd": 629,
-    "sales_logged_since_first_loss": 347,
-    "sales_logged_30d": 22,
-    "sales_logged_90d": 77,
+    "sales_logged_ytd": 630,
+    "sales_logged_since_first_loss": 348,
+    "sales_logged_30d": 20,
+    "sales_logged_90d": 78,
     "restarts_ytd": 150,
-    "restarts_30d": 6,
+    "restarts_30d": 5,
     "gross_activity_gap_30d": 9,
-    "sales_per_confirmed_loss_30d": 1.69,
+    "sales_per_confirmed_loss_30d": 1.82,
     "by_category": [
       {
         "category": "Barrier Spray",
@@ -77,11 +77,11 @@
         "sales": 17
       },
       {
-        "category": "Perimeter Pest",
-        "sales": 15
+        "category": "Noseeum/Mosquito",
+        "sales": 16
       },
       {
-        "category": "Noseeum/Mosquito",
+        "category": "Perimeter Pest",
         "sales": 15
       },
       {
@@ -176,7 +176,7 @@
       },
       {
         "month": "2026-12",
-        "sales": 15
+        "sales": 16
       }
     ]
   },
