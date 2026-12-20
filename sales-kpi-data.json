@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19T10:18:06.304Z",
-  "period": "Jan 1 - Dec 19, 2026 (YTD)",
+  "updated_at": "2026-12-20T10:18:17.175Z",
+  "period": "Jan 1 - Dec 20, 2026 (YTD)",
   "summary": {
     "total_sales": 475,
     "total_cancels": 272,
     "total_service_sales": 307,
     "total_sale_value": 306072,
     "total_annual_value": 101976,
-    "total_revenue": 2477636,
-    "total_invoices": 26877,
+    "total_revenue": 2480188,
+    "total_invoices": 26910,
     "total_discounts": 15611,
     "net": 203,
-    "days_tracked": 353,
+    "days_tracked": 354,
     "sales_per_day": 2.3,
-    "revenue_per_day": 7019
+    "revenue_per_day": 7006
   },
   "office_tally": {
     "csv_date": "2026-07-23",
@@ -452,12 +452,12 @@
   "customer_goal": 4000,
   "revenue_pace": {
     "target_annual": 5000000,
-    "ytd_revenue": 2477636,
-    "days_elapsed": 353,
+    "ytd_revenue": 2480188,
+    "days_elapsed": 354,
     "days_total": 365,
-    "projected_annual": 2561862,
+    "projected_annual": 2557256,
     "on_pace": false,
-    "pct_of_target": 51.2
+    "pct_of_target": 51.1
   },
   "serviceminder_sales_preview": {
     "total_sales": 307,
@@ -470,7 +470,7 @@
     "service_mix": "ServiceMinder/ServSuite processed sales detail is used for service/source/program mix only",
     "revenue": "ServiceMinder Org Download API invoices",
     "sales_and_cancels": "Office tally / sales CSV remains source of truth for customer-level sales and cancels",
-    "serviceminder_cutover_at": "2026-12-19T10:18:06.304Z"
+    "serviceminder_cutover_at": "2026-12-20T10:18:17.175Z"
   },
   "data_freshness": {
     "sales_csv_date": "2026-07-23",
@@ -479,18 +479,18 @@
   "total_sales": 475,
   "total_cancels": 272,
   "serviceminder": {
-    "generated_at": "2026-12-19T10:18:06.304Z",
+    "generated_at": "2026-12-20T10:18:17.175Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
       "status": "ok",
-      "generated_at": "2026-12-19T10:16:55.887Z",
+      "generated_at": "2026-12-20T10:17:00.138Z",
       "kinds_ok": 4,
       "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 59828,
+      "appointments": 59832,
       "contacts": 14360,
-      "invoices": 51495,
+      "invoices": 51528,
       "proposals": 1668
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
@@ -600,22 +600,22 @@
     "write_existing_applied": true
   },
   "serviceminder_sales_kpi": {
-    "revenue": 2477636,
+    "revenue": 2480188,
     "proposals": 1668,
-    "invoiced_proposals": 1191,
-    "complete_proposals": 365,
+    "invoiced_proposals": 1190,
+    "complete_proposals": 366,
     "sources": {
-      "Online": 17063,
-      "Referral": 14685,
-      "MoJo Customer": 7550,
-      "Yard Sign": 5071,
+      "Online": 17075,
+      "Referral": 14693,
+      "MoJo Customer": 7552,
+      "Yard Sign": 5076,
       "Direct Mail Postcard": 4780,
-      "Mosquito Joe Vehicle": 3687,
+      "Mosquito Joe Vehicle": 3688,
       "Other": 1778,
-      "Advertising": 1299,
-      "Printed Material": 657,
+      "Advertising": 1300,
+      "Printed Material": 659,
       "Mail Advertising": 552,
-      "Existing Customer": 482,
+      "Existing Customer": 483,
       "Online Search": 360,
       "DMP": 232,
       "Local Branding": 105,
@@ -720,9 +720,9 @@
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 136943.39,
-        "invoices": 1423,
-        "appointments": 4845,
+        "invoiceRevenue": 139494.68,
+        "invoices": 1456,
+        "appointments": 4844,
         "proposals": 0,
         "cancels": 170
       }

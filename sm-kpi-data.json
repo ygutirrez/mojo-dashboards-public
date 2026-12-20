@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-19T10:17:50.083Z",
+    "generated": "2026-12-20T10:18:00.770Z",
     "version": 3,
     "source": "ServiceMinder Org API + Office Sales Tally",
-    "dataThrough": "2026-12-18",
-    "serviceMinderSyncAt": "2026-12-19T10:16:55.872Z",
+    "dataThrough": "2026-12-20",
+    "serviceMinderSyncAt": "2026-12-20T10:17:00.129Z",
     "sources": [
       "ServiceMinder completed appointments",
       "ServiceMinder org downloads",
@@ -14,17 +14,17 @@
   },
   "summary": {
     "ytd": {
-      "production": 2473451.01,
-      "stops": 27144,
-      "avgRevPerStop": 91.12,
+      "production": 2476002.3,
+      "stops": 27178,
+      "avgRevPerStop": 91.1,
       "sales": 630,
       "cancels": 169,
       "netCustomerChange": 461,
       "estimates": 187,
       "estimateConversion": 0,
-      "dailyProductionRate": 7006.94,
-      "annualPace": 2557534,
-      "daysElapsed": 353
+      "dailyProductionRate": 6994.36,
+      "annualPace": 2552940,
+      "daysElapsed": 354
     },
     "techCount": 9,
     "topTech": {
@@ -183,8 +183,8 @@
     },
     {
       "period": "December 2026",
-      "production": 134957.22,
-      "stops": 1428,
+      "production": 137508.51,
+      "stops": 1462,
       "skips": 0,
       "estimatesReceived": 0,
       "estimatesCompleted": 0,
@@ -192,18 +192,18 @@
       "salesAccounts": 16,
       "cancelsDollars": 0,
       "cancelsAccounts": 6,
-      "revenuePerStop": 94.51
+      "revenuePerStop": 94.06
     }
   ],
   "monthlyComparison": {
     "current": {
       "period": "December 2026",
-      "production": 134957.22,
-      "stops": 1428,
+      "production": 137508.51,
+      "stops": 1462,
       "sales": 16,
       "cancels": 6,
-      "daysElapsed": 19,
-      "dailyPace": 7103.01
+      "daysElapsed": 20,
+      "dailyPace": 6875.43
     },
     "previous": {
       "period": "November 2026",
@@ -215,9 +215,9 @@
       "dailyPace": 6259.43
     },
     "changes": {
-      "productionPace": 13,
-      "stopsPerDay": 7.1,
-      "revPerStop": 2.55
+      "productionPace": 10,
+      "stopsPerDay": 5,
+      "revPerStop": 2.1
     }
   },
   "technicians": [
@@ -271,9 +271,9 @@
     },
     {
       "name": "Wilbeni Pierre",
-      "visits": 1215,
-      "revenue": 108162.38,
-      "avgRevPerVisit": 89.02,
+      "visits": 1230,
+      "revenue": 109398.33,
+      "avgRevPerVisit": 88.94,
       "resprays": 4,
       "upsells": 0
     },
@@ -295,8 +295,8 @@
     }
   ],
   "techEfficiency": {
-    "avgVisitsPerTech": 3016,
-    "avgRevPerVisit": 91.12,
+    "avgVisitsPerTech": 3020,
+    "avgRevPerVisit": 91.1,
     "topPerformer": {
       "name": "Joseph Pagan",
       "visits": 2000,
@@ -319,13 +319,13 @@
     "byProgram": [
       {
         "name": "Mojo Essential",
-        "count": 11823,
-        "revenue": 1009007.26
+        "count": 11841,
+        "revenue": 1010417
       },
       {
         "name": "Synthetic Barrier Spray - 2 week",
-        "count": 9288,
-        "revenue": 773540.5
+        "count": 9301,
+        "revenue": 774546.07
       },
       {
         "name": "Gnat/Midge/No-seeums Service - 2 weeks",
@@ -349,13 +349,13 @@
       },
       {
         "name": "Synthetic Barrier Spray - 4 week",
-        "count": 487,
-        "revenue": 38174.55
+        "count": 488,
+        "revenue": 38234.54
       },
       {
         "name": "All-Natural Barrier Spray",
-        "count": 371,
-        "revenue": 38525.38
+        "count": 372,
+        "revenue": 38601.37
       },
       {
         "name": "Synthetic Signature Single Svc 2",
@@ -543,6 +543,11 @@
         "revenue": 40
       },
       {
+        "name": "Botanical Re-Spray",
+        "count": 4,
+        "revenue": 0
+      },
+      {
         "name": "Quarterly Tick & Flea Treatment",
         "count": 3,
         "revenue": 287.97
@@ -561,11 +566,6 @@
         "name": "Accelerated - All Natural Barrier Spray",
         "count": 3,
         "revenue": 317.97
-      },
-      {
-        "name": "Botanical Re-Spray",
-        "count": 3,
-        "revenue": 0
       },
       {
         "name": "In2Care Setup",
@@ -856,27 +856,18 @@
       },
       {
         "week": "2026-12-13",
-        "stops": 380,
-        "revenue": 36216.09
+        "stops": 413,
+        "revenue": 38767.38
+      },
+      {
+        "week": "2026-12-20",
+        "stops": 1,
+        "revenue": 0
       }
     ],
-    "totalWOs": 27144
+    "totalWOs": 27178
   },
   "dailyProduction": [
-    {
-      "date": "2026-11-10",
-      "stops": 102,
-      "revenue": 9281.84,
-      "techCount": 7,
-      "avgStopsPerTech": 14.6
-    },
-    {
-      "date": "2026-11-11",
-      "stops": 95,
-      "revenue": 8911.39,
-      "techCount": 7,
-      "avgStopsPerTech": 13.6
-    },
     {
       "date": "2026-11-12",
       "stops": 134,
@@ -1072,6 +1063,20 @@
       "revenue": 2177.56,
       "techCount": 7,
       "avgStopsPerTech": 4
+    },
+    {
+      "date": "2026-12-19",
+      "stops": 33,
+      "revenue": 2551.29,
+      "techCount": 2,
+      "avgStopsPerTech": 16.5
+    },
+    {
+      "date": "2026-12-20",
+      "stops": 1,
+      "revenue": 0,
+      "techCount": 1,
+      "avgStopsPerTech": 1
     }
   ],
   "seasonScore": {
