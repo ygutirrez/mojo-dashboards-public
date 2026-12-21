@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T21:30:16.649Z",
+  "updated_at": "2026-12-21T22:00:18.127Z",
   "csv_date": "2026-12-21",
   "period": "Jan 1 - Dec 21, 2026 (YTD)",
   "summary": {
-    "total_sales": 642,
+    "total_sales": 643,
     "total_cancels": 495,
-    "net": 147,
+    "net": 148,
     "paused_wp": 126,
     "paused_pct": 25,
     "days_tracked": 355
@@ -15,11 +15,17 @@
     "end": "2026-12-27",
     "label": "Dec 21 – Dec 27",
     "summary": {
-      "total_sales": 0,
+      "total_sales": 1,
       "total_cancels": 2,
-      "net": -2
+      "net": -1
     },
     "csrs": [
+      {
+        "name": "Norma",
+        "sales": 1,
+        "cancels": 1,
+        "net": 0
+      },
       {
         "name": "Lucy",
         "sales": 0,
@@ -28,12 +34,6 @@
       },
       {
         "name": "Bev",
-        "sales": 0,
-        "cancels": 1,
-        "net": -1
-      },
-      {
-        "name": "Norma",
         "sales": 0,
         "cancels": 1,
         "net": -1
@@ -48,7 +48,7 @@
     },
     {
       "name": "Norma",
-      "sales": 202,
+      "sales": 203,
       "cancels": 168
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "name": "HPD  (Indoor)",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Fleas/Ticks",
@@ -218,6 +218,13 @@
     }
   ],
   "recent_activity": [
+    {
+      "date": "2026-12-21",
+      "dateFmt": "Dec 21",
+      "type": "Sale",
+      "category": "HPD  (Indoor)",
+      "csr": "Norma"
+    },
     {
       "date": "2026-12-21",
       "dateFmt": "Dec 21",
@@ -280,13 +287,6 @@
       "type": "Sale",
       "category": "Event Spray",
       "csr": "Norma"
-    },
-    {
-      "date": "2026-12-10",
-      "dateFmt": "Dec 10",
-      "type": "Sale",
-      "category": "Event Spray",
-      "csr": "Norma"
     }
   ],
   "top_reason": {
@@ -313,7 +313,11 @@
     {
       "name": "Jordan",
       "count": 1
+    },
+    {
+      "name": "$25 - Standard service",
+      "count": 1
     }
   ],
-  "total_upsells": 9
+  "total_upsells": 10
 }
