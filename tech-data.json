@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-21T13:00:40.928Z",
-  "updated_at": "2026-12-21T13:00:40.928Z",
+  "generated_at": "2026-12-21T15:00:37.091Z",
+  "updated_at": "2026-12-21T15:00:37.092Z",
   "period": "Jan 1 - Dec 21, 2026 (YTD)",
   "summary": {
-    "total_jobs": 16893,
+    "total_jobs": 16935,
     "total_techs": 9,
     "resprays": 164,
     "first_time_success": "99.0%",
     "total_upsells": 5,
-    "total_revenue": 1588142
+    "total_revenue": 1594069
   },
   "employees": [
     {
       "name": "Damian Machin",
       "initials": "DM",
-      "jobs": 3499,
-      "revenue": 312992.81,
+      "jobs": 3504,
+      "revenue": 313466.76,
       "resprays": 21,
       "upsells": 0,
       "rank": 1
@@ -32,8 +32,8 @@
     {
       "name": "Marcus Rubi",
       "initials": "MR",
-      "jobs": 2810,
-      "revenue": 219260.87,
+      "jobs": 2814,
+      "revenue": 219544.83,
       "resprays": 11,
       "upsells": 0,
       "rank": 3
@@ -41,8 +41,8 @@
     {
       "name": "Joseph Pagan",
       "initials": "JP",
-      "jobs": 2000,
-      "revenue": 322001.95,
+      "jobs": 2021,
+      "revenue": 326144.91,
       "resprays": 1,
       "upsells": 1,
       "rank": 4
@@ -50,8 +50,8 @@
     {
       "name": "Lenny Pierre",
       "initials": "LP",
-      "jobs": 1506,
-      "revenue": 127818.93,
+      "jobs": 1511,
+      "revenue": 128228.88,
       "resprays": 14,
       "upsells": 0,
       "rank": 5
@@ -59,8 +59,8 @@
     {
       "name": "Guillermo Rodriguez",
       "initials": "GR",
-      "jobs": 1372,
-      "revenue": 123039.16,
+      "jobs": 1376,
+      "revenue": 123420.12,
       "resprays": 3,
       "upsells": 0,
       "rank": 6
@@ -68,8 +68,8 @@
     {
       "name": "Wilbeni Pierre",
       "initials": "WP",
-      "jobs": 1230,
-      "revenue": 109398.33,
+      "jobs": 1233,
+      "revenue": 109633.4,
       "resprays": 4,
       "upsells": 0,
       "rank": 7
@@ -182,14 +182,44 @@
     "y2026": []
   },
   "current_day": {
-    "date": "2026-12-19",
-    "jobs": 15,
-    "revenue": 1235.95,
+    "date": "2026-12-21",
+    "jobs": 25,
+    "revenue": 2081.85,
     "technicians": [
       {
+        "name": "Damian Machin",
+        "jobs": 5,
+        "revenue": 473.95,
+        "resprays": 0
+      },
+      {
+        "name": "Lenny Pierre",
+        "jobs": 5,
+        "revenue": 409.95,
+        "resprays": 0
+      },
+      {
+        "name": "Guillermo Rodriguez",
+        "jobs": 4,
+        "revenue": 380.96,
+        "resprays": 0
+      },
+      {
+        "name": "Joseph Pagan",
+        "jobs": 4,
+        "revenue": 297.96,
+        "resprays": 0
+      },
+      {
+        "name": "Marcus Rubi",
+        "jobs": 4,
+        "revenue": 283.96,
+        "resprays": 0
+      },
+      {
         "name": "Wilbeni Pierre",
-        "jobs": 15,
-        "revenue": 1235.95,
+        "jobs": 3,
+        "revenue": 235.07,
         "resprays": 0
       }
     ]
@@ -197,10 +227,47 @@
   "this_week": {
     "start": "2026-12-21",
     "end": "2026-12-27",
-    "jobs": 0,
-    "revenue": 0,
-    "prior_week_jobs": 290,
-    "technicians": []
+    "jobs": 25,
+    "revenue": 2081.85,
+    "prior_week_jobs": 307,
+    "technicians": [
+      {
+        "name": "Damian Machin",
+        "jobs": 5,
+        "revenue": 473.95,
+        "resprays": 0
+      },
+      {
+        "name": "Lenny Pierre",
+        "jobs": 5,
+        "revenue": 409.95,
+        "resprays": 0
+      },
+      {
+        "name": "Guillermo Rodriguez",
+        "jobs": 4,
+        "revenue": 380.96,
+        "resprays": 0
+      },
+      {
+        "name": "Joseph Pagan",
+        "jobs": 4,
+        "revenue": 297.96,
+        "resprays": 0
+      },
+      {
+        "name": "Marcus Rubi",
+        "jobs": 4,
+        "revenue": 283.96,
+        "resprays": 0
+      },
+      {
+        "name": "Wilbeni Pierre",
+        "jobs": 3,
+        "revenue": 235.07,
+        "resprays": 0
+      }
+    ]
   },
   "weekly_trend": [
     {
@@ -225,13 +292,13 @@
       "start": "2026-12-14",
       "end": "2026-12-20",
       "label": "Dec 14–Dec 20",
-      "jobs": 290
+      "jobs": 307
     },
     {
       "start": "2026-12-21",
       "end": "2026-12-27",
       "label": "Dec 21–Dec 27",
-      "jobs": 0
+      "jobs": 25
     }
   ],
   "sources": {
@@ -240,10 +307,10 @@
       "system": "ServiceMinder appointments API",
       "coverage": {
         "min": "2026-01-01",
-        "max": "2026-12-20"
+        "max": "2026-12-21"
       },
       "status": "current",
-      "detail": "27,178 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "27,230 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
@@ -320,7 +387,7 @@
       "system": "ServiceMinder Org Download invoices",
       "coverage": {
         "min": "2020-01-01",
-        "max": "2026-12-19"
+        "max": "2026-12-21"
       },
       "status": "current",
       "detail": "Invoice Total summed by Invoice Date across all staff. Company invoices and completed-appointment production are different measures."
@@ -571,7 +638,7 @@
       "icon": "🔥",
       "title": "Iron Man",
       "name": "Damian Machin",
-      "stat": "Most jobs — 3499"
+      "stat": "Most jobs — 3504"
     },
     {
       "icon": "⚡",
@@ -583,7 +650,7 @@
       "icon": "🎯",
       "title": "Runner Up",
       "name": "David Carbajal",
-      "stat": "3045 jobs — 454 behind!"
+      "stat": "3045 jobs — 459 behind!"
     },
     {
       "icon": "🛡️",
@@ -595,7 +662,7 @@
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 164 re-sprays out of 16893!"
+      "stat": "Only 164 re-sprays out of 16935!"
     }
   ]
 }
