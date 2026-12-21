@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:17:23.866889+00:00",
+  "generated_at": "2026-12-21T10:17:07.760025+00:00",
   "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-12-17",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
@@ -7,12 +7,12 @@
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-18.csv",
+    "office_tally_file": "sales-data-2026-12-21.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-20T10:16:40.792Z",
-      "appointments": "2026-12-20T10:16:28.804Z",
-      "invoices": "2026-12-20T10:16:48.910Z"
+      "contacts": "2026-12-21T10:16:15.877Z",
+      "appointments": "2026-12-21T10:16:04.629Z",
+      "invoices": "2026-12-21T10:16:27.561Z"
     }
   },
   "summary": {
@@ -37,7 +37,7 @@
     "recorded_attrition_pct": 10.4,
     "recent_30d_accounts": 11,
     "recent_30d_revenue": 12189.56,
-    "recent_90d_accounts": 58,
+    "recent_90d_accounts": 57,
     "reason_known_accounts": 143,
     "reason_capture_pct": 84.6
   },

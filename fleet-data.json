@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-20T10:18:01.092Z",
-  "data_period": "2026-12-12 to 2026-12-19",
+  "updated_at": "2026-12-21T10:17:39.751Z",
+  "data_period": "2026-12-13 to 2026-12-20",
   "summary": {
     "active_vehicles": 12,
     "total_vehicles": 16,
-    "total_miles": 2151,
-    "total_trips": 551,
-    "total_drive_hours": 145,
+    "total_miles": 2166,
+    "total_trips": 583,
+    "total_drive_hours": 148,
     "avg_safety_score": 99,
-    "total_speeding_events": 5585,
+    "total_speeding_events": 5388,
     "total_hard_brakes": 8,
-    "avg_miles_per_trip": 3.9
+    "avg_miles_per_trip": 3.7
   },
   "vehicles": [
     {
@@ -100,30 +100,30 @@
     {
       "truck": "Best Pest 2",
       "driver": "Luis Zamora",
-      "trips": 76,
-      "miles": 628.2,
-      "drive_hours": 32,
+      "trips": 74,
+      "miles": 598.4,
+      "drive_hours": 30.4,
       "hard_brakes": 0,
       "rapid_accels": 0,
-      "speeding_events": 1514,
-      "top_speed": 76,
+      "speeding_events": 1316,
+      "top_speed": 75,
       "safety_score": 100,
       "hard_brakes_per_100mi": 0,
-      "miles_per_trip": 8.3
+      "miles_per_trip": 8.1
     },
     {
       "truck": "Truck 10",
       "driver": "Unassigned",
-      "trips": 56,
-      "miles": 241.3,
-      "drive_hours": 18.8,
+      "trips": 68,
+      "miles": 244.3,
+      "drive_hours": 20.9,
       "hard_brakes": 1,
       "rapid_accels": 1,
-      "speeding_events": 1099,
-      "top_speed": 83,
+      "speeding_events": 914,
+      "top_speed": 81,
       "safety_score": 98,
       "hard_brakes_per_100mi": 0.4,
-      "miles_per_trip": 4.3
+      "miles_per_trip": 3.6
     },
     {
       "truck": "Truck 16",
@@ -170,16 +170,16 @@
     {
       "truck": "Truck 14",
       "driver": "Unassigned",
-      "trips": 73,
-      "miles": 232.2,
-      "drive_hours": 16.9,
+      "trips": 95,
+      "miles": 273.6,
+      "drive_hours": 19.5,
       "hard_brakes": 4,
       "rapid_accels": 0,
-      "speeding_events": 739,
+      "speeding_events": 925,
       "top_speed": 83,
       "safety_score": 92,
-      "hard_brakes_per_100mi": 1.7,
-      "miles_per_trip": 3.2
+      "hard_brakes_per_100mi": 1.5,
+      "miles_per_trip": 2.9
     }
   ],
   "alerts": [
@@ -187,14 +187,7 @@
       "driver": "Luis Zamora",
       "truck": "Best Pest 2",
       "safety_score": 100,
-      "speeding_events": 1514,
-      "issue": "Excessive speeding"
-    },
-    {
-      "driver": "Unassigned",
-      "truck": "Truck 10",
-      "safety_score": 98,
-      "speeding_events": 1099,
+      "speeding_events": 1316,
       "issue": "Excessive speeding"
     }
   ],
@@ -1125,6 +1118,17 @@
       "total_drive_min": 8676,
       "total_hard_brakes": 8,
       "total_speeding": 5585,
+      "avg_safety": 99
+    },
+    {
+      "date": "2026-12-20",
+      "active_trucks": 12,
+      "total_vehicles": 16,
+      "total_trips": 583,
+      "total_miles": 2166,
+      "total_drive_min": 8863,
+      "total_hard_brakes": 8,
+      "total_speeding": 5388,
       "avg_safety": 99
     }
   ]

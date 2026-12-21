@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T10:18:08.511Z",
-  "health_score": 94,
+  "generated_at": "2026-12-21T10:17:47.309Z",
+  "health_score": 91,
   "summary": {
     "total_data_files": 17,
-    "healthy": 14,
-    "stale": 3,
+    "healthy": 13,
+    "stale": 4,
     "missing": 0,
     "invalid": 0,
-    "critical_issues": 1,
+    "critical_issues": 2,
     "warnings": 2,
     "dashboards": 26,
     "dashboards_ok": 26,
@@ -16,10 +16,16 @@
   },
   "critical_issues": [
     {
+      "file": "sales-data.json",
+      "problem": "stale",
+      "source": "Office Tracking CSV",
+      "age": "48h"
+    },
+    {
       "file": "retention-data.json",
       "problem": "stale",
       "source": "ServSuite",
-      "age": "3577.6h"
+      "age": "3601.6h"
     }
   ],
   "data_files": [
@@ -30,8 +36,8 @@
       "critical": true,
       "sizeKB": 70.2,
       "fileAgeHours": 20,
-      "dataAgeHours": 3577.6,
-      "lastModified": "2026-12-19T14:16:32.781Z",
+      "dataAgeHours": 3601.6,
+      "lastModified": "2026-12-20T14:16:45.538Z",
       "dataTimestamp": "2026-07-24T08:42:24.950Z",
       "valid": true,
       "recordCount": null
@@ -44,8 +50,8 @@
       "sizeKB": 7.4,
       "fileAgeHours": 20,
       "dataAgeHours": 20,
-      "lastModified": "2026-12-19T14:16:32.774Z",
-      "dataTimestamp": "2026-12-19T14:16:32.662Z",
+      "lastModified": "2026-12-20T14:16:45.531Z",
+      "dataTimestamp": "2026-12-20T14:16:45.419Z",
       "valid": true
     },
     {
@@ -56,8 +62,8 @@
       "sizeKB": 20.5,
       "fileAgeHours": 20,
       "dataAgeHours": 20,
-      "lastModified": "2026-12-19T14:16:32.775Z",
-      "dataTimestamp": "2026-12-19T14:16:32.662Z",
+      "lastModified": "2026-12-20T14:16:45.532Z",
+      "dataTimestamp": "2026-12-20T14:16:45.419Z",
       "valid": true,
       "recordCount": null
     },
@@ -66,22 +72,22 @@
       "status": "ok",
       "source": "ServiceMinder + Google Reviews + Zubie",
       "critical": true,
-      "sizeKB": 14.9,
+      "sizeKB": 14,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:18:00.486Z",
-      "dataTimestamp": "2026-12-20T10:18:00.482Z",
+      "lastModified": "2026-12-21T10:17:39.146Z",
+      "dataTimestamp": "2026-12-21T10:17:39.143Z",
       "valid": true,
       "recordCount": null
     },
     {
       "name": "sales-data.json",
-      "status": "ok",
+      "status": "stale",
       "source": "Office Tracking CSV",
       "critical": true,
       "sizeKB": 5.1,
-      "fileAgeHours": 24,
-      "dataAgeHours": 34.8,
+      "fileAgeHours": 48,
+      "dataAgeHours": 58.8,
       "lastModified": "2026-12-19T10:18:07.972Z",
       "dataTimestamp": "2026-12-18T23:30:17.387Z",
       "valid": true,
@@ -95,8 +101,8 @@
       "sizeKB": 16.6,
       "fileAgeHours": 20,
       "dataAgeHours": 20,
-      "lastModified": "2026-12-19T14:16:32.778Z",
-      "dataTimestamp": "2026-12-19T14:16:32.662Z",
+      "lastModified": "2026-12-20T14:16:45.535Z",
+      "dataTimestamp": "2026-12-20T14:16:45.419Z",
       "valid": true
     },
     {
@@ -105,8 +111,8 @@
       "source": "ServSuite",
       "critical": true,
       "sizeKB": 1.4,
-      "fileAgeHours": 3577.6,
-      "dataAgeHours": 3577.6,
+      "fileAgeHours": 3601.6,
+      "dataAgeHours": 3601.6,
       "lastModified": "2026-07-24T08:42:20.096Z",
       "dataTimestamp": "2026-07-24T08:42:20.000Z",
       "valid": true,
@@ -120,8 +126,8 @@
       "sizeKB": 19.7,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:17:25.227Z",
-      "dataTimestamp": "2026-12-20T10:17:23.866Z",
+      "lastModified": "2026-12-21T10:17:09.026Z",
+      "dataTimestamp": "2026-12-21T10:17:07.760Z",
       "valid": true,
       "recordCount": null
     },
@@ -131,8 +137,8 @@
       "source": "ServSuite",
       "critical": false,
       "sizeKB": 19.1,
-      "fileAgeHours": 1089.2,
-      "dataAgeHours": 3577.6,
+      "fileAgeHours": 1113.2,
+      "dataAgeHours": 3601.6,
       "lastModified": "2026-11-05T01:03:21.021Z",
       "dataTimestamp": "2026-07-24T08:42:01.927Z",
       "valid": true,
@@ -146,8 +152,8 @@
       "sizeKB": 6.1,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:18:00.979Z",
-      "dataTimestamp": "2026-12-20T10:18:00.978Z",
+      "lastModified": "2026-12-21T10:17:39.641Z",
+      "dataTimestamp": "2026-12-21T10:17:39.639Z",
       "valid": true,
       "recordCount": null
     },
@@ -156,11 +162,11 @@
       "status": "ok",
       "source": "Zubie API",
       "critical": false,
-      "sizeKB": 25.9,
+      "sizeKB": 26,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:18:01.094Z",
-      "dataTimestamp": "2026-12-20T10:18:01.092Z",
+      "lastModified": "2026-12-21T10:17:39.753Z",
+      "dataTimestamp": "2026-12-21T10:17:39.751Z",
       "valid": true,
       "recordCount": null
     },
@@ -172,8 +178,8 @@
       "sizeKB": 24,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:18:00.771Z",
-      "dataTimestamp": "2026-12-20T10:18:00.770Z",
+      "lastModified": "2026-12-21T10:17:39.431Z",
+      "dataTimestamp": "2026-12-21T10:17:39.430Z",
       "valid": true,
       "recordCount": null
     },
@@ -185,8 +191,8 @@
       "sizeKB": 8.6,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:18:00.894Z",
-      "dataTimestamp": "2026-12-20T10:18:00.872Z",
+      "lastModified": "2026-12-21T10:17:39.548Z",
+      "dataTimestamp": "2026-12-21T10:17:39.527Z",
       "valid": true,
       "recordCount": null
     },
@@ -198,8 +204,8 @@
       "sizeKB": 2.1,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:17:28.784Z",
-      "dataTimestamp": "2026-12-20T10:17:28.782Z",
+      "lastModified": "2026-12-21T10:17:13.044Z",
+      "dataTimestamp": "2026-12-21T10:17:13.042Z",
       "valid": true,
       "recordCount": null
     },
@@ -211,8 +217,8 @@
       "sizeKB": 6,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:17:28.024Z",
-      "dataTimestamp": "2026-12-20T10:17:28.021Z",
+      "lastModified": "2026-12-21T10:17:12.231Z",
+      "dataTimestamp": "2026-12-21T10:17:12.228Z",
       "valid": true,
       "recordCount": null
     },
@@ -222,8 +228,8 @@
       "source": "Internal",
       "critical": false,
       "sizeKB": 1.5,
-      "fileAgeHours": 3577.6,
-      "dataAgeHours": 3577.6,
+      "fileAgeHours": 3601.6,
+      "dataAgeHours": 3601.6,
       "lastModified": "2026-07-24T08:42:39.696Z",
       "dataTimestamp": "2026-07-24T08:42:39.000Z",
       "valid": true,
@@ -237,8 +243,8 @@
       "sizeKB": 1.8,
       "fileAgeHours": 0,
       "dataAgeHours": 0,
-      "lastModified": "2026-12-20T10:18:08.430Z",
-      "dataTimestamp": "2026-12-20T10:18:08.429Z",
+      "lastModified": "2026-12-21T10:17:47.226Z",
+      "dataTimestamp": "2026-12-21T10:17:47.225Z",
       "valid": true,
       "recordCount": null
     }
@@ -470,145 +476,145 @@
   "servsuite_exports": [
     {
       "name": "Active customer directory.xlsx",
-      "ageHours": 3577.8,
+      "ageHours": 3601.8,
       "sizeKB": 292,
       "status": "stale"
     },
     {
       "name": "Cancelled Events in Detail by Event.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 87,
       "status": "stale"
     },
     {
       "name": "Completed WO detail by date.xlsx",
-      "ageHours": 3577.8,
+      "ageHours": 3601.8,
       "sizeKB": 1771,
       "status": "stale"
     },
     {
       "name": "Completed WO detail by program.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 1771,
       "status": "stale"
     },
     {
       "name": "Completed WO detail by service.xlsx",
-      "ageHours": 3577.6,
+      "ageHours": 3601.6,
       "sizeKB": 2184,
       "status": "stale"
     },
     {
       "name": "Completed WO total by date.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 547,
       "status": "stale"
     },
     {
       "name": "Customer detail by program with initial service completed.xlsx",
-      "ageHours": 5665.6,
+      "ageHours": 5689.6,
       "sizeKB": 11,
       "status": "stale"
     },
     {
       "name": "Detail to do by date with work pool.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 1651,
       "status": "stale"
     },
     {
       "name": "Detail to do by route ZIP+4 and date.xlsx",
-      "ageHours": 3577.6,
+      "ageHours": 3601.6,
       "sizeKB": 1328,
       "status": "stale"
     },
     {
       "name": "Employee (primary) totals of work orders completed.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 678,
       "status": "stale"
     },
     {
       "name": "Financial hold accounts by sort.xlsx",
-      "ageHours": 3577.6,
+      "ageHours": 3601.6,
       "sizeKB": 4,
       "status": "stale"
     },
     {
       "name": "Invoice Detail by Date .xlsx",
-      "ageHours": 5798.3,
+      "ageHours": 5822.2,
       "sizeKB": 316,
       "status": "stale"
     },
     {
       "name": "Invoice Detail by Date.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 984,
       "status": "stale"
     },
     {
       "name": "Management Totals by Month.xlsx",
-      "ageHours": 3577.6,
+      "ageHours": 3601.6,
       "sizeKB": 92,
       "status": "stale"
     },
     {
       "name": "Materials used detail for daily record keeping.xlsx",
-      "ageHours": 5689.7,
+      "ageHours": 5713.7,
       "sizeKB": 1377,
       "status": "stale"
     },
     {
       "name": "Office_Tracking.xlsx",
-      "ageHours": 5798.3,
+      "ageHours": 5822.2,
       "sizeKB": 144,
       "status": "stale"
     },
     {
       "name": "Office_Tracking_2026-03-24.xlsx",
-      "ageHours": 5798.3,
+      "ageHours": 5822.2,
       "sizeKB": 138,
       "status": "stale"
     },
     {
       "name": "Sales detail by secondary source.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.6,
       "sizeKB": 44,
       "status": "stale"
     },
     {
       "name": "Sales detail by source.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 57,
       "status": "stale"
     },
     {
       "name": "Sales total by source.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 55,
       "status": "stale"
     },
     {
       "name": "Service calls completed by employee with last done info.xlsx",
-      "ageHours": 3577.6,
+      "ageHours": 3601.6,
       "sizeKB": 13,
       "status": "stale"
     },
     {
       "name": "Tax total report on payments received.xlsx",
-      "ageHours": 3577.7,
+      "ageHours": 3601.7,
       "sizeKB": 622,
       "status": "stale"
     },
     {
       "name": "office-tracking-2026-03-10.xlsx",
-      "ageHours": 5798.3,
+      "ageHours": 5822.2,
       "sizeKB": 130,
       "status": "stale"
     },
     {
       "name": "office-tracking-2026-03-15.xlsx",
-      "ageHours": 5798.3,
+      "ageHours": 5822.2,
       "sizeKB": 131,
       "status": "stale"
     }
