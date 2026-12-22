@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T21:00:16.172Z",
+  "updated_at": "2026-12-22T21:30:16.510Z",
   "csv_date": "2026-12-22",
   "period": "Jan 1 - Dec 22, 2026 (YTD)",
   "summary": {
     "total_sales": 644,
-    "total_cancels": 499,
-    "net": 145,
-    "paused_wp": 127,
-    "paused_pct": 25,
+    "total_cancels": 501,
+    "net": 143,
+    "paused_wp": 129,
+    "paused_pct": 26,
     "days_tracked": 356
   },
   "week": {
@@ -16,8 +16,8 @@
     "label": "Dec 21 – Dec 27",
     "summary": {
       "total_sales": 2,
-      "total_cancels": 6,
-      "net": -4
+      "total_cancels": 8,
+      "net": -6
     },
     "csrs": [
       {
@@ -29,8 +29,8 @@
       {
         "name": "Norma",
         "sales": 1,
-        "cancels": 2,
-        "net": -1
+        "cancels": 4,
+        "net": -3
       },
       {
         "name": "Bev",
@@ -49,7 +49,7 @@
     {
       "name": "Norma",
       "sales": 203,
-      "cancels": 169
+      "cancels": 171
     },
     {
       "name": "Bev",
@@ -60,8 +60,8 @@
   "cancel_reasons": [
     {
       "name": "Paused/WP",
-      "count": 127,
-      "pct": 25
+      "count": 129,
+      "pct": 26
     },
     {
       "name": "Moved",
@@ -221,6 +221,13 @@
     {
       "date": "2026-12-22",
       "dateFmt": "Dec 22",
+      "type": "Cancel",
+      "category": "Paused/WP",
+      "csr": "Norma"
+    },
+    {
+      "date": "2026-12-22",
+      "dateFmt": "Dec 22",
       "type": "Sale",
       "category": "Barrier Spray",
       "csr": "Lucy"
@@ -280,18 +287,11 @@
       "type": "Sale",
       "category": "Noseeum/Mosquito",
       "csr": "Lucy"
-    },
-    {
-      "date": "2026-12-17",
-      "dateFmt": "Dec 17",
-      "type": "Cancel",
-      "category": "Not Interested",
-      "csr": "Lucy"
     }
   ],
   "top_reason": {
     "name": "Paused/WP",
-    "count": 127
+    "count": 129
   },
   "tech_upsells": [
     {
