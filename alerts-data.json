@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-21T10:17:40.304Z",
+  "generated_at": "2026-12-22T10:18:15.035Z",
   "summary": {
-    "total": 12,
+    "total": 13,
     "critical": 5,
-    "warning": 4,
+    "warning": 5,
     "info": 3,
     "overall": "critical",
-    "health_score": 94,
+    "health_score": 91,
     "pipeline_status": "warn"
   },
   "alerts": [
+    {
+      "id": "freshness-sales-data.json",
+      "level": "warning",
+      "category": "data-freshness",
+      "message": "sales-data.json is 59h stale",
+      "detail": "Source: Office Tracking CSV, last updated 59h ago",
+      "timestamp": "2026-12-21T10:17:47.309Z",
+      "source": "sync-report"
+    },
     {
       "id": "anomaly-data-warning",
       "level": "warning",
       "category": "data",
       "message": "1 of 4 key data files are stale (>48h)",
       "detail": "Run nightly sync or manual deploy",
-      "timestamp": "2026-12-20T10:18:08.420Z",
-      "source": "anomaly-detector"
-    },
-    {
-      "id": "anomaly-sales-warning",
-      "level": "warning",
-      "category": "sales",
-      "message": "Sales velocity: 0.9/day — below target",
-      "detail": "Target: 1+ sales per day for growth",
-      "timestamp": "2026-12-20T10:18:08.419Z",
+      "timestamp": "2026-12-21T10:17:47.216Z",
       "source": "anomaly-detector"
     },
     {
@@ -34,7 +34,16 @@
       "category": "cancellations",
       "message": "\"Moved\" accounts for 31% of cancels",
       "detail": "160 of 509 events",
-      "timestamp": "2026-12-20T10:18:08.418Z",
+      "timestamp": "2026-12-21T10:17:47.214Z",
+      "source": "anomaly-detector"
+    },
+    {
+      "id": "anomaly-sales-warning",
+      "level": "warning",
+      "category": "sales",
+      "message": "Sales velocity: 0.9/day — below target",
+      "detail": "Target: 1+ sales per day for growth",
+      "timestamp": "2026-12-21T10:17:47.214Z",
       "source": "anomaly-detector"
     },
     {
@@ -52,16 +61,7 @@
       "category": "seasonal",
       "message": "❄️ Off-season (month 12/12) — focus on retention and planning",
       "detail": "Focus on: renewal campaigns, tech training, system improvements",
-      "timestamp": "2026-12-20T10:18:08.420Z",
-      "source": "anomaly-detector"
-    },
-    {
-      "id": "anomaly-operations-info",
-      "level": "info",
-      "category": "operations",
-      "message": "5 tech(s) below 50% of avg visits (714)",
-      "detail": "Travis Johnson: 265, Curtis Blount: 237, Jeovany  Osorio: 183, Jordan Meddock: 85, Omar Sanchez: 1",
-      "timestamp": "2026-12-20T10:18:08.419Z",
+      "timestamp": "2026-12-21T10:17:47.216Z",
       "source": "anomaly-detector"
     },
     {
@@ -70,52 +70,61 @@
       "category": "cancellations",
       "message": "133 potentially recoverable cancels (26%)",
       "detail": "Win-back campaigns could target these",
-      "timestamp": "2026-12-20T10:18:08.418Z",
+      "timestamp": "2026-12-21T10:17:47.214Z",
+      "source": "anomaly-detector"
+    },
+    {
+      "id": "anomaly-operations-info",
+      "level": "info",
+      "category": "operations",
+      "message": "5 tech(s) below 50% of avg visits (714)",
+      "detail": "Travis Johnson: 265, Curtis Blount: 237, Jeovany  Osorio: 183, Jordan Meddock: 85, Omar Sanchez: 1",
+      "timestamp": "2026-12-21T10:17:47.214Z",
       "source": "anomaly-detector"
     },
     {
       "id": "freshness-dashboard-data.json",
       "level": "critical",
       "category": "data-freshness",
-      "message": "dashboard-data.json is 3578h stale",
-      "detail": "Source: ServSuite, last updated 3578h ago",
-      "timestamp": "2026-12-20T10:18:08.511Z",
+      "message": "dashboard-data.json is 3602h stale",
+      "detail": "Source: ServSuite, last updated 3602h ago",
+      "timestamp": "2026-12-21T10:17:47.309Z",
       "source": "sync-report"
     },
     {
       "id": "freshness-retention-data.json",
       "level": "critical",
       "category": "data-freshness",
-      "message": "retention-data.json is 3578h stale",
-      "detail": "Source: ServSuite, last updated 3578h ago",
-      "timestamp": "2026-12-20T10:18:08.511Z",
+      "message": "retention-data.json is 3602h stale",
+      "detail": "Source: ServSuite, last updated 3602h ago",
+      "timestamp": "2026-12-21T10:17:47.309Z",
       "source": "sync-report"
     },
     {
       "id": "freshness-chemical-data.json",
       "level": "critical",
       "category": "data-freshness",
-      "message": "chemical-data.json is 3578h stale",
-      "detail": "Source: ServSuite, last updated 3578h ago",
-      "timestamp": "2026-12-20T10:18:08.511Z",
+      "message": "chemical-data.json is 3602h stale",
+      "detail": "Source: ServSuite, last updated 3602h ago",
+      "timestamp": "2026-12-21T10:17:47.309Z",
       "source": "sync-report"
     },
     {
       "id": "freshness-pipeline-status.json",
       "level": "critical",
       "category": "data-freshness",
-      "message": "pipeline-status.json is 3578h stale",
-      "detail": "Source: Internal, last updated 3578h ago",
-      "timestamp": "2026-12-20T10:18:08.511Z",
+      "message": "pipeline-status.json is 3602h stale",
+      "detail": "Source: Internal, last updated 3602h ago",
+      "timestamp": "2026-12-21T10:17:47.309Z",
       "source": "sync-report"
     },
     {
       "id": "anomaly-revenue-critical",
       "level": "critical",
       "category": "revenue",
-      "message": "Revenue pace at 20% of $5M target",
-      "detail": "Projected: $975,775 vs target $5,000,000",
-      "timestamp": "2026-12-20T10:18:08.417Z",
+      "message": "Revenue pace at 19% of $5M target",
+      "detail": "Projected: $973,026 vs target $5,000,000",
+      "timestamp": "2026-12-21T10:17:47.213Z",
       "source": "anomaly-detector"
     }
   ],
@@ -201,7 +210,7 @@
   "sources": {
     "anomaly": {
       "count": 7,
-      "generated_at": "2026-12-20T10:18:08.429Z"
+      "generated_at": "2026-12-21T10:17:47.225Z"
     },
     "pipeline": {
       "status": "warn",
@@ -212,13 +221,13 @@
     "fleet": {
       "vehicles": 12,
       "withTrouble": 0,
-      "generated_at": "2026-12-21T10:17:39.751Z"
+      "generated_at": "2026-12-22T10:18:14.424Z"
     },
     "sync": {
-      "health_score": 94,
+      "health_score": 91,
       "total": 17,
-      "stale": 4,
-      "generated_at": "2026-12-20T10:18:08.511Z"
+      "stale": 5,
+      "generated_at": "2026-12-21T10:17:47.309Z"
     }
   }
 }

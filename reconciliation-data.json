@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T10:17:39.977Z",
+  "generated_at": "2026-12-22T10:18:14.678Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
     "file": "sales-data-2026-12-21.csv",
     "date": "2026-12-21",
-    "totalSales": 632,
-    "totalCancels": 492,
-    "net": 140,
-    "upsells": 9,
+    "totalSales": 633,
+    "totalCancels": 494,
+    "net": 139,
+    "upsells": 10,
     "csrs": [
       {
         "name": "Lucy",
@@ -17,21 +17,16 @@
       },
       {
         "name": "Norma",
-        "sales": 202,
-        "cancels": 167
+        "sales": 203,
+        "cancels": 168
       },
       {
         "name": "Bev",
         "sales": 76,
-        "cancels": 173
+        "cancels": 174
       }
     ],
     "weekly": [
-      {
-        "week": "1026-04-03",
-        "sales": 0,
-        "cancels": 1
-      },
       {
         "week": "1900-01-08",
         "sales": 1,
@@ -288,6 +283,11 @@
         "cancels": 4
       },
       {
+        "week": "2026-12-21",
+        "sales": 1,
+        "cancels": 2
+      },
+      {
         "week": "2926-07-22",
         "sales": 0,
         "cancels": 1
@@ -295,7 +295,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-21T10:17:09.600Z",
+    "date": "2026-12-22T10:17:36.882Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
@@ -308,21 +308,21 @@
     "discrepancies": [
       {
         "metric": "Sales Count",
-        "csv": 632,
+        "csv": 633,
         "servSuite": 307,
-        "gap": -325,
+        "gap": -326,
         "gapPct": -106,
         "severity": "high",
-        "explanation": "CSRs logged 325 more sales than ServSuite. Could include pending activations or data entry timing differences."
+        "explanation": "CSRs logged 326 more sales than ServSuite. Could include pending activations or data entry timing differences."
       },
       {
         "metric": "Cancel Events",
-        "csv": 492,
+        "csv": 494,
         "servSuite": 509,
         "servSuiteUnique": 155,
-        "gap": 17,
+        "gap": 15,
         "severity": "info",
-        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (492). These are fundamentally different counts."
+        "explanation": "ServSuite records ALL cancel events (509 events, 155 unique accounts) including auto-cancels, program changes, etc. CSRs only log cancels they process directly (494). These are fundamentally different counts."
       },
       {
         "metric": "Revenue (YTD)",
@@ -337,7 +337,7 @@
       "csv": [
         {
           "name": "Paused/WP",
-          "count": 125
+          "count": 126
         },
         {
           "name": "Moved",
@@ -456,7 +456,7 @@
         },
         {
           "name": "HPD  (Indoor)",
-          "count": 6
+          "count": 7
         },
         {
           "name": "Fleas/Ticks",
@@ -579,12 +579,6 @@
     }
   },
   "insights": [
-    {
-      "priority": "medium",
-      "title": "Tech upsells severely underreported",
-      "detail": "Only 9 tech upsells logged in the CSV. With 91 total sales and techs in the field daily, this is almost certainly incomplete. Upsell attribution helps measure tech sales performance and incentives.",
-      "action": "Implement a simple upsell logging workflow — tech texts CSR with customer name, CSR logs it. Or build a simple form in GHL."
-    },
     {
       "priority": "medium",
       "title": "Revenue tracking gap",
