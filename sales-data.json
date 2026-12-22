@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T19:30:22.704Z",
+  "updated_at": "2026-12-22T20:00:17.292Z",
   "csv_date": "2026-12-22",
   "period": "Jan 1 - Dec 22, 2026 (YTD)",
   "summary": {
-    "total_sales": 643,
+    "total_sales": 644,
     "total_cancels": 499,
-    "net": 144,
+    "net": 145,
     "paused_wp": 127,
     "paused_pct": 25,
     "days_tracked": 356
@@ -15,11 +15,17 @@
     "end": "2026-12-27",
     "label": "Dec 21 – Dec 27",
     "summary": {
-      "total_sales": 1,
+      "total_sales": 2,
       "total_cancels": 6,
-      "net": -5
+      "net": -4
     },
     "csrs": [
+      {
+        "name": "Lucy",
+        "sales": 1,
+        "cancels": 2,
+        "net": -1
+      },
       {
         "name": "Norma",
         "sales": 1,
@@ -31,19 +37,13 @@
         "sales": 0,
         "cancels": 2,
         "net": -2
-      },
-      {
-        "name": "Lucy",
-        "sales": 0,
-        "cancels": 2,
-        "net": -2
       }
     ]
   },
   "csrs": [
     {
       "name": "Lucy",
-      "sales": 363,
+      "sales": 364,
       "cancels": 154
     },
     {
@@ -142,7 +142,7 @@
   "sale_categories": [
     {
       "name": "Barrier Spray",
-      "count": 224
+      "count": 225
     },
     {
       "name": "Restart",
@@ -221,6 +221,13 @@
     {
       "date": "2026-12-22",
       "dateFmt": "Dec 22",
+      "type": "Sale",
+      "category": "Barrier Spray",
+      "csr": "Lucy"
+    },
+    {
+      "date": "2026-12-22",
+      "dateFmt": "Dec 22",
       "type": "Cancel",
       "category": "Not Interested",
       "csr": "Lucy"
@@ -280,13 +287,6 @@
       "type": "Cancel",
       "category": "Not Interested",
       "csr": "Lucy"
-    },
-    {
-      "date": "2026-12-16",
-      "dateFmt": "Dec 16",
-      "type": "Cancel",
-      "category": "Paused/WP",
-      "csr": "Norma"
     }
   ],
   "top_reason": {
