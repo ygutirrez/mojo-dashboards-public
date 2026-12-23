@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:30:16.959Z",
-  "generated_date": "December 22, 2026",
+  "generated_at": "2026-12-23T10:18:19.382Z",
+  "generated_date": "December 23, 2026",
   "sales": {
     "csv_date": "2026-12-22",
     "total_sales": 644,
@@ -95,35 +95,35 @@
     "blowers_active": 13
   },
   "revenue": {
-    "ytd_invoiced": 2498847,
+    "ytd_invoiced": 2509362,
     "avg_per_visit": 83,
-    "mtd": 158154,
-    "mtd_jobs": 1640
+    "mtd": 168669,
+    "mtd_jobs": 1772
   },
   "operations": {
     "total_jobs": 18651,
     "jobs_per_tech_day": 12.2,
-    "revenue_per_tech_day": 605,
+    "revenue_per_tech_day": 603,
     "first_time_success": 99.3,
     "callback_rate": 0.7,
     "resprays": 133,
     "active_techs": 6,
-    "working_days_ytd": 254
+    "working_days_ytd": 255
   },
   "serviceminder": {
-    "generated_at": "2026-12-22T14:16:47.426Z",
+    "generated_at": "2026-12-23T10:18:19.382Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
-      "status": "ok",
-      "generated_at": "2026-12-22T14:16:39.620Z",
-      "kinds_ok": 4,
-      "kinds_failed": 0
+      "status": "degraded",
+      "generated_at": "2026-12-23T10:17:10.715Z",
+      "kinds_ok": 3,
+      "kinds_failed": 1
     },
     "normalized_counts": {
       "appointments": 60011,
       "contacts": 14363,
-      "invoices": 51712,
-      "proposals": 1668
+      "invoices": 51844,
+      "proposals": 1669
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
     "route_tech_mapping": {
@@ -232,9 +232,9 @@
     "write_existing_applied": true
   },
   "serviceminder_sales_preview": {
-    "total_sales": 1556,
+    "total_sales": 1557,
     "total_cancels": 640,
-    "net": 916,
+    "net": 917,
     "cancel_reasons": {
       "Scheduling Conflict": 131,
       "Workpool": 123,
@@ -247,7 +247,7 @@
       "Weather": 12
     },
     "sale_categories": {
-      "Mojo Essential": 759,
+      "Mojo Essential": 760,
       "Synthetic Barrier Spray - 2 week": 469,
       "Misting System Recurring Service Bi-Monthly": 131,
       "HPD - 42 Days": 77,

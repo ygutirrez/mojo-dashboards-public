@@ -2470,19 +2470,19 @@
     }
   },
   "serviceminder": {
-    "generated_at": "2026-12-22T10:18:32.076Z",
+    "generated_at": "2026-12-23T10:18:19.382Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
-      "status": "ok",
-      "generated_at": "2026-12-22T10:17:10.518Z",
-      "kinds_ok": 4,
-      "kinds_failed": 0
+      "status": "degraded",
+      "generated_at": "2026-12-23T10:17:10.715Z",
+      "kinds_ok": 3,
+      "kinds_failed": 1
     },
     "normalized_counts": {
-      "appointments": 59995,
+      "appointments": 60011,
       "contacts": 14363,
-      "invoices": 51686,
-      "proposals": 1668
+      "invoices": 51844,
+      "proposals": 1669
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
     "route_tech_mapping": {
@@ -2591,24 +2591,24 @@
     "write_existing_applied": true
   },
   "serviceminder_sales_kpi": {
-    "revenue": 2496739,
-    "proposals": 1668,
-    "invoiced_proposals": 1189,
-    "complete_proposals": 367,
+    "revenue": 2509362,
+    "proposals": 1669,
+    "invoiced_proposals": 1184,
+    "complete_proposals": 373,
     "sources": {
-      "Online": 17116,
-      "Referral": 14730,
-      "MoJo Customer": 7566,
-      "Yard Sign": 5084,
-      "Direct Mail Postcard": 4793,
-      "Mosquito Joe Vehicle": 3701,
-      "Other": 1786,
-      "Advertising": 1300,
-      "Printed Material": 658,
-      "Mail Advertising": 554,
-      "Existing Customer": 484,
-      "Online Search": 362,
-      "DMP": 232,
+      "Online": 17157,
+      "Referral": 14774,
+      "MoJo Customer": 7594,
+      "Yard Sign": 5094,
+      "Direct Mail Postcard": 4808,
+      "Mosquito Joe Vehicle": 3707,
+      "Other": 1791,
+      "Advertising": 1303,
+      "Printed Material": 660,
+      "Mail Advertising": 555,
+      "Existing Customer": 485,
+      "Online Search": 363,
+      "DMP": 233,
       "Neighborly": 105,
       "Local Branding": 105,
       "Accelerated": 101,
@@ -2658,7 +2658,7 @@
         "invoiceRevenue": 208482.75,
         "invoices": 2276,
         "appointments": 493,
-        "proposals": 1664,
+        "proposals": 1665,
         "cancels": 0
       },
       {
@@ -2711,11 +2711,11 @@
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 156045.84,
-        "invoices": 1614,
-        "appointments": 4826,
+        "invoiceRevenue": 168668.78,
+        "invoices": 1772,
+        "appointments": 4825,
         "proposals": 0,
-        "cancels": 183
+        "cancels": 186
       }
     ]
   }
