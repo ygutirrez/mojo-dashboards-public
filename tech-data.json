@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T13:00:44.860Z",
-  "updated_at": "2026-12-26T13:00:44.860Z",
+  "generated_at": "2026-12-26T15:00:43.874Z",
+  "updated_at": "2026-12-26T15:00:43.874Z",
   "period": "Jan 1 - Dec 26, 2026 (YTD)",
   "summary": {
-    "total_jobs": 17280,
+    "total_jobs": 17286,
     "total_techs": 9,
     "resprays": 164,
     "first_time_success": "99.1%",
     "total_upsells": 6,
-    "total_revenue": 1623172
+    "total_revenue": 1623951
   },
   "employees": [
     {
@@ -68,8 +68,8 @@
     {
       "name": "Wilbeni Pierre",
       "initials": "WP",
-      "jobs": 1275,
-      "revenue": 112932.4,
+      "jobs": 1281,
+      "revenue": 113711.34,
       "resprays": 4,
       "upsells": 0,
       "rank": 7
@@ -186,50 +186,14 @@
     "y2026": []
   },
   "current_day": {
-    "date": "2026-12-24",
-    "jobs": 57,
-    "revenue": 4379.7,
+    "date": "2026-12-26",
+    "jobs": 6,
+    "revenue": 778.94,
     "technicians": [
       {
-        "name": "Damian Machin",
-        "jobs": 13,
-        "revenue": 1134.29,
-        "resprays": 0
-      },
-      {
-        "name": "David Carbajal",
-        "jobs": 10,
-        "revenue": 709.5,
-        "resprays": 0
-      },
-      {
         "name": "Wilbeni Pierre",
-        "jobs": 9,
-        "revenue": 693.91,
-        "resprays": 0
-      },
-      {
-        "name": "Guillermo Rodriguez",
-        "jobs": 8,
-        "revenue": 663.73,
-        "resprays": 0
-      },
-      {
-        "name": "Lenny Pierre",
         "jobs": 6,
-        "revenue": 433.94,
-        "resprays": 0
-      },
-      {
-        "name": "Joseph Pagan",
-        "jobs": 6,
-        "revenue": 412.26,
-        "resprays": 0
-      },
-      {
-        "name": "Marcus Rubi",
-        "jobs": 5,
-        "revenue": 332.07,
+        "revenue": 778.94,
         "resprays": 0
       }
     ]
@@ -237,8 +201,8 @@
   "this_week": {
     "start": "2026-12-21",
     "end": "2026-12-27",
-    "jobs": 370,
-    "revenue": 31184.99,
+    "jobs": 376,
+    "revenue": 31963.93,
     "prior_week_jobs": 307,
     "technicians": [
       {
@@ -251,6 +215,12 @@
         "name": "Joseph Pagan",
         "jobs": 52,
         "revenue": 3896.92,
+        "resprays": 0
+      },
+      {
+        "name": "Wilbeni Pierre",
+        "jobs": 51,
+        "revenue": 4313.01,
         "resprays": 0
       },
       {
@@ -269,12 +239,6 @@
         "name": "David Carbajal",
         "jobs": 45,
         "revenue": 3882.52,
-        "resprays": 0
-      },
-      {
-        "name": "Wilbeni Pierre",
-        "jobs": 45,
-        "revenue": 3534.07,
         "resprays": 0
       },
       {
@@ -320,7 +284,7 @@
       "start": "2026-12-21",
       "end": "2026-12-27",
       "label": "Dec 21–Dec 27",
-      "jobs": 370
+      "jobs": 376
     }
   ],
   "sources": {
@@ -329,10 +293,10 @@
       "system": "ServiceMinder appointments API",
       "coverage": {
         "min": "2026-01-01",
-        "max": "2026-12-24"
+        "max": "2026-12-26"
       },
       "status": "current",
-      "detail": "27,689 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "27,695 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
@@ -409,7 +373,7 @@
       "system": "ServiceMinder Org Download invoices",
       "coverage": {
         "min": "2020-01-01",
-        "max": "2026-12-24"
+        "max": "2026-12-26"
       },
       "status": "current",
       "detail": "Invoice Total summed by Invoice Date across all staff. Company invoices and completed-appointment production are different measures."
@@ -684,7 +648,7 @@
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 164 re-sprays out of 17280!"
+      "stat": "Only 164 re-sprays out of 17286!"
     }
   ]
 }
