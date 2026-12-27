@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T10:18:10.375Z",
+  "generated_at": "2026-12-27T10:18:02.684Z",
   "health": {
-    "score": 58,
+    "score": 25,
     "pipelineStatus": "unknown",
     "totalDataFiles": 49,
-    "fresh": 35,
-    "stale": 14,
+    "fresh": 31,
+    "stale": 18,
     "missing": 0,
-    "criticalStale": 0,
+    "criticalStale": 3,
     "criticalMissing": 0,
     "totalDashboards": 48,
-    "dashboardsHealthy": 41,
-    "dashboardsAffected": 7
+    "dashboardsHealthy": 33,
+    "dashboardsAffected": 15
   },
   "dataFiles": [
     {
@@ -19,54 +19,54 @@
       "location": "root",
       "exists": true,
       "sizeKB": 70.2,
-      "lastModified": "2026-12-22T14:16:47.611Z",
-      "ageHours": 20,
+      "lastModified": "2026-12-23T10:18:19.520Z",
+      "ageHours": 96,
       "dataTimestamp": "2026-07-24T08:42:24.950Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
       "critical": true,
       "maxAgeHours": 36,
-      "status": "fresh"
+      "status": "stale"
     },
     {
       "name": "ops-data.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 20.5,
-      "lastModified": "2026-12-22T14:16:47.602Z",
-      "ageHours": 20,
-      "dataTimestamp": "2026-12-22T14:16:47.426Z",
+      "sizeKB": 20.6,
+      "lastModified": "2026-12-23T10:18:19.515Z",
+      "ageHours": 96,
+      "dataTimestamp": "2026-12-23T10:18:19.382Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
       "critical": true,
       "maxAgeHours": 36,
-      "status": "fresh"
+      "status": "stale"
     },
     {
       "name": "sales-kpi-data.json",
       "location": "root",
       "exists": true,
       "sizeKB": 16.6,
-      "lastModified": "2026-12-22T14:16:47.606Z",
-      "ageHours": 20,
-      "dataTimestamp": "2026-12-22T14:16:47.426Z",
+      "lastModified": "2026-12-23T10:18:19.518Z",
+      "ageHours": 96,
+      "dataTimestamp": "2026-12-23T10:18:19.382Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite + Sales CSV",
       "critical": true,
       "maxAgeHours": 36,
-      "status": "fresh"
+      "status": "stale"
     },
     {
       "name": "owners-data.json",
       "location": "root",
       "exists": true,
       "sizeKB": 7.4,
-      "lastModified": "2026-12-22T23:30:18.034Z",
-      "ageHours": 10.8,
-      "dataTimestamp": "2026-12-22T23:30:16.959Z",
+      "lastModified": "2026-12-25T23:30:28.734Z",
+      "ageHours": 34.8,
+      "dataTimestamp": "2026-12-25T23:30:27.931Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -79,9 +79,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 5.2,
-      "lastModified": "2026-12-22T23:30:16.987Z",
-      "ageHours": 10.8,
-      "dataTimestamp": "2026-12-22T23:30:16.959Z",
+      "lastModified": "2026-12-26T11:46:21.893Z",
+      "ageHours": 22.5,
+      "dataTimestamp": "2026-12-25T23:30:27.931Z",
       "recordCount": null,
       "valid": true,
       "source": "Sales CSV (email/SharePoint)",
@@ -94,9 +94,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 6.7,
-      "lastModified": "2026-12-23T10:18:00.642Z",
+      "lastModified": "2026-12-27T10:17:55.332Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:00.641Z",
+      "dataTimestamp": "2026-12-27T10:17:55.331Z",
       "recordCount": null,
       "valid": true,
       "source": "Derived (all sources)",
@@ -109,9 +109,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 19.7,
-      "lastModified": "2026-12-23T10:17:22.326Z",
+      "lastModified": "2026-12-27T10:17:18.377Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:20.974088+00:00",
+      "dataTimestamp": "2026-12-27T10:17:17.014191+00:00",
       "recordCount": null,
       "valid": true,
       "source": "ServiceMinder",
@@ -124,9 +124,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 6,
-      "lastModified": "2026-12-23T10:17:25.314Z",
+      "lastModified": "2026-12-27T10:17:21.153Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:25.312Z",
+      "dataTimestamp": "2026-12-27T10:17:21.151Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -139,9 +139,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 4.7,
-      "lastModified": "2026-12-23T10:18:00.543Z",
+      "lastModified": "2026-12-27T10:17:55.243Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:00.521Z",
+      "dataTimestamp": "2026-12-27T10:17:55.221Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -153,10 +153,10 @@
       "name": "profitability-data.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 6.1,
-      "lastModified": "2026-12-23T10:18:00.206Z",
+      "sizeKB": 6.2,
+      "lastModified": "2026-12-27T10:17:54.899Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:00.186Z",
+      "dataTimestamp": "2026-12-27T10:17:54.879Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -169,9 +169,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 13.1,
-      "lastModified": "2026-12-23T10:18:00.321Z",
+      "lastModified": "2026-12-27T10:17:55.024Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:00.320Z",
+      "dataTimestamp": "2026-12-27T10:17:55.023Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite + Sales CSV",
@@ -183,10 +183,10 @@
       "name": "tech-data.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 15.7,
-      "lastModified": "2026-12-23T10:17:59.491Z",
+      "sizeKB": 15,
+      "lastModified": "2026-12-27T10:17:54.191Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:59.488Z",
+      "dataTimestamp": "2026-12-27T10:17:54.188Z",
       "recordCount": null,
       "valid": true,
       "source": "ServiceMinder + Google Reviews + Zubie",
@@ -199,9 +199,9 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 19.7,
-      "lastModified": "2026-12-23T10:17:22.325Z",
+      "lastModified": "2026-12-27T10:17:18.378Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:20.974088+00:00",
+      "dataTimestamp": "2026-12-27T10:17:17.014191+00:00",
       "recordCount": null,
       "valid": true,
       "source": "ServiceMinder",
@@ -214,9 +214,9 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 10.1,
-      "lastModified": "2026-12-23T10:17:25.843Z",
+      "lastModified": "2026-12-27T10:17:21.654Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:25.394Z",
+      "dataTimestamp": "2026-12-27T10:17:21.232Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite + Sales CSV",
@@ -230,7 +230,7 @@
       "exists": true,
       "sizeKB": 1.5,
       "lastModified": "2026-04-22T20:02:52.729Z",
-      "ageHours": 5870.3,
+      "ageHours": 5966.3,
       "dataTimestamp": "2026-03-15T15:03:32.572Z",
       "recordCount": null,
       "valid": true,
@@ -245,7 +245,7 @@
       "exists": true,
       "sizeKB": 0.5,
       "lastModified": "2026-06-17T13:48:46.699Z",
-      "ageHours": 4532.5,
+      "ageHours": 4628.5,
       "dataTimestamp": "2026-06-17T13:55:00.000Z",
       "recordCount": null,
       "valid": true,
@@ -260,7 +260,7 @@
       "exists": true,
       "sizeKB": 2,
       "lastModified": "2026-06-22T15:12:37.443Z",
-      "ageHours": 4411.1,
+      "ageHours": 4507.1,
       "dataTimestamp": null,
       "recordCount": null,
       "valid": true,
@@ -275,7 +275,7 @@
       "exists": true,
       "sizeKB": 65.3,
       "lastModified": "2026-06-22T15:12:51.961Z",
-      "ageHours": 4411.1,
+      "ageHours": 4507.1,
       "dataTimestamp": "2026-06-22T15:12:51.918Z",
       "recordCount": null,
       "valid": true,
@@ -290,7 +290,7 @@
       "exists": true,
       "sizeKB": 11.4,
       "lastModified": "2026-06-22T15:12:51.654Z",
-      "ageHours": 4411.1,
+      "ageHours": 4507.1,
       "dataTimestamp": "2026-06-22T15:12:51.652Z",
       "recordCount": null,
       "valid": true,
@@ -305,7 +305,7 @@
       "exists": true,
       "sizeKB": 1.5,
       "lastModified": "2026-07-24T08:42:39.696Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": "2026-07-24T08:42:39Z",
       "recordCount": null,
       "valid": true,
@@ -320,7 +320,7 @@
       "exists": true,
       "sizeKB": 1.4,
       "lastModified": "2026-07-24T08:42:20.096Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": "2026-07-24T08:42:20Z",
       "recordCount": null,
       "valid": true,
@@ -335,7 +335,7 @@
       "exists": true,
       "sizeKB": 11,
       "lastModified": "2026-07-24T08:42:41.509Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": null,
       "recordCount": null,
       "valid": true,
@@ -350,7 +350,7 @@
       "exists": true,
       "sizeKB": 10.6,
       "lastModified": "2026-07-24T08:42:40.006Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": "2026-07-24T08:42:40.004Z",
       "recordCount": null,
       "valid": true,
@@ -365,7 +365,7 @@
       "exists": true,
       "sizeKB": 18.3,
       "lastModified": "2026-07-24T08:42:39.921Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": "2026-07-24T08:42:39.919Z",
       "recordCount": null,
       "valid": true,
@@ -380,7 +380,7 @@
       "exists": true,
       "sizeKB": 1.4,
       "lastModified": "2026-07-24T08:42:20.095Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": "2026-07-24T08:42:20Z",
       "recordCount": null,
       "valid": true,
@@ -395,7 +395,7 @@
       "exists": true,
       "sizeKB": 8.7,
       "lastModified": "2026-07-24T08:42:40.095Z",
-      "ageHours": 3649.6,
+      "ageHours": 3745.6,
       "dataTimestamp": "2026-07-24T08:42:40.093Z",
       "recordCount": null,
       "valid": true,
@@ -410,7 +410,7 @@
       "exists": true,
       "sizeKB": 0.4,
       "lastModified": "2026-08-28T16:35:13.841Z",
-      "ageHours": 2801.7,
+      "ageHours": 2897.7,
       "dataTimestamp": null,
       "recordCount": null,
       "valid": true,
@@ -425,7 +425,7 @@
       "exists": true,
       "sizeKB": 19.1,
       "lastModified": "2026-11-05T01:03:21.021Z",
-      "ageHours": 1161.2,
+      "ageHours": 1257.2,
       "dataTimestamp": null,
       "recordCount": null,
       "valid": true,
@@ -439,9 +439,24 @@
       "location": "root",
       "exists": true,
       "sizeKB": 29.7,
-      "lastModified": "2026-12-22T10:18:24.057Z",
-      "ageHours": 24,
-      "dataTimestamp": "2026-12-22T10:18:24.034Z",
+      "lastModified": "2026-12-23T10:18:10.400Z",
+      "ageHours": 96,
+      "dataTimestamp": "2026-12-23T10:18:10.375Z",
+      "recordCount": null,
+      "valid": true,
+      "source": "Unknown",
+      "critical": false,
+      "maxAgeHours": 48,
+      "status": "stale"
+    },
+    {
+      "name": "data/office-tally-last-tech-stats.json",
+      "location": "data/",
+      "exists": true,
+      "sizeKB": 0.5,
+      "lastModified": "2026-12-25T23:30:22.524Z",
+      "ageHours": 34.8,
+      "dataTimestamp": "2026-12-25T23:30:22.523098+00:00",
       "recordCount": null,
       "valid": true,
       "source": "Unknown",
@@ -453,25 +468,10 @@
       "name": "pipeline-run.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 4.7,
-      "lastModified": "2026-12-22T10:19:15.407Z",
+      "sizeKB": 1.1,
+      "lastModified": "2026-12-26T10:16:53.523Z",
       "ageHours": 24,
-      "dataTimestamp": "2026-12-22T10:19:15.406Z",
-      "recordCount": null,
-      "valid": true,
-      "source": "Unknown",
-      "critical": false,
-      "maxAgeHours": 48,
-      "status": "fresh"
-    },
-    {
-      "name": "serviceminder-dashboard-data.json",
-      "location": "root",
-      "exists": true,
-      "sizeKB": 41.8,
-      "lastModified": "2026-12-22T10:17:18.791Z",
-      "ageHours": 24,
-      "dataTimestamp": null,
+      "dataTimestamp": "2026-12-26T10:16:53.522Z",
       "recordCount": null,
       "valid": true,
       "source": "Unknown",
@@ -484,40 +484,10 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 3.7,
-      "lastModified": "2026-12-22T10:19:15.407Z",
+      "lastModified": "2026-12-26T10:16:53.523Z",
       "ageHours": 24,
       "dataTimestamp": null,
       "recordCount": 30,
-      "valid": true,
-      "source": "Unknown",
-      "critical": false,
-      "maxAgeHours": 48,
-      "status": "fresh"
-    },
-    {
-      "name": "serviceminder-bridge-data.json",
-      "location": "root",
-      "exists": true,
-      "sizeKB": 14.9,
-      "lastModified": "2026-12-22T14:16:47.580Z",
-      "ageHours": 20,
-      "dataTimestamp": null,
-      "recordCount": null,
-      "valid": true,
-      "source": "Unknown",
-      "critical": false,
-      "maxAgeHours": 48,
-      "status": "fresh"
-    },
-    {
-      "name": "data/office-tally-last-tech-stats.json",
-      "location": "data/",
-      "exists": true,
-      "sizeKB": 0.5,
-      "lastModified": "2026-12-22T23:30:12.835Z",
-      "ageHours": 10.8,
-      "dataTimestamp": "2026-12-22T23:30:12.834628+00:00",
-      "recordCount": null,
       "valid": true,
       "source": "Unknown",
       "critical": false,
@@ -529,9 +499,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 1.8,
-      "lastModified": "2026-12-23T10:18:09.868Z",
+      "lastModified": "2026-12-27T10:18:02.215Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:09.867Z",
+      "dataTimestamp": "2026-12-27T10:18:02.214Z",
       "recordCount": null,
       "valid": true,
       "source": "Anomaly Detector",
@@ -544,9 +514,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 7.9,
-      "lastModified": "2026-12-23T10:18:00.437Z",
+      "lastModified": "2026-12-27T10:17:55.138Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:00.410Z",
+      "dataTimestamp": "2026-12-27T10:17:55.110Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -559,9 +529,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 8.6,
-      "lastModified": "2026-12-23T10:17:59.897Z",
+      "lastModified": "2026-12-27T10:17:54.589Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:59.876Z",
+      "dataTimestamp": "2026-12-27T10:17:54.569Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -574,9 +544,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 2.1,
-      "lastModified": "2026-12-23T10:17:26.077Z",
+      "lastModified": "2026-12-27T10:17:21.885Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:26.075Z",
+      "dataTimestamp": "2026-12-27T10:17:21.884Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite",
@@ -588,10 +558,10 @@
       "name": "fleet-data.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 26.5,
-      "lastModified": "2026-12-23T10:18:00.099Z",
+      "sizeKB": 27.1,
+      "lastModified": "2026-12-27T10:17:54.795Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:00.097Z",
+      "dataTimestamp": "2026-12-27T10:17:54.793Z",
       "recordCount": null,
       "valid": true,
       "source": "ServSuite + Zubie",
@@ -604,9 +574,9 @@
       "location": "root",
       "exists": true,
       "sizeKB": 6.1,
-      "lastModified": "2026-12-23T10:17:59.986Z",
+      "lastModified": "2026-12-27T10:17:54.673Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:59.984Z",
+      "dataTimestamp": "2026-12-27T10:17:54.672Z",
       "recordCount": null,
       "valid": true,
       "source": "Google Ads + ServSuite",
@@ -615,11 +585,41 @@
       "status": "fresh"
     },
     {
+      "name": "serviceminder-bridge-data.json",
+      "location": "root",
+      "exists": true,
+      "sizeKB": 14.9,
+      "lastModified": "2026-12-27T10:17:09.058Z",
+      "ageHours": 0,
+      "dataTimestamp": null,
+      "recordCount": null,
+      "valid": true,
+      "source": "Unknown",
+      "critical": false,
+      "maxAgeHours": 48,
+      "status": "fresh"
+    },
+    {
+      "name": "serviceminder-dashboard-data.json",
+      "location": "root",
+      "exists": true,
+      "sizeKB": 41.8,
+      "lastModified": "2026-12-27T10:17:01.444Z",
+      "ageHours": 0,
+      "dataTimestamp": null,
+      "recordCount": null,
+      "valid": true,
+      "source": "Unknown",
+      "critical": false,
+      "maxAgeHours": 48,
+      "status": "fresh"
+    },
+    {
       "name": "sm-kpi-data.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 24,
-      "lastModified": "2026-12-23T10:17:59.778Z",
+      "sizeKB": 24.1,
+      "lastModified": "2026-12-27T10:17:54.476Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -633,10 +633,10 @@
       "name": "technician-scorecard-data.json",
       "location": "root",
       "exists": true,
-      "sizeKB": 427.4,
-      "lastModified": "2026-12-23T10:17:59.052Z",
+      "sizeKB": 430.6,
+      "lastModified": "2026-12-27T10:17:53.749Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:17:58.230Z",
+      "dataTimestamp": "2026-12-27T10:17:52.919Z",
       "recordCount": null,
       "valid": true,
       "source": "Unknown",
@@ -649,7 +649,7 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 0.9,
-      "lastModified": "2026-12-23T10:17:25.132Z",
+      "lastModified": "2026-12-27T10:17:21.015Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -664,7 +664,7 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 0.1,
-      "lastModified": "2026-12-23T10:17:25.132Z",
+      "lastModified": "2026-12-27T10:17:21.016Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -679,7 +679,7 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 1.9,
-      "lastModified": "2026-12-23T10:17:25.132Z",
+      "lastModified": "2026-12-27T10:17:21.015Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -694,7 +694,7 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 2.3,
-      "lastModified": "2026-12-23T10:17:25.132Z",
+      "lastModified": "2026-12-27T10:17:21.015Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -709,7 +709,7 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 2.5,
-      "lastModified": "2026-12-23T10:17:25.433Z",
+      "lastModified": "2026-12-27T10:17:21.256Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -723,10 +723,10 @@
       "name": "data/sync-report.json",
       "location": "data/",
       "exists": true,
-      "sizeKB": 14,
-      "lastModified": "2026-12-23T10:18:10.291Z",
+      "sizeKB": 14.4,
+      "lastModified": "2026-12-27T10:18:02.605Z",
       "ageHours": 0,
-      "dataTimestamp": "2026-12-23T10:18:09.949Z",
+      "dataTimestamp": "2026-12-27T10:18:02.294Z",
       "recordCount": null,
       "valid": true,
       "source": "Unknown",
@@ -739,7 +739,7 @@
       "location": "data/",
       "exists": true,
       "sizeKB": 15.8,
-      "lastModified": "2026-12-23T10:18:09.598Z",
+      "lastModified": "2026-12-27T10:18:01.977Z",
       "ageHours": 0,
       "dataTimestamp": null,
       "recordCount": null,
@@ -757,7 +757,7 @@
         {
           "file": "data/activity-log.json",
           "status": "stale",
-          "ageHours": 3649.6
+          "ageHours": 3745.6
         }
       ],
       "depCount": 1,
@@ -769,10 +769,39 @@
         {
           "file": "chemical-data.json",
           "status": "stale",
-          "ageHours": 1161.2
+          "ageHours": 1257.2
         }
       ],
       "depCount": 1,
+      "status": "stale"
+    },
+    {
+      "name": "dashboard.html",
+      "dependencies": [
+        {
+          "file": "dashboard-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 1,
+      "status": "stale"
+    },
+    {
+      "name": "executive-brief.html",
+      "dependencies": [
+        {
+          "file": "dashboard-data.json",
+          "status": "stale",
+          "ageHours": 96
+        },
+        {
+          "file": "sales-kpi-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 2,
       "status": "stale"
     },
     {
@@ -786,10 +815,51 @@
         {
           "file": "data/marketing-dashboard-data.json",
           "status": "stale",
-          "ageHours": 4411.1
+          "ageHours": 4507.1
         }
       ],
       "depCount": 2,
+      "status": "stale"
+    },
+    {
+      "name": "morning-brief.html",
+      "dependencies": [
+        {
+          "file": "sales-data.json",
+          "status": "fresh",
+          "ageHours": 22.5
+        },
+        {
+          "file": "dashboard-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 2,
+      "status": "stale"
+    },
+    {
+      "name": "operations-dashboard.html",
+      "dependencies": [
+        {
+          "file": "ops-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 1,
+      "status": "stale"
+    },
+    {
+      "name": "ops-tv.html",
+      "dependencies": [
+        {
+          "file": "ops-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 1,
       "status": "stale"
     },
     {
@@ -798,7 +868,7 @@
         {
           "file": "pipeline-status.json",
           "status": "stale",
-          "ageHours": 3649.6
+          "ageHours": 3745.6
         }
       ],
       "depCount": 1,
@@ -810,7 +880,7 @@
         {
           "file": "retention-data.json",
           "status": "stale",
-          "ageHours": 3649.6
+          "ageHours": 3745.6
         }
       ],
       "depCount": 1,
@@ -822,7 +892,7 @@
         {
           "file": "retention-data.json",
           "status": "stale",
-          "ageHours": 3649.6
+          "ageHours": 3745.6
         },
         {
           "file": "clv-data.json",
@@ -834,12 +904,58 @@
       "status": "stale"
     },
     {
+      "name": "revenue-pace.html",
+      "dependencies": [
+        {
+          "file": "dashboard-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 1,
+      "status": "stale"
+    },
+    {
+      "name": "sales-kpi-dashboard.html",
+      "dependencies": [
+        {
+          "file": "sales-kpi-data.json",
+          "status": "stale",
+          "ageHours": 96
+        },
+        {
+          "file": "data/sales-kpi-data.json",
+          "status": "fresh",
+          "ageHours": 0
+        },
+        {
+          "file": "data/sales-kpi-history.json",
+          "status": "fresh",
+          "ageHours": 0
+        }
+      ],
+      "depCount": 3,
+      "status": "stale"
+    },
+    {
+      "name": "sales-kpi-tv.html",
+      "dependencies": [
+        {
+          "file": "sales-kpi-data.json",
+          "status": "stale",
+          "ageHours": 96
+        }
+      ],
+      "depCount": 1,
+      "status": "stale"
+    },
+    {
       "name": "social-media-dashboard.html",
       "dependencies": [
         {
           "file": "youtube-data.json",
           "status": "stale",
-          "ageHours": 4411.1
+          "ageHours": 4507.1
         }
       ],
       "depCount": 1,
@@ -906,18 +1022,6 @@
       "status": "fresh"
     },
     {
-      "name": "dashboard.html",
-      "dependencies": [
-        {
-          "file": "dashboard-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 1,
-      "status": "fresh"
-    },
-    {
       "name": "data-quality.html",
       "dependencies": [
         {
@@ -927,23 +1031,6 @@
         }
       ],
       "depCount": 1,
-      "status": "fresh"
-    },
-    {
-      "name": "executive-brief.html",
-      "dependencies": [
-        {
-          "file": "dashboard-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        },
-        {
-          "file": "sales-kpi-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 2,
       "status": "fresh"
     },
     {
@@ -983,53 +1070,12 @@
       "status": "fresh"
     },
     {
-      "name": "morning-brief.html",
-      "dependencies": [
-        {
-          "file": "sales-data.json",
-          "status": "fresh",
-          "ageHours": 10.8
-        },
-        {
-          "file": "dashboard-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 2,
-      "status": "fresh"
-    },
-    {
-      "name": "operations-dashboard.html",
-      "dependencies": [
-        {
-          "file": "ops-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 1,
-      "status": "fresh"
-    },
-    {
-      "name": "ops-tv.html",
-      "dependencies": [
-        {
-          "file": "ops-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 1,
-      "status": "fresh"
-    },
-    {
       "name": "owners-dashboard.html",
       "dependencies": [
         {
           "file": "owners-data.json",
           "status": "fresh",
-          "ageHours": 10.8
+          "ageHours": 34.8
         }
       ],
       "depCount": 1,
@@ -1060,58 +1106,12 @@
       "status": "fresh"
     },
     {
-      "name": "revenue-pace.html",
-      "dependencies": [
-        {
-          "file": "dashboard-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 1,
-      "status": "fresh"
-    },
-    {
-      "name": "sales-kpi-dashboard.html",
-      "dependencies": [
-        {
-          "file": "sales-kpi-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        },
-        {
-          "file": "data/sales-kpi-data.json",
-          "status": "fresh",
-          "ageHours": 0
-        },
-        {
-          "file": "data/sales-kpi-history.json",
-          "status": "fresh",
-          "ageHours": 0
-        }
-      ],
-      "depCount": 3,
-      "status": "fresh"
-    },
-    {
-      "name": "sales-kpi-tv.html",
-      "dependencies": [
-        {
-          "file": "sales-kpi-data.json",
-          "status": "fresh",
-          "ageHours": 20
-        }
-      ],
-      "depCount": 1,
-      "status": "fresh"
-    },
-    {
       "name": "sales-leaderboard.html",
       "dependencies": [
         {
           "file": "sales-data.json",
           "status": "fresh",
-          "ageHours": 10.8
+          "ageHours": 22.5
         }
       ],
       "depCount": 1,
@@ -1123,7 +1123,7 @@
         {
           "file": "sales-data.json",
           "status": "fresh",
-          "ageHours": 10.8
+          "ageHours": 22.5
         }
       ],
       "depCount": 1,

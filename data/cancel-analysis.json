@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:17:20.974088+00:00",
+  "generated_at": "2026-12-27T10:17:17.014191+00:00",
   "period": "ServiceMinder recorded losses \u00b7 2026-05-18 through 2026-12-22",
   "source": {
     "system": "ServiceMinder Org Download API + Office Tally",
@@ -7,12 +7,12 @@
     "loss_date": "Office Tally cancel date when exact customer name matches within 30 days; otherwise Contact UpdatedAt proxy",
     "value_metric": "Paid invoice revenue in the 365 days before the recorded loss",
     "reason_capture": "Office Tally reason/CSR joined only by unique exact normalized name within 30 days; ServiceMinder appointment reason is a fallback",
-    "office_tally_file": "sales-data-2026-12-22.csv",
+    "office_tally_file": "sales-data-2026-12-25.csv",
     "office_tally_invalid_dated_rows": 6,
     "generated": {
-      "contacts": "2026-12-23T10:16:35.340Z",
-      "appointments": "2026-12-22T14:15:49.543Z",
-      "invoices": "2026-12-23T10:16:53.017Z"
+      "contacts": "2026-12-27T10:16:34.515Z",
+      "appointments": "2026-12-27T10:16:23.710Z",
+      "invoices": "2026-12-27T10:16:42.558Z"
     }
   },
   "summary": {
@@ -33,11 +33,11 @@
     "total_sales_ytd": 142,
     "net_new_customers": -31,
     "cancel_to_sales_ratio": 1.22,
-    "active_customer_base": 1446,
+    "active_customer_base": 1445,
     "recorded_attrition_pct": 10.7,
-    "recent_30d_accounts": 11,
-    "recent_30d_revenue": 14475.0,
-    "recent_90d_accounts": 57,
+    "recent_30d_accounts": 10,
+    "recent_30d_revenue": 13935.09,
+    "recent_90d_accounts": 50,
     "reason_known_accounts": 147,
     "reason_capture_pct": 85.0
   },
@@ -46,11 +46,11 @@
     "sales_logged_ytd": 632,
     "sales_logged_since_first_loss": 350,
     "sales_logged_30d": 20,
-    "sales_logged_90d": 74,
+    "sales_logged_90d": 73,
     "restarts_ytd": 150,
     "restarts_30d": 5,
-    "gross_activity_gap_30d": 9,
-    "sales_per_confirmed_loss_30d": 1.82,
+    "gross_activity_gap_30d": 10,
+    "sales_per_confirmed_loss_30d": 2.0,
     "by_category": [
       {
         "category": "Barrier Spray",

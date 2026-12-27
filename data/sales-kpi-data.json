@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T10:18:19.382Z",
-  "period": "Jan 1 - Dec 23, 2026 (YTD)",
+  "updated_at": "2026-12-27T10:18:10.479Z",
+  "period": "Jan 1 - Dec 27, 2026 (YTD)",
   "summary": {
     "total_sales": 644,
-    "total_cancels": 501,
+    "total_cancels": 502,
     "total_service_sales": 307,
     "total_sale_value": 306072,
     "total_annual_value": 101976,
-    "total_revenue": 2509362,
-    "total_invoices": 27226,
+    "total_revenue": 2527209,
+    "total_invoices": 27433,
     "total_discounts": 15611,
-    "net": 143,
-    "days_tracked": 357,
+    "net": 142,
+    "days_tracked": 361,
     "sales_per_day": 1.8,
-    "revenue_per_day": 7029
+    "revenue_per_day": 7001
   },
   "office_tally": {
-    "csv_date": "2026-12-22",
+    "csv_date": "2026-12-25",
     "total_sales": 644,
-    "total_cancels": 501,
-    "net": 143,
+    "total_cancels": 502,
+    "net": 142,
     "paused_wp": 129,
     "paused_pct": 26,
     "sale_categories": [
@@ -118,8 +118,8 @@
       },
       {
         "name": "Financial",
-        "count": 52,
-        "pct": 10
+        "count": 53,
+        "pct": 11
       },
       {
         "name": "Unhappy",
@@ -339,7 +339,7 @@
     {
       "name": "Norma",
       "sales": 203,
-      "cancels": 171
+      "cancels": 172
     },
     {
       "name": "Bev",
@@ -451,22 +451,22 @@
       "week": "Dec 21",
       "sales": 0,
       "cancels": 0,
-      "revenue": 16551,
+      "revenue": 29174,
       "net": 0,
       "cumulative_sales": 0,
-      "cumulative_revenue": 2496739
+      "cumulative_revenue": 2509362
     }
   ],
   "active_customers": 2060,
   "customer_goal": 4000,
   "revenue_pace": {
     "target_annual": 5000000,
-    "ytd_revenue": 2509362,
-    "days_elapsed": 357,
+    "ytd_revenue": 2527209,
+    "days_elapsed": 361,
     "days_total": 365,
-    "projected_annual": 2565594,
+    "projected_annual": 2555211,
     "on_pace": false,
-    "pct_of_target": 51.3
+    "pct_of_target": 51.1
   },
   "serviceminder_sales_preview": {
     "total_sales": 307,
@@ -479,28 +479,28 @@
     "service_mix": "ServiceMinder/ServSuite processed sales detail is used for service/source/program mix only",
     "revenue": "ServiceMinder Org Download API invoices",
     "sales_and_cancels": "Office tally / sales CSV remains source of truth for customer-level sales and cancels",
-    "serviceminder_cutover_at": "2026-12-23T10:18:19.382Z"
+    "serviceminder_cutover_at": "2026-12-27T10:18:10.479Z"
   },
   "data_freshness": {
-    "sales_csv_date": "2026-12-22",
-    "generated_at": "2026-12-23T10:17:25.394Z"
+    "sales_csv_date": "2026-12-25",
+    "generated_at": "2026-12-27T10:17:21.232Z"
   },
   "total_sales": 644,
-  "total_cancels": 501,
+  "total_cancels": 502,
   "serviceminder": {
-    "generated_at": "2026-12-23T10:18:19.382Z",
+    "generated_at": "2026-12-27T10:18:10.479Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
-      "status": "degraded",
-      "generated_at": "2026-12-23T10:17:10.715Z",
-      "kinds_ok": 3,
-      "kinds_failed": 1
+      "status": "ok",
+      "generated_at": "2026-12-27T10:16:53.884Z",
+      "kinds_ok": 4,
+      "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 60011,
+      "appointments": 60104,
       "contacts": 14363,
-      "invoices": 51844,
-      "proposals": 1669
+      "invoices": 52051,
+      "proposals": 1675
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
     "route_tech_mapping": {
@@ -609,29 +609,29 @@
     "write_existing_applied": true
   },
   "serviceminder_sales_kpi": {
-    "revenue": 2509362,
-    "proposals": 1669,
-    "invoiced_proposals": 1184,
-    "complete_proposals": 373,
+    "revenue": 2527209,
+    "proposals": 1675,
+    "invoiced_proposals": 1181,
+    "complete_proposals": 376,
     "sources": {
-      "Online": 17157,
-      "Referral": 14774,
-      "MoJo Customer": 7594,
-      "Yard Sign": 5094,
-      "Direct Mail Postcard": 4808,
-      "Mosquito Joe Vehicle": 3707,
-      "Other": 1791,
-      "Advertising": 1303,
-      "Printed Material": 660,
-      "Mail Advertising": 555,
-      "Existing Customer": 485,
-      "Online Search": 363,
+      "Online": 17213,
+      "Referral": 14842,
+      "MoJo Customer": 7619,
+      "Yard Sign": 5114,
+      "Direct Mail Postcard": 4833,
+      "Mosquito Joe Vehicle": 3725,
+      "Other": 1796,
+      "Advertising": 1312,
+      "Printed Material": 665,
+      "Mail Advertising": 560,
+      "Existing Customer": 492,
+      "Online Search": 364,
       "DMP": 233,
       "Neighborly": 105,
       "Local Branding": 105,
       "Accelerated": 101,
-      "Print Material": 97,
-      "Email": 63,
+      "Print Material": 98,
+      "Email": 64,
       "Event/Sponsorship": 61,
       "Competitor": 54,
       "Social": 37,
@@ -676,7 +676,7 @@
         "invoiceRevenue": 208482.75,
         "invoices": 2276,
         "appointments": 493,
-        "proposals": 1665,
+        "proposals": 1671,
         "cancels": 0
       },
       {
@@ -729,11 +729,11 @@
       },
       {
         "month": "2026-12",
-        "invoiceRevenue": 168668.78,
-        "invoices": 1772,
-        "appointments": 4825,
+        "invoiceRevenue": 186516.56,
+        "invoices": 1979,
+        "appointments": 4858,
         "proposals": 0,
-        "cancels": 186
+        "cancels": 189
       }
     ]
   }

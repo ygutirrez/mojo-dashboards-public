@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:18:19.382Z",
+  "updated_at": "2026-12-27T10:18:10.479Z",
   "period": {
     "from": "2026-02-25T10:30:09.538Z",
     "to": "2026-03-04T10:30:09.537Z"
@@ -12,7 +12,7 @@
     "blowers_active": 13,
     "drivers_need_coaching": 0,
     "total_wo_completed": 18651,
-    "total_wo_revenue": 2509362
+    "total_wo_revenue": 2527209
   },
   "alerts": [
     {
@@ -583,8 +583,8 @@
     {
       "name": "Damian Machin",
       "jobs": 1368,
-      "revenue": 206536.3,
-      "avgRevenue": 89.18,
+      "revenue": 208361.32,
+      "avgRevenue": 89.27,
       "route_label": "Route 11",
       "technician": "Damian Machin",
       "technician_status": "active",
@@ -594,8 +594,8 @@
     {
       "name": "Marcus Rubi",
       "jobs": 1195,
-      "revenue": 130128.12,
-      "avgRevenue": 77.27,
+      "revenue": 131950.8,
+      "avgRevenue": 77.48,
       "route_label": "Route 6",
       "technician": "Marcus Rubi",
       "technician_status": "active",
@@ -605,8 +605,8 @@
     {
       "name": "David Carbajal",
       "jobs": 1165,
-      "revenue": 155151.18,
-      "avgRevenue": 82.22,
+      "revenue": 157647.05,
+      "avgRevenue": 82.41,
       "route_label": "Route 12",
       "technician": "David Carbajal",
       "technician_status": "active",
@@ -616,8 +616,8 @@
     {
       "name": "Joe Pagan",
       "jobs": 738,
-      "revenue": 249459.57,
-      "avgRevenue": 165.86,
+      "revenue": 253871.7,
+      "avgRevenue": 162.32,
       "route_label": "Misting Route",
       "technician": "Joe Pagan",
       "technician_status": "active",
@@ -627,8 +627,8 @@
     {
       "name": "Travis Johnson",
       "jobs": 265,
-      "revenue": 72446.69,
-      "avgRevenue": 82.61,
+      "revenue": 74157.98,
+      "avgRevenue": 82.49,
       "route_label": "Route 1",
       "technician": "Travis Johnson",
       "technician_status": "active",
@@ -648,19 +648,19 @@
     }
   ],
   "serviceminder": {
-    "generated_at": "2026-12-23T10:18:19.382Z",
+    "generated_at": "2026-12-27T10:18:10.479Z",
     "source": "ServiceMinder Org Download API",
     "sync_health": {
-      "status": "degraded",
-      "generated_at": "2026-12-23T10:17:10.715Z",
-      "kinds_ok": 3,
-      "kinds_failed": 1
+      "status": "ok",
+      "generated_at": "2026-12-27T10:16:53.884Z",
+      "kinds_ok": 4,
+      "kinds_failed": 0
     },
     "normalized_counts": {
-      "appointments": 60011,
+      "appointments": 60104,
       "contacts": 14363,
-      "invoices": 51844,
-      "proposals": 1669
+      "invoices": 52051,
+      "proposals": 1675
     },
     "completed_jobs_source": "ServSuite Completed WO detail by date.xlsx via data/processed-techs.json",
     "route_tech_mapping": {
