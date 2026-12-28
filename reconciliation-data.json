@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T10:17:55.023Z",
+  "generated_at": "2026-12-28T10:17:02.259Z",
   "title": "Sales Data Reconciliation",
   "description": "Compares CSR-tracked data (Office Tracking CSV) with ServSuite system data to surface discrepancies and ensure accurate reporting.",
   "csvSource": {
-    "file": "sales-data-2026-12-25.csv",
-    "date": "2026-12-25",
+    "file": "sales-data-2026-12-28.csv",
+    "date": "2026-12-28",
     "totalSales": 634,
     "totalCancels": 500,
     "net": 134,
@@ -27,6 +27,11 @@
       }
     ],
     "weekly": [
+      {
+        "week": "1026-04-03",
+        "sales": 0,
+        "cancels": 1
+      },
       {
         "week": "1900-01-08",
         "sales": 1,
@@ -295,7 +300,7 @@
     ]
   },
   "servSuiteSource": {
-    "date": "2026-12-27T10:17:18.940Z",
+    "date": "2026-12-28T10:16:28.178Z",
     "totalSales": 307,
     "totalSaleValue": 306072,
     "totalRevenue": 946368,
