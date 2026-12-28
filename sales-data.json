@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T15:00:16.015Z",
+  "updated_at": "2026-12-28T15:30:22.007Z",
   "csv_date": "2026-12-28",
   "period": "Jan 1 - Dec 28, 2026 (YTD)",
   "summary": {
     "total_sales": 644,
-    "total_cancels": 502,
-    "net": 142,
+    "total_cancels": 503,
+    "net": 141,
     "paused_wp": 129,
     "paused_pct": 26,
     "days_tracked": 362
@@ -16,8 +16,8 @@
     "label": "Dec 28 – Jan 3",
     "summary": {
       "total_sales": 0,
-      "total_cancels": 0,
-      "net": 0
+      "total_cancels": 1,
+      "net": -1
     },
     "csrs": [
       {
@@ -27,16 +27,16 @@
         "net": 0
       },
       {
-        "name": "Lucy",
+        "name": "Norma",
         "sales": 0,
         "cancels": 0,
         "net": 0
       },
       {
-        "name": "Norma",
+        "name": "Lucy",
         "sales": 0,
-        "cancels": 0,
-        "net": 0
+        "cancels": 1,
+        "net": -1
       }
     ]
   },
@@ -44,7 +44,7 @@
     {
       "name": "Lucy",
       "sales": 364,
-      "cancels": 154
+      "cancels": 155
     },
     {
       "name": "Norma",
@@ -65,7 +65,7 @@
     },
     {
       "name": "Moved",
-      "count": 98,
+      "count": 99,
       "pct": 20
     },
     {
@@ -219,6 +219,13 @@
   ],
   "recent_activity": [
     {
+      "date": "2026-12-28",
+      "dateFmt": "Dec 28",
+      "type": "Cancel",
+      "category": "Moved",
+      "csr": "Lucy"
+    },
+    {
       "date": "2026-12-23",
       "dateFmt": "Dec 23",
       "type": "Cancel",
@@ -280,13 +287,6 @@
       "type": "Cancel",
       "category": "Paused/WP",
       "csr": "Bev"
-    },
-    {
-      "date": "2026-12-21",
-      "dateFmt": "Dec 21",
-      "type": "Cancel",
-      "category": "Perimeter Pest",
-      "csr": "Norma"
     }
   ],
   "top_reason": {
