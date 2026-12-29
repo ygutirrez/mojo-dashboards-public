@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T11:00:42.123Z",
-  "updated_at": "2026-12-29T11:00:42.124Z",
+  "generated_at": "2026-12-29T13:00:40.447Z",
+  "updated_at": "2026-12-29T13:00:40.448Z",
   "period": "Jan 1 - Dec 29, 2026 (YTD)",
   "summary": {
-    "total_jobs": 17379,
+    "total_jobs": 17382,
     "total_techs": 9,
     "resprays": 166,
     "first_time_success": "99.0%",
     "total_upsells": 6,
-    "total_revenue": 1632476
+    "total_revenue": 1632816
   },
   "employees": [
     {
@@ -59,8 +59,8 @@
     {
       "name": "Guillermo Rodriguez",
       "initials": "GR",
-      "jobs": 1438,
-      "revenue": 129015.86,
+      "jobs": 1441,
+      "revenue": 129355.83,
       "resprays": 3,
       "upsells": 0,
       "rank": 6
@@ -186,71 +186,29 @@
     "y2026": []
   },
   "current_day": {
-    "date": "2026-12-28",
-    "jobs": 88,
-    "revenue": 7681.17,
+    "date": "2026-12-29",
+    "jobs": 3,
+    "revenue": 339.97,
     "technicians": [
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 18,
-        "revenue": 1805.75,
+        "jobs": 3,
+        "revenue": 339.97,
         "resprays": 0
-      },
-      {
-        "name": "David Carbajal",
-        "jobs": 15,
-        "revenue": 1021.67,
-        "resprays": 0
-      },
-      {
-        "name": "Joseph Pagan",
-        "jobs": 15,
-        "revenue": 1006.78,
-        "resprays": 0
-      },
-      {
-        "name": "Marcus Rubi",
-        "jobs": 13,
-        "revenue": 1230,
-        "resprays": 0
-      },
-      {
-        "name": "Damian Machin",
-        "jobs": 11,
-        "revenue": 1087.41,
-        "resprays": 0
-      },
-      {
-        "name": "Lenny Pierre",
-        "jobs": 11,
-        "revenue": 1055.61,
-        "resprays": 0
-      },
-      {
-        "name": "Travis Johnson",
-        "jobs": 5,
-        "revenue": 473.95,
-        "resprays": 0
-      },
-      {
-        "name": "Wilbeni Pierre",
-        "jobs": 0,
-        "revenue": 0,
-        "resprays": 1
       }
     ]
   },
   "this_week": {
     "start": "2026-12-28",
     "end": "2027-01-03",
-    "jobs": 88,
-    "revenue": 7681.17,
+    "jobs": 91,
+    "revenue": 8021.14,
     "prior_week_jobs": 381,
     "technicians": [
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 18,
-        "revenue": 1805.75,
+        "jobs": 21,
+        "revenue": 2145.72,
         "resprays": 0
       },
       {
@@ -326,7 +284,7 @@
       "start": "2026-12-28",
       "end": "2027-01-03",
       "label": "Dec 28–Jan 3",
-      "jobs": 88
+      "jobs": 91
     }
   ],
   "sources": {
@@ -335,10 +293,10 @@
       "system": "ServiceMinder appointments API",
       "coverage": {
         "min": "2026-01-01",
-        "max": "2026-12-28"
+        "max": "2026-12-29"
       },
       "status": "current",
-      "detail": "27,820 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "27,823 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
@@ -365,7 +323,7 @@
       "system": "Google Reviews bonus sheet CSV",
       "coverage": {
         "min": null,
-        "max": "2026-12-28"
+        "max": "2026-12-29"
       },
       "status": "limited",
       "detail": "Current cumulative credits and payouts; historical dated credit snapshots are not retained, so date filters do not change this metric."
@@ -374,8 +332,8 @@
       "label": "Driving safety",
       "system": "Zubie fleet snapshot",
       "coverage": {
-        "min": "2026-12-21",
-        "max": "2026-12-28"
+        "min": "2026-12-22",
+        "max": "2026-12-29"
       },
       "status": "limited",
       "detail": "Latest mapped driver score only. Historical driver scores are not retained; technicians without a mapped vehicle are excluded from this score component."
@@ -528,7 +486,7 @@
     "mention_rate": "40.9%",
     "updated_reviews_excluded": 7,
     "source": "Google Reviews bonus sheet CSV",
-    "updated_at": "2026-12-28T11:45:44.235Z"
+    "updated_at": "2026-12-29T11:45:46.421Z"
   },
   "featured_review": {
     "stars": 5,
@@ -690,7 +648,7 @@
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 166 re-sprays out of 17379!"
+      "stat": "Only 166 re-sprays out of 17382!"
     }
   ]
 }
