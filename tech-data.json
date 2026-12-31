@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-31T11:00:46.730Z",
-  "updated_at": "2026-12-31T11:00:46.730Z",
+  "generated_at": "2026-12-31T13:00:42.463Z",
+  "updated_at": "2026-12-31T13:00:42.463Z",
   "period": "Jan 1 - Dec 31, 2026 (YTD)",
   "summary": {
-    "total_jobs": 17543,
+    "total_jobs": 17546,
     "total_techs": 9,
     "resprays": 166,
     "first_time_success": "99.1%",
     "total_upsells": 6,
-    "total_revenue": 1645882
+    "total_revenue": 1646176
   },
   "employees": [
     {
       "name": "Damian Machin",
       "initials": "DM",
-      "jobs": 3606,
-      "revenue": 322233.68,
+      "jobs": 3608,
+      "revenue": 322441.68,
       "resprays": 21,
       "upsells": 0,
       "rank": 1
@@ -59,8 +59,8 @@
     {
       "name": "Guillermo Rodriguez",
       "initials": "GR",
-      "jobs": 1461,
-      "revenue": 131153.19,
+      "jobs": 1462,
+      "revenue": 131239.18,
       "resprays": 3,
       "upsells": 0,
       "rank": 6
@@ -186,50 +186,20 @@
     "y2026": []
   },
   "current_day": {
-    "date": "2026-12-30",
-    "jobs": 69,
-    "revenue": 5586.23,
+    "date": "2026-12-31",
+    "jobs": 3,
+    "revenue": 293.99,
     "technicians": [
       {
-        "name": "Marcus Rubi",
-        "jobs": 17,
-        "revenue": 1185.75,
-        "resprays": 0
-      },
-      {
         "name": "Damian Machin",
-        "jobs": 16,
-        "revenue": 1245.04,
-        "resprays": 0
-      },
-      {
-        "name": "David Carbajal",
-        "jobs": 11,
-        "revenue": 1151.99,
-        "resprays": 0
-      },
-      {
-        "name": "Lenny Pierre",
-        "jobs": 8,
-        "revenue": 702.92,
+        "jobs": 2,
+        "revenue": 208,
         "resprays": 0
       },
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 7,
-        "revenue": 506.63,
-        "resprays": 0
-      },
-      {
-        "name": "Travis Johnson",
-        "jobs": 7,
-        "revenue": 495.93,
-        "resprays": 0
-      },
-      {
-        "name": "Joseph Pagan",
-        "jobs": 3,
-        "revenue": 297.97,
+        "jobs": 1,
+        "revenue": 85.99,
         "resprays": 0
       }
     ]
@@ -237,8 +207,8 @@
   "this_week": {
     "start": "2026-12-28",
     "end": "2027-01-03",
-    "jobs": 252,
-    "revenue": 21087.38,
+    "jobs": 255,
+    "revenue": 21381.37,
     "prior_week_jobs": 381,
     "technicians": [
       {
@@ -249,14 +219,14 @@
       },
       {
         "name": "Damian Machin",
-        "jobs": 44,
-        "revenue": 3802.2,
+        "jobs": 46,
+        "revenue": 4010.2,
         "resprays": 0
       },
       {
         "name": "Guillermo Rodriguez",
-        "jobs": 41,
-        "revenue": 3943.08,
+        "jobs": 42,
+        "revenue": 4029.07,
         "resprays": 0
       },
       {
@@ -320,7 +290,7 @@
       "start": "2026-12-28",
       "end": "2027-01-03",
       "label": "Dec 28–Jan 3",
-      "jobs": 252
+      "jobs": 255
     }
   ],
   "sources": {
@@ -329,10 +299,10 @@
       "system": "ServiceMinder appointments API",
       "coverage": {
         "min": "2026-01-01",
-        "max": "2026-12-30"
+        "max": "2026-12-31"
       },
       "status": "current",
-      "detail": "28,048 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "28,051 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
@@ -359,7 +329,7 @@
       "system": "Google Reviews bonus sheet CSV",
       "coverage": {
         "min": null,
-        "max": "2026-12-30"
+        "max": "2026-12-31"
       },
       "status": "limited",
       "detail": "Current cumulative credits and payouts; historical dated credit snapshots are not retained, so date filters do not change this metric."
@@ -368,8 +338,8 @@
       "label": "Driving safety",
       "system": "Zubie fleet snapshot",
       "coverage": {
-        "min": "2026-12-23",
-        "max": "2026-12-30"
+        "min": "2026-12-24",
+        "max": "2026-12-31"
       },
       "status": "limited",
       "detail": "Latest mapped driver score only. Historical driver scores are not retained; technicians without a mapped vehicle are excluded from this score component."
@@ -409,7 +379,7 @@
       "system": "ServiceMinder Org Download invoices",
       "coverage": {
         "min": "2020-01-01",
-        "max": "2026-12-30"
+        "max": "2026-12-31"
       },
       "status": "current",
       "detail": "Invoice Total summed by Invoice Date across all staff. Company invoices and completed-appointment production are different measures."
@@ -517,12 +487,12 @@
     }
   ],
   "review_stats": {
-    "total_reviews": 88,
+    "total_reviews": 89,
     "tech_mentions": 36,
-    "mention_rate": "40.9%",
+    "mention_rate": "40.4%",
     "updated_reviews_excluded": 7,
     "source": "Google Reviews bonus sheet CSV",
-    "updated_at": "2026-12-30T11:46:03.846Z"
+    "updated_at": "2026-12-31T11:45:55.841Z"
   },
   "featured_review": {
     "stars": 5,
@@ -660,7 +630,7 @@
       "icon": "🔥",
       "title": "Iron Man",
       "name": "Damian Machin",
-      "stat": "Most jobs — 3606"
+      "stat": "Most jobs — 3608"
     },
     {
       "icon": "⚡",
@@ -672,7 +642,7 @@
       "icon": "🎯",
       "title": "Runner Up",
       "name": "David Carbajal",
-      "stat": "3138 jobs — 468 behind!"
+      "stat": "3138 jobs — 470 behind!"
     },
     {
       "icon": "🛡️",
@@ -684,7 +654,7 @@
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 166 re-sprays out of 17543!"
+      "stat": "Only 166 re-sprays out of 17546!"
     }
   ]
 }
