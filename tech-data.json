@@ -1,48 +1,48 @@
 {
-  "generated_at": "2027-01-02T11:00:45.297Z",
-  "updated_at": "2027-01-02T11:00:45.298Z",
+  "generated_at": "2027-01-02T13:00:38.713Z",
+  "updated_at": "2027-01-02T13:00:38.713Z",
   "period": "Jan 1 - Jan 2, 2027 (YTD)",
   "summary": {
-    "total_jobs": 1072,
+    "total_jobs": 1010,
     "total_techs": 9,
-    "resprays": 9,
+    "resprays": 8,
     "first_time_success": "99.2%",
     "total_upsells": 6,
-    "total_revenue": 97485
+    "total_revenue": 92305
   },
   "employees": [
     {
       "name": "Damian Machin",
       "initials": "DM",
-      "jobs": 191,
-      "revenue": 16741.02,
-      "resprays": 2,
+      "jobs": 179,
+      "revenue": 15803.01,
+      "resprays": 1,
       "upsells": 0,
       "rank": 1
     },
     {
-      "name": "Guillermo Rodriguez",
-      "initials": "GR",
-      "jobs": 164,
-      "revenue": 14905.21,
+      "name": "Joseph Pagan",
+      "initials": "JP",
+      "jobs": 154,
+      "revenue": 18080.78,
       "resprays": 0,
-      "upsells": 0,
+      "upsells": 1,
       "rank": 2
     },
     {
-      "name": "Joseph Pagan",
-      "initials": "JP",
-      "jobs": 160,
-      "revenue": 18570.73,
+      "name": "Guillermo Rodriguez",
+      "initials": "GR",
+      "jobs": 153,
+      "revenue": 13948.72,
       "resprays": 0,
-      "upsells": 1,
+      "upsells": 0,
       "rank": 3
     },
     {
       "name": "David Carbajal",
       "initials": "DC",
-      "jobs": 148,
-      "revenue": 12314.26,
+      "jobs": 139,
+      "revenue": 11473.34,
       "resprays": 0,
       "upsells": 4,
       "rank": 4
@@ -50,8 +50,8 @@
     {
       "name": "Lenny Pierre",
       "initials": "LP",
-      "jobs": 133,
-      "revenue": 11795.73,
+      "jobs": 124,
+      "revenue": 11137.2,
       "resprays": 0,
       "upsells": 0,
       "rank": 5
@@ -59,8 +59,8 @@
     {
       "name": "Marcus Rubi",
       "initials": "MR",
-      "jobs": 118,
-      "revenue": 9355.83,
+      "jobs": 112,
+      "revenue": 8807.88,
       "resprays": 0,
       "upsells": 0,
       "rank": 6
@@ -68,8 +68,8 @@
     {
       "name": "Wilbeni Pierre",
       "initials": "WP",
-      "jobs": 109,
-      "revenue": 9745.1,
+      "jobs": 100,
+      "revenue": 8996.19,
       "resprays": 1,
       "upsells": 0,
       "rank": 7
@@ -290,7 +290,7 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "label": "Dec 7–Dec 13",
-      "jobs": 68
+      "jobs": 6
     },
     {
       "start": "2026-12-14",
@@ -316,21 +316,21 @@
       "label": "Completed jobs & revenue",
       "system": "ServiceMinder appointments API",
       "coverage": {
-        "min": "2026-12-11",
+        "min": "2026-12-12",
         "max": "2026-12-31"
       },
       "status": "current",
-      "detail": "1,455 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
+      "detail": "1,380 completed appointments. Production is credited to the actual named technician when present, then to the active route mapping. Technician dollar amounts are completed-appointment Total (production), not company invoice revenue. Company totals retain former and unassigned staff."
     },
     "quality": {
       "label": "Re-sprays / first-time success",
       "system": "ServiceMinder appointments API",
       "coverage": {
-        "min": "2026-12-11",
+        "min": "2026-12-14",
         "max": "2026-12-28"
       },
       "status": "limited",
-      "detail": "Callbacks use the original appointment technician when linked (1), then the assigned route (2); 6 remain unattributed."
+      "detail": "Callbacks use the original appointment technician when linked (1), then the assigned route (1); 6 remain unattributed."
     },
     "upsells": {
       "label": "Technician upsells",
@@ -347,7 +347,7 @@
       "system": "Google Reviews bonus sheet CSV",
       "coverage": {
         "min": null,
-        "max": "2027-01-01"
+        "max": "2027-01-02"
       },
       "status": "limited",
       "detail": "Current cumulative credits and payouts; historical dated credit snapshots are not retained, so date filters do not change this metric."
@@ -356,8 +356,8 @@
       "label": "Driving safety",
       "system": "Zubie fleet snapshot",
       "coverage": {
-        "min": "2026-12-25",
-        "max": "2027-01-01"
+        "min": "2026-12-26",
+        "max": "2027-01-02"
       },
       "status": "limited",
       "detail": "Latest mapped driver score only. Historical driver scores are not retained; technicians without a mapped vehicle are excluded from this score component."
@@ -510,7 +510,7 @@
     "mention_rate": "40.7%",
     "updated_reviews_excluded": 7,
     "source": "Google Reviews bonus sheet CSV",
-    "updated_at": "2027-01-01T11:45:21.974Z"
+    "updated_at": "2027-01-02T11:45:12.943Z"
   },
   "featured_review": {
     "stars": 5,
@@ -648,31 +648,31 @@
       "icon": "🔥",
       "title": "Iron Man",
       "name": "Damian Machin",
-      "stat": "Most jobs — 191"
+      "stat": "Most jobs — 179"
     },
     {
       "icon": "⚡",
       "title": "Speed Demon",
       "name": "Damian Machin",
-      "stat": "95.5 jobs/day avg"
+      "stat": "89.5 jobs/day avg"
     },
     {
       "icon": "🎯",
       "title": "Runner Up",
-      "name": "Guillermo Rodriguez",
-      "stat": "164 jobs — 27 behind!"
+      "name": "Joseph Pagan",
+      "stat": "154 jobs — 25 behind!"
     },
     {
       "icon": "🛡️",
       "title": "Zero Callbacks",
-      "name": "Guillermo Rodriguez",
-      "stat": "164 jobs, 0 re-sprays"
+      "name": "Joseph Pagan",
+      "stat": "154 jobs, 0 re-sprays"
     },
     {
       "icon": "⭐",
       "title": "Quality Crew",
       "name": "Entire Team",
-      "stat": "Only 9 re-sprays out of 1072!"
+      "stat": "Only 8 re-sprays out of 1010!"
     }
   ]
 }
